@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="robots" content="noindex">
+<title>Shop | Demo Storefront</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Fredoka:wght@400;500;600;700&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body class="inner">
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-grid">
+      <div class="demo-logo-wrap"><button class="demo-logo-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Demo Storefront - open menu"><img class="demo-logo-base" src="img/logo-hilt.svg" alt="Demo Storefront logo"><span class="demo-blade-clip"><img class="demo-blade" src="img/logo-blade.svg" alt="" aria-hidden="true"></span><span class="demo-menu-label">Menu</span></button><div class="demo-menu"><a href="index.html">Home</a><a href="shop.html" class="active">Shop</a><a href="index.html#about">About This Demo</a><span class="menu-head">Shop by category</span>
+          <a href="shop.html?cat=Style%201%3A%20Fundamentals">Style 1: Fundamentals</a><a href="shop.html?cat=Style%202%3A%20Dueling">Style 2: Dueling</a><a href="shop.html?cat=Style%203%3A%20Defense">Style 3: Defense</a><a href="shop.html?cat=Style%204%3A%20Acrobatics">Style 4: Acrobatics</a><a href="shop.html?cat=Style%205%3A%20Power">Style 5: Power</a><a href="shop.html?cat=Style%206%3A%20Balance">Style 6: Balance</a><a href="shop.html?cat=Custom%20Builds">Custom Builds</a><a href="shop.html?cat=Accessories">Accessories</a><a href="shop.html?cat=Blades">Blades</a><a href="shop.html?cat=Clearance">Clearance</a><a href="shop.html?cat=Currently%20In%20Stock">Currently In Stock</a><a href="shop.html?cat=In%20Stock%20Soon">In Stock Soon</a>
+          <span class="menu-head">Help &amp; info (demo)</span>
+          <a href="index.html#faq">FAQ</a><a href="index.html#faq">Warranty</a><a href="index.html#faq">Shipping Info</a><a href="index.html#about">Contact</a></div></div>
+      <div class="header-title">
+        <div class="shop-name">Demo Sabers &amp;<br>Accessories</div>
+        <div class="tagline">A sample storefront by Nomad Development Group</div>
+      </div>
+      <div class="header-utils">
+        <div class="utils-row"><a class="hull-btn" href="#" onclick="return false">Log In</a><a class="hull-btn cart-btn" href="#" onclick="return false"><span class="cart-ico" aria-hidden="true"></span>My Cart</a></div>
+        <form class="search-box" id="site-search" data-shop="shop.html">
+          <input id="site-search-input" type="search" placeholder="Search the demo catalog..." aria-label="Search products">
+          <button class="search-go" type="submit" aria-label="Search">Search</button>
+        </form>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="index.html#about">About</a>
+      <span class="more-wrap"><button class="more-btn" type="button">More &#9662;</button>
+        <span class="more-menu">
+          <span class="menu-head">Shop by category</span>
+          <a href="shop.html?cat=Style%201%3A%20Fundamentals">Style 1: Fundamentals</a><a href="shop.html?cat=Style%202%3A%20Dueling">Style 2: Dueling</a><a href="shop.html?cat=Style%203%3A%20Defense">Style 3: Defense</a><a href="shop.html?cat=Style%204%3A%20Acrobatics">Style 4: Acrobatics</a><a href="shop.html?cat=Style%205%3A%20Power">Style 5: Power</a><a href="shop.html?cat=Style%206%3A%20Balance">Style 6: Balance</a><a href="shop.html?cat=Custom%20Builds">Custom Builds</a><a href="shop.html?cat=Accessories">Accessories</a><a href="shop.html?cat=Blades">Blades</a><a href="shop.html?cat=Clearance">Clearance</a><a href="shop.html?cat=Currently%20In%20Stock">Currently In Stock</a><a href="shop.html?cat=In%20Stock%20Soon">In Stock Soon</a>
+          <span class="menu-head">Help &amp; info (demo)</span>
+          <a href="index.html#faq">FAQ</a><a href="index.html#faq">Warranty</a><a href="index.html#faq">Shipping Info</a><a href="index.html#about">Contact</a>
+        </span>
+      </span>
+    </nav>
+  </div>
+</header><section class="shop-head"><div class="wrap"><h1>Shop</h1><div class="shop-count" id="shop-count"></div></div></section>
+<div class="wrap">
+  <div class="chips"><button class="chip" data-cat="All Products" type="button">All Products</button><button class="chip" data-cat="Style 1: Fundamentals" type="button">Style 1: Fundamentals</button><button class="chip" data-cat="Style 2: Dueling" type="button">Style 2: Dueling</button><button class="chip" data-cat="Style 3: Defense" type="button">Style 3: Defense</button><button class="chip" data-cat="Style 4: Acrobatics" type="button">Style 4: Acrobatics</button><button class="chip" data-cat="Style 5: Power" type="button">Style 5: Power</button><button class="chip" data-cat="Style 6: Balance" type="button">Style 6: Balance</button><button class="chip" data-cat="Custom Builds" type="button">Custom Builds</button><button class="chip" data-cat="Accessories" type="button">Accessories</button><button class="chip" data-cat="Blades" type="button">Blades</button><button class="chip" data-cat="Clearance" type="button">Clearance</button><button class="chip" data-cat="Currently In Stock" type="button">Currently In Stock</button><button class="chip" data-cat="In Stock Soon" type="button">In Stock Soon</button></div>
+  <div class="shop-tools"><label>Sort by&nbsp;<select id="sort-select">
+    <option value="featured">Featured</option><option value="price-asc">Price: Low to High</option>
+    <option value="price-desc">Price: High to Low</option><option value="name">Name: A-Z</option>
+  </select></label></div>
+  <div class="grid" id="product-grid"><a class="card" href="product/emberline.html" data-idx="0" data-name="Emberline LED Saber" data-price="129" data-cats="Style 1: Fundamentals|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-emberline.svg" alt="Emberline LED Saber"></span>
+  <span class="c-name">Emberline LED Saber</span>
+  <span class="c-price"><span class="was">$149.00</span><span class="now">$129.00</span></span>
+  <span class="c-cat">Style 1: Fundamentals</span></a><a class="card" href="product/frostpeak.html" data-idx="1" data-name="Frostpeak LED Saber" data-price="179" data-cats="Style 3: Defense|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-frostpeak.svg" alt="Frostpeak LED Saber"></span>
+  <span class="c-name">Frostpeak LED Saber</span>
+  <span class="c-price"><span class="now">$179.00</span></span>
+  <span class="c-cat">Style 3: Defense</span></a><a class="card" href="product/meridian.html" data-idx="2" data-name="Meridian LED Saber" data-price="199" data-cats="Style 6: Balance|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-meridian.svg" alt="Meridian LED Saber"></span>
+  <span class="c-name">Meridian LED Saber</span>
+  <span class="c-price"><span class="now">$199.00</span></span>
+  <span class="c-cat">Style 6: Balance</span></a><a class="card" href="product/solstice.html" data-idx="3" data-name="Solstice LED Saber" data-price="229" data-cats="Style 2: Dueling|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-solstice.svg" alt="Solstice LED Saber"></span>
+  <span class="c-name">Solstice LED Saber</span>
+  <span class="c-price"><span class="now">$229.00</span></span>
+  <span class="c-cat">Style 2: Dueling</span></a><a class="card" href="product/nightjar.html" data-idx="4" data-name="Nightjar LED Saber" data-price="189" data-cats="Style 5: Power|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-nightjar.svg" alt="Nightjar LED Saber"></span>
+  <span class="c-name">Nightjar LED Saber</span>
+  <span class="c-price"><span class="now">$189.00</span></span>
+  <span class="c-cat">Style 5: Power</span></a><a class="card" href="product/copperline.html" data-idx="5" data-name="Copperline LED Saber" data-price="139" data-cats="Style 1: Fundamentals|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-copperline.svg" alt="Copperline LED Saber"></span>
+  <span class="c-name">Copperline LED Saber</span>
+  <span class="c-price"><span class="now">$139.00</span></span>
+  <span class="c-cat">Style 1: Fundamentals</span></a><a class="card" href="product/stormglass.html" data-idx="6" data-name="Stormglass LED Saber" data-price="209" data-cats="Style 4: Acrobatics|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-stormglass.svg" alt="Stormglass LED Saber"></span>
+  <span class="c-name">Stormglass LED Saber</span>
+  <span class="c-price"><span class="now">$209.00</span></span>
+  <span class="c-cat">Style 4: Acrobatics</span></a><a class="card" href="product/vesper.html" data-idx="7" data-name="Vesper LED Saber" data-price="169" data-cats="Style 3: Defense|In Stock Soon|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-vesper.svg" alt="Vesper LED Saber"></span>
+  <span class="c-name">Vesper LED Saber</span>
+  <span class="c-price"><span class="now">$169.00</span></span>
+  <span class="c-cat">Style 3: Defense</span></a><a class="card" href="product/halcyon.html" data-idx="8" data-name="Halcyon LED Saber" data-price="249" data-cats="Style 6: Balance|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-halcyon.svg" alt="Halcyon LED Saber"></span>
+  <span class="c-name">Halcyon LED Saber</span>
+  <span class="c-price"><span class="now">$249.00</span></span>
+  <span class="c-cat">Style 6: Balance</span></a><a class="card" href="product/obsidian-arc.html" data-idx="9" data-name="Obsidian Arc LED Saber" data-price="259" data-cats="Style 5: Power|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-obsidian-arc.svg" alt="Obsidian Arc LED Saber"></span>
+  <span class="c-name">Obsidian Arc LED Saber</span>
+  <span class="c-price"><span class="now">$259.00</span></span>
+  <span class="c-cat">Style 5: Power</span></a><a class="card" href="product/twin-meridian-staff.html" data-idx="10" data-name="Twin Meridian Staff" data-price="329" data-cats="Style 4: Acrobatics|Custom Builds|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-twin-meridian-staff.svg" alt="Twin Meridian Staff"></span>
+  <span class="c-name">Twin Meridian Staff</span>
+  <span class="c-price"><span class="now">$329.00</span></span>
+  <span class="c-cat">Style 4: Acrobatics</span></a><a class="card" href="product/crossguard-ember.html" data-idx="11" data-name="Crossguard Ember LED Saber" data-price="279" data-cats="Style 2: Dueling|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-crossguard-ember.svg" alt="Crossguard Ember LED Saber"></span>
+  <span class="c-name">Crossguard Ember LED Saber</span>
+  <span class="c-price"><span class="now">$279.00</span></span>
+  <span class="c-cat">Style 2: Dueling</span></a><a class="card" href="product/ironwood.html" data-idx="12" data-name="Ironwood LED Saber" data-price="159" data-cats="Style 1: Fundamentals|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-ironwood.svg" alt="Ironwood LED Saber"><span class="badge-oos">Out of Stock</span></span>
+  <span class="c-name">Ironwood LED Saber</span>
+  <span class="c-price"><span class="now">$159.00</span></span>
+  <span class="c-cat">Style 1: Fundamentals</span></a><a class="card" href="product/driftline.html" data-idx="13" data-name="Driftline LED Saber" data-price="119" data-cats="Style 3: Defense|Clearance|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-driftline.svg" alt="Driftline LED Saber"></span>
+  <span class="c-name">Driftline LED Saber</span>
+  <span class="c-price"><span class="was">$149.00</span><span class="now">$119.00</span></span>
+  <span class="c-cat">Style 3: Defense</span></a><a class="card" href="product/replacement-blade.html" data-idx="14" data-name="Replacement LED Blade, 36 in" data-price="39" data-cats="Blades|Accessories|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-replacement-blade.svg" alt="Replacement LED Blade, 36 in"></span>
+  <span class="c-name">Replacement LED Blade, 36 in</span>
+  <span class="c-price"><span class="now">$39.00</span></span>
+  <span class="c-cat">Blades</span></a><a class="card" href="product/charging-kit.html" data-idx="15" data-name="Charging Cable & Battery Cell Kit" data-price="24" data-cats="Accessories|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-charging-kit.svg" alt="Charging Cable & Battery Cell Kit"></span>
+  <span class="c-name">Charging Cable & Battery Cell Kit</span>
+  <span class="c-price"><span class="now">$24.00</span></span>
+  <span class="c-cat">Accessories</span></a><a class="card" href="product/belt-clip-bundle.html" data-idx="16" data-name="Belt Clip & Carry Sleeve Bundle" data-price="19" data-cats="Accessories|Currently In Stock|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-belt-clip-bundle.svg" alt="Belt Clip & Carry Sleeve Bundle"></span>
+  <span class="c-name">Belt Clip & Carry Sleeve Bundle</span>
+  <span class="c-price"><span class="now">$19.00</span></span>
+  <span class="c-cat">Accessories</span></a><a class="card" href="product/staff-coupler.html" data-idx="17" data-name="Staff Coupler Set" data-price="29" data-cats="Accessories|Custom Builds|In Stock Soon|All Products">
+  <span class="card-img"><img loading="lazy" src="img/p-staff-coupler.svg" alt="Staff Coupler Set"></span>
+  <span class="c-name">Staff Coupler Set</span>
+  <span class="c-price"><span class="now">$29.00</span></span>
+  <span class="c-cat">Accessories</span></a></div>
+  <div class="no-results" id="no-results">No products match that filter.</div>
+</div>
+<footer>
+  <div class="social-band">
+    <div class="sb-title">Want to see videos?<br>Check out our social media pages!</div>
+    <div class="social-links"><a class="social-icon" href="#" onclick="return false" aria-label="Demo Storefront on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a class="social-icon" href="#" onclick="return false" aria-label="Demo Storefront on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a><a class="social-icon" href="#" onclick="return false" aria-label="Demo Storefront on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a></div>
+  </div>
+  <div class="subscribe-band">
+    <div class="sb-wrap">
+      <form id="subscribe-form">
+        <label for="sub-email">Subscribe for updates</label>
+        <input id="sub-email" type="email" placeholder="Enter your email address here!" required>
+        <button type="submit">Submit</button>
+        <div class="sub-thanks">Thank you! You're on the list.</div>
+      </form>
+    </div>
+  </div>
+  <div class="legal-band">
+    &copy; 2026 Demo Storefront<br>
+    Demo Storefront is a fictional business created by Nomad Development Group as a design sample.<br>
+    Not a real store - checkout is disabled and no orders are taken.
+  </div>
+</footer><script src="app.js?v=1"></script>
+</body>
+</html>

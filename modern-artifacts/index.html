@@ -3222,31 +3222,60 @@ document.documentElement.setAttribute("data-theme",t);})();
    https://travweber67.github.io/ccl-previews/modern-artifacts/#modern-artifacts
    switches to the Events & More view, scrolls the Modern Artifacts
    section-sponsor card into the middle of the screen and pulses a
-   highlight ring on it for ~2.3 seconds. No fragment = normal site. */
+   highlight ring on it for ~2.3 seconds. No fragment = normal site.
+   The settle loop below re-checks after the first glide: the full
+   sponsor card is taller than the old strip, and the view's own
+   enter/render work can undo an early scroll — so the landing
+   re-asserts until the card sits fully in view, then pulses. */
 (function () {
   if (location.hash !== '#modern-artifacts') return;
-  var tries = 0, landed = false;
-  function land() {
+  var waitTries = 0, settleTries = 0, started = false, pulsed = false;
+  function cardReady() {
     var card = document.getElementById('modern-artifacts-card');
-    if (!card) { if (tries++ < 48) setTimeout(land, 250); return; }
+    if (!card) return null;
     try {
       if (typeof cclShowView === 'function' && typeof cclViewCur !== 'undefined' && cclViewCur !== 'more') cclShowView('more');
     } catch (e) { /* view switch is best-effort; scroll still applies */ }
     var view = document.getElementById('view-more');
-    if (view && view.hidden) { if (tries++ < 48) setTimeout(land, 250); return; }
-    if (landed) return; landed = true;
+    if (view && view.hidden) return null;
+    return card;
+  }
+  function fullyVisible(card) {
+    var r = card.getBoundingClientRect();
+    return r.top >= 0 && r.bottom <= window.innerHeight;
+  }
+  function pulse(card) {
+    if (pulsed) return; pulsed = true;
+    card.classList.remove('ma-highlight');
+    void card.offsetWidth;
+    card.classList.add('ma-highlight');
+    setTimeout(function () { card.classList.remove('ma-highlight'); }, 2500);
+  }
+  function settle() {
+    var card = cardReady();
+    if (!card) { if (waitTries++ < 60) setTimeout(settle, 250); return; }
+    if (fullyVisible(card)) { pulse(card); return; }
+    card.scrollIntoView({ behavior: 'auto', block: 'center' });
+    if (fullyVisible(card)) { pulse(card); return; }
+    if (settleTries++ < 24) setTimeout(settle, 700);
+    else pulse(card);
+  }
+  function start() {
+    if (started) return;
+    var card = cardReady();
+    if (!card) { if (waitTries++ < 60) setTimeout(start, 250); return; }
+    started = true;
     setTimeout(function () {
       card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      setTimeout(function () {
-        card.scrollIntoView({ behavior: 'auto', block: 'center' });
-        card.classList.add('ma-highlight');
-        setTimeout(function () { card.classList.remove('ma-highlight'); }, 2500);
-      }, 1150);
+      setTimeout(settle, 1200);
     }, 450);
   }
-  if (document.readyState === 'complete') land();
-  else window.addEventListener('load', land);
-  setTimeout(land, 1500);
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start);
+  setTimeout(start, 1500);
+  /* If the first start ran off the early fallback while the page was
+     still settling, run the settle check once more after load. */
+  window.addEventListener('load', function () { setTimeout(settle, 1800); });
 })();
 </script>
 </body>

@@ -9173,7 +9173,7 @@ const SECTION_SPONSORS = [
   { section: 'outdoors', spot: 2, after: 'fishwx-card',     business: null },
   { section: 'outdoors', spot: 3, after: 'tracker-card', business: null },
   { section: 'outdoors', spot: 4, after: 'air-card',       business: null },
-  { section: 'more',     spot: 1, after: 'add-event-card', business: 'Modern Artifacts' }, /* Item 4k(4): moved up under the Add-an-event card, restyled as the KIL-style strip */
+  { section: 'more',     spot: 1, after: 'add-event-card', business: 'Modern Artifacts' }, /* Preview build: shown taken under the Add-an-event card as a full founding-style cell with its full-card sheet */
   { section: 'more',     spot: 2, after: 'sister-card',   business: null },
   { section: 'more',     spot: 3, after: 'watch-card',     business: null },
   { section: 'more',     spot: 4, after: 'about-card',     business: null }

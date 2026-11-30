@@ -3213,10 +3213,12 @@ document.documentElement.setAttribute("data-theme",t);})();
 .ss-badge{position:absolute;top:10px;right:10px;z-index:3;display:inline-flex;align-items:center;height:27px;padding:0 11px;background:linear-gradient(165deg,#ffffff 0%,#e4e7ed 35%,#b7bdc8 72%,#d8dce3 100%);border:1px solid rgba(84,92,106,.6);border-radius:4px;box-shadow:0 3px 6px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.9);color:#2b3038;font-size:.66rem;font-weight:800;letter-spacing:.07em;white-space:nowrap}
 #modern-artifacts-card .otl-logo-box img,#ma-sheet .otl-logo-box img{width:auto;max-width:calc(100% - 20px);height:104px;object-fit:contain;border-radius:6px}
 /* Desktop fix: in-flow this cell spans the full content width, so the
-   logo box is capped at founding-panel box width (~340px) and centered
-   instead of stretching wall to wall; under that width (phones) the
-   rule never binds and the box keeps its natural full-cell width. */
-#modern-artifacts-card .otl-logo-box{max-width:340px;margin-inline:auto}
+   logo box takes the founding-panel box width (340px) and centers
+   instead of stretching wall to wall. It is a width, not just a cap:
+   the cell is a column flex, and auto side margins alone would shrink
+   the box to the logo. max-width:100% keeps phones full-cell width,
+   where the box already reads right, so phone rendering is unchanged. */
+#modern-artifacts-card .otl-logo-box{width:340px;max-width:100%;margin-inline:auto}
 #modern-artifacts-card{scroll-margin-top:84px}
 #modern-artifacts-card.ma-highlight{animation:ma-pulse 1.15s ease-in-out 2}
 @keyframes ma-pulse{0%,100%{box-shadow:0 4px 10px rgba(23,26,30,.12),0 16px 38px rgba(23,26,30,.22),0 30px 60px rgba(23,26,30,.13)}50%{box-shadow:0 0 0 5px rgba(232,93,4,.92),0 0 42px rgba(232,93,4,.7),0 16px 38px rgba(23,26,30,.22)}}

@@ -72,12 +72,14 @@
     if (ev) { ev.preventDefault(); ev.stopPropagation(); }
     if (media.classList.contains('playing')) return;
     var id = media.getAttribute('data-youtube-id');
+    var img = media.querySelector('.nws-img');
     var iframe = document.createElement('iframe');
-    iframe.className = 'nws-img nws-frame';
+    iframe.className = 'nws-frame';
     iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
     iframe.title = 'Video: king tide surge sweeps a man and his dog at Cannon Beach';
     iframe.setAttribute('allow', 'accelerometer; autoplay; encrypted-media; picture-in-picture');
     iframe.setAttribute('allowfullscreen', '');
+    if (img) img.remove();
     media.appendChild(iframe);
     media.classList.add('playing');
     badge.setAttribute('aria-label', 'Video playing');

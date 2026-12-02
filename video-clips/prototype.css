@@ -63,11 +63,17 @@ body{
 }
 
 /* --- NEW: clip treatment --- */
-.nws-media{position:relative;display:block}
+/* The media wrapper IS the slot: it carries the exact heights .nws-img has
+   at each breakpoint, so the card never grows or shifts. On play the photo
+   is removed from the DOM and the iframe fills the same box. */
+.nws-media{position:relative;display:block;height:88px}
+.nws-media .nws-img{height:100%}
+@media (min-width:900px){.nws-media{height:106px}}
+@media (min-width:1200px){.nws-media{height:132px}}
+@media (min-width:1500px){.nws-media{height:156px}}
 .nws-vid{background:#101510}
 .nws-frame{border:0;background:#101510}
-.nws-media.playing .nws-img:first-child{visibility:hidden}
-.nws-media .nws-frame{position:absolute;inset:0;height:100%}
+.nws-media .nws-frame{position:absolute;inset:0;width:100%;height:100%}
 .vid-badge{
   position:absolute;left:8px;bottom:8px;z-index:3;
   width:34px;height:34px;border-radius:50%;

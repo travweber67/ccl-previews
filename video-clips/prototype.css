@@ -65,6 +65,9 @@ body{
 /* --- NEW: clip treatment --- */
 .nws-media{position:relative;display:block}
 .nws-vid{background:#101510}
+.nws-frame{border:0;background:#101510}
+.nws-media.playing .nws-img:first-child{visibility:hidden}
+.nws-media .nws-frame{position:absolute;inset:0;height:100%}
 .vid-badge{
   position:absolute;left:8px;bottom:8px;z-index:3;
   width:34px;height:34px;border-radius:50%;

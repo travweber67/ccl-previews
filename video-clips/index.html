@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>Video Clip Prototype — Columbia County Live</title>
+<title>Video Clip Prototype — Tillamook County Live</title>
 <link rel="stylesheet" href="prototype.css">
 </head>
 <body>
@@ -18,24 +18,21 @@
   <div class="news-scroll">
     <div class="news-scroll-track">
       <a class="nws-card" href="#news-card" data-news-idx="0">
-        <span class="nws-media" data-clip>
-          <video class="nws-img nws-vid" poster="civic-pride-poster.jpg" preload="none" muted loop playsinline disablepictureinpicture aria-label="Animated paper-cutout illustration: volunteers cleaning up a park">
-            <source src="civic-pride-clip.webm" type="video/webm">
-            <source src="civic-pride-clip.mp4" type="video/mp4">
-          </video>
+        <span class="nws-media" data-embed data-youtube-id="dgdg8gNr1lE">
+          <img class="nws-img" src="https://tillamookcountylive.com/img/news/cannon-beach-king-tide.jpg" alt="" loading="lazy" decoding="async">
           <span class="vid-badge" role="button" tabindex="0" aria-label="Play video clip"></span>
-          <span class="vid-chip">0:10</span>
+          <span class="vid-chip">VIDEO</span>
         </span>
         <span class="nws-body">
-          <span class="nws-when">Mon, Nov 23</span>
-          <span class="nws-title">They Brought Civic Pride Back to Civic Pride Park</span>
-          <span class="nws-sum">Civic Pride Park in St. Helens lives up to its name again, and it took a little over two hours. The Columbia County Cleanup Crew scraped moss, cleared brush, and uncovered pavement at the park.</span>
-          <span class="nws-loc">Columbia County Live</span>
+          <span class="nws-when">Tue, Nov 24</span>
+          <span class="nws-title">A King Tide Wave Nearly Took a Man and His Dog at Cannon Beach</span>
+          <span class="nws-sum">Around 10:30 a.m. in Cannon Beach, a man standing on the beach-access stairs with his dog on a leash was hit by a surge that knocked both of them off their feet and dragged them along the seawall in the surf. Both got out without injury.</span>
+          <span class="nws-loc">Tillamook County Live</span>
         </span>
       </a>
     </div>
   </div>
-  <p class="proto-credit">Clip credit: Paper-cutout animation — generic illustration, not footage of the event (Columbia County Live, 2026). Verified by a separate agent before this preview, per the picture rule.</p>
+  <p class="proto-credit">Video credit: bystander footage released by the Cannon Beach Police Department as a safety warning, embedded from TRT World&rsquo;s YouTube upload through YouTube&rsquo;s official embed player. The video file stays on YouTube&rsquo;s servers; nothing is downloaded or re-hosted. Story photo: Bonnie Moreland via Wikimedia Commons, public domain.</p>
 </section>
 
 <section class="proto-sec">
@@ -43,12 +40,12 @@
   <div class="news-scroll">
     <div class="news-scroll-track">
       <a class="nws-card" href="#news-card" data-news-idx="0">
-        <img class="nws-img" src="civic-pride-poster.jpg" alt="" loading="lazy" decoding="async">
+        <img class="nws-img" src="https://tillamookcountylive.com/img/news/cannon-beach-king-tide.jpg" alt="" loading="lazy" decoding="async">
         <span class="nws-body">
-          <span class="nws-when">Mon, Nov 23</span>
-          <span class="nws-title">They Brought Civic Pride Back to Civic Pride Park</span>
-          <span class="nws-sum">Civic Pride Park in St. Helens lives up to its name again, and it took a little over two hours. The Columbia County Cleanup Crew scraped moss, cleared brush, and uncovered pavement at the park.</span>
-          <span class="nws-loc">Columbia County Live</span>
+          <span class="nws-when">Tue, Nov 24</span>
+          <span class="nws-title">A King Tide Wave Nearly Took a Man and His Dog at Cannon Beach</span>
+          <span class="nws-sum">Around 10:30 a.m. in Cannon Beach, a man standing on the beach-access stairs with his dog on a leash was hit by a surge that knocked both of them off their feet and dragged them along the seawall in the surf. Both got out without injury.</span>
+          <span class="nws-loc">Tillamook County Live</span>
         </span>
       </a>
     </div>
@@ -57,44 +54,38 @@
 
 <div class="proto-notes">
   <ul>
-    <li><strong>Tap the ▶ badge</strong> — the clip plays, muted and looped. Tap the clip again to pause. Nothing downloads until you tap (<em>preload=&quot;none&quot;</em>), so the card costs zero extra data on arrival.</li>
-    <li><strong>Same slot, same size.</strong> The clip sits exactly where the photo sits today, on news cards and event cards alike. The still image is the poster: slow connection or no tap, the card looks like it does now.</li>
-    <li><strong>Small files.</strong> This 10-second clip is 0.53 MB as WebM and 0.44 MB as MP4 at 640×360, silent, 24 fps. Hard cap in the spec: 2 MB per clip.</li>
-    <li><strong>Never cached offline.</strong> Clips stay out of the app's offline cache by policy, so the installed app doesn't grow.</li>
-    <li><strong>Honest pictures only.</strong> Real footage first when it's legally ours to use; when it isn't, an obviously animated paper-cutout clip like this one — never anything that looks like real footage of a place or event it isn't.</li>
+    <li><strong>Tap the &#9654; badge</strong> &mdash; the story&rsquo;s real video loads and plays, right in the card. Nothing loads until you tap: no player, no data, the card arrives exactly as it does today with the story&rsquo;s photo in the slot.</li>
+    <li><strong>Embedded, never copied.</strong> The clip plays in YouTube&rsquo;s official embed player and the file stays on YouTube&rsquo;s servers. We never download or re-host anyone&rsquo;s video. If the uploader ever takes it down, the card simply goes back to the still photo.</li>
+    <li><strong>Same slot, same size.</strong> The video sits exactly where the photo sits today, on news cards and event cards alike. Card slot only &mdash; nothing bigger opens anywhere else.</li>
+    <li><strong>Real footage only.</strong> This is the actual bystander video Cannon Beach police released as a warning &mdash; the same clip the TV stations and papers ran. No generated video, no cartoon clips. Facts verified against People, the Statesman Journal, and Oregon Live reports of the Nov 24 incident.</li>
+    <li><strong>Never cached offline.</strong> Embeds stay out of the app&rsquo;s offline cache by policy, so the installed app doesn&rsquo;t grow.</li>
   </ul>
 </div>
 
 <script>
 (function () {
-  var media = document.querySelector('[data-clip]');
+  var media = document.querySelector('[data-embed]');
   if (!media) return;
-  var video = media.querySelector('video');
   var badge = media.querySelector('.vid-badge');
 
-  function setPlaying(on) {
-    media.classList.toggle('playing', on);
-    badge.setAttribute('aria-label', on ? 'Pause video clip' : 'Play video clip');
-  }
-  function toggle(ev) {
+  function play(ev) {
     if (ev) { ev.preventDefault(); ev.stopPropagation(); }
-    if (video.paused) { video.play(); } else { video.pause(); }
+    if (media.classList.contains('playing')) return;
+    var id = media.getAttribute('data-youtube-id');
+    var iframe = document.createElement('iframe');
+    iframe.className = 'nws-img nws-frame';
+    iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+    iframe.title = 'Video: king tide surge sweeps a man and his dog at Cannon Beach';
+    iframe.setAttribute('allow', 'accelerometer; autoplay; encrypted-media; picture-in-picture');
+    iframe.setAttribute('allowfullscreen', '');
+    media.appendChild(iframe);
+    media.classList.add('playing');
+    badge.setAttribute('aria-label', 'Video playing');
   }
-  badge.addEventListener('click', toggle);
+  badge.addEventListener('click', play);
   badge.addEventListener('keydown', function (ev) {
-    if (ev.key === 'Enter' || ev.key === ' ') toggle(ev);
+    if (ev.key === 'Enter' || ev.key === ' ') play(ev);
   });
-  video.addEventListener('click', toggle);
-  video.addEventListener('play', function () { setPlaying(true); });
-  video.addEventListener('pause', function () { setPlaying(false); });
-
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting && !video.paused) video.pause();
-      });
-    }, { threshold: 0.25 }).observe(media);
-  }
 })();
 </script>
 </body>

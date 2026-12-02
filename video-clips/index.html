@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Video Clip Prototype — Columbia County Live</title>
+<link rel="stylesheet" href="prototype.css">
+</head>
+<body>
+
+<header class="proto-head">
+  <h1>Small video clips — prototype</h1>
+  <p>One real news card, two ways. Nothing here is live; this page is a design preview.</p>
+</header>
+
+<section class="proto-sec">
+  <h2>With the clip (new)</h2>
+  <div class="news-scroll">
+    <div class="news-scroll-track">
+      <a class="nws-card" href="#news-card" data-news-idx="0">
+        <span class="nws-media" data-clip>
+          <video class="nws-img nws-vid" poster="civic-pride-poster.jpg" preload="none" muted loop playsinline disablepictureinpicture aria-label="Animated paper-cutout illustration: volunteers cleaning up a park">
+            <source src="civic-pride-clip.webm" type="video/webm">
+            <source src="civic-pride-clip.mp4" type="video/mp4">
+          </video>
+          <span class="vid-badge" role="button" tabindex="0" aria-label="Play video clip"></span>
+          <span class="vid-chip">0:10</span>
+        </span>
+        <span class="nws-body">
+          <span class="nws-when">Mon, Nov 23</span>
+          <span class="nws-title">They Brought Civic Pride Back to Civic Pride Park</span>
+          <span class="nws-sum">Civic Pride Park in St. Helens lives up to its name again, and it took a little over two hours. The Columbia County Cleanup Crew scraped moss, cleared brush, and uncovered pavement at the park.</span>
+          <span class="nws-loc">Columbia County Live</span>
+        </span>
+      </a>
+    </div>
+  </div>
+  <p class="proto-credit">Clip credit: Paper-cutout animation — generic illustration, not footage of the event (Columbia County Live, 2026). Verified by a separate agent before this preview, per the picture rule.</p>
+</section>
+
+<section class="proto-sec">
+  <h2>Today (still image only)</h2>
+  <div class="news-scroll">
+    <div class="news-scroll-track">
+      <a class="nws-card" href="#news-card" data-news-idx="0">
+        <img class="nws-img" src="civic-pride-poster.jpg" alt="" loading="lazy" decoding="async">
+        <span class="nws-body">
+          <span class="nws-when">Mon, Nov 23</span>
+          <span class="nws-title">They Brought Civic Pride Back to Civic Pride Park</span>
+          <span class="nws-sum">Civic Pride Park in St. Helens lives up to its name again, and it took a little over two hours. The Columbia County Cleanup Crew scraped moss, cleared brush, and uncovered pavement at the park.</span>
+          <span class="nws-loc">Columbia County Live</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="proto-notes">
+  <ul>
+    <li><strong>Tap the ▶ badge</strong> — the clip plays, muted and looped. Tap the clip again to pause. Nothing downloads until you tap (<em>preload=&quot;none&quot;</em>), so the card costs zero extra data on arrival.</li>
+    <li><strong>Same slot, same size.</strong> The clip sits exactly where the photo sits today, on news cards and event cards alike. The still image is the poster: slow connection or no tap, the card looks like it does now.</li>
+    <li><strong>Small files.</strong> This 10-second clip is 0.53 MB as WebM and 0.44 MB as MP4 at 640×360, silent, 24 fps. Hard cap in the spec: 2 MB per clip.</li>
+    <li><strong>Never cached offline.</strong> Clips stay out of the app's offline cache by policy, so the installed app doesn't grow.</li>
+    <li><strong>Honest pictures only.</strong> Real footage first when it's legally ours to use; when it isn't, an obviously animated paper-cutout clip like this one — never anything that looks like real footage of a place or event it isn't.</li>
+  </ul>
+</div>
+
+<script>
+(function () {
+  var media = document.querySelector('[data-clip]');
+  if (!media) return;
+  var video = media.querySelector('video');
+  var badge = media.querySelector('.vid-badge');
+
+  function setPlaying(on) {
+    media.classList.toggle('playing', on);
+    badge.setAttribute('aria-label', on ? 'Pause video clip' : 'Play video clip');
+  }
+  function toggle(ev) {
+    if (ev) { ev.preventDefault(); ev.stopPropagation(); }
+    if (video.paused) { video.play(); } else { video.pause(); }
+  }
+  badge.addEventListener('click', toggle);
+  badge.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Enter' || ev.key === ' ') toggle(ev);
+  });
+  video.addEventListener('click', toggle);
+  video.addEventListener('play', function () { setPlaying(true); });
+  video.addEventListener('pause', function () { setPlaying(false); });
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting && !video.paused) video.pause();
+      });
+    }, { threshold: 0.25 }).observe(media);
+  }
+})();
+</script>
+</body>
+</html>

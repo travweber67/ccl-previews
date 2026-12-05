@@ -5793,3 +5793,21 @@ html[data-theme="dark"] body.rd-home .news-row-more{color:#ffa04d}
 }
 .nwsx-readlink{font-weight:700;color:#b95e06;font-size:.85rem;text-decoration:none}
 .nwsx-readlink:hover{text-decoration:underline}
+
+/* Featured story card (lead story treatment, Dec 5 steer): big image,
+   headline, dek, byline + date, gold read button. Same card also mocks
+   the home-screen placement. */
+.nwsx-feature{padding:0;overflow:hidden;margin:0 0 14px;text-align:left}
+.nwsx-feature-media{position:relative}
+.nwsx-feature-media img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.nwsx-feature-chip{position:absolute;top:10px;left:10px;background:rgba(24,19,10,.85);color:#ffd98a;
+  font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+  padding:6px 10px;border-radius:999px}
+.nwsx-feature-credit{padding:6px 14px 0;margin:0}
+.nwsx-feature-body{padding:10px 14px 14px}
+.nwsx-feature-title{font-size:21px;font-weight:800;line-height:1.25;margin:0 0 6px}
+.nwsx-feature-dek{font-size:14.5px;line-height:1.5;color:var(--ink2);margin:0 0 8px}
+.nwsx-feature-meta{font-size:12px;color:var(--ink3);margin:0 0 12px}
+.nwsx-feature-btn{cursor:pointer}
+.nwsx-hometag{font-size:11px;color:var(--ink3);letter-spacing:.05em;text-transform:uppercase;margin:0 2px 6px}
+@media (min-width:700px){ .nwsx-feature-title{font-size:25px} .nwsx-feature-dek{font-size:15.5px} }

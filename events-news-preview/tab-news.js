@@ -47,12 +47,64 @@
     return 'Story from ' + (s.source || '') + ', gathered by the Oregon Civic Newsstand.';
   }
 
+  function longDate(dateStr) {
+    var d = new Date((dateStr || '') + 'T12:00:00');
+    if (isNaN(d.getTime())) return '';
+    return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+  }
+  function pickFeatured(list) {
+    /* The featured slot is for the lead story — in production this will
+       be the gated-woods exclusive. For the preview: the strongest CCL
+       original with full text on file. */
+    for (var i = 0; i < list.length; i++) {
+      var s = list[i];
+      if (s.source === 'Columbia County Live' && (s.summary || '').length > 600) return s;
+    }
+    return list[0] || null;
+  }
+  function featureHtml(s, onHome) {
+    var sp = splitStory(s);
+    var dek = sp.deck.length > 240 ? sp.deck.slice(0, sp.deck.lastIndexOf(' ', 240)) + '…' : sp.deck;
+    return (onHome ? '<p class="nwsx-hometag">Preview &mdash; featured story placement</p>' : '')
+      + '<article class="card nwsx-feature' + (onHome ? ' nwsx-feature-home' : '') + '">'
+      + (s.img ? '<div class="nwsx-feature-media"><img src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
+        + '<span class="nwsx-feature-chip">Featured story</span></div>'
+        + (s.img_credit ? '<p class="news-photo-credit nwsx-feature-credit">' + esc(s.img_credit) + '</p>' : '') : '')
+      + '<div class="nwsx-feature-body">'
+      + '<h3 class="nwsx-feature-title">' + esc(s.title) + '</h3>'
+      + (dek ? '<p class="nwsx-feature-dek">' + esc(dek) + '</p>' : '')
+      + '<p class="nwsx-feature-meta">' + (s.source ? 'By ' + esc(s.source) : '') + (s.date ? ' &middot; ' + esc(longDate(s.date)) : '') + '</p>'
+      + '<button class="btn-gold nwsx-feature-btn" type="button" data-feature-open="' + (onHome ? 'home' : 'tab') + '">Read the story</button>'
+      + '</div></article>';
+  }
+  function wireFeature(root, s) {
+    if (!root) return;
+    var btn = root.querySelector('[data-feature-open]');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      if (btn.getAttribute('data-feature-open') === 'home' && typeof cclShowView === 'function') {
+        cclShowView('more');
+        setTimeout(function () { openReader(s); }, 500);
+      } else {
+        openReader(s);
+      }
+    });
+  }
+
   var stories = [];
+  var featured = null;
   function render() {
     var upd = document.getElementById('tab-news-updated');
     if (upd && stories.length) upd.textContent = 'Updated ' + whenLabel(stories[0].date);
-    var top = stories.slice(0, TOP_N);
-    var rest = stories.slice(TOP_N);
+    featured = pickFeatured(stories);
+    var pool = featured ? stories.filter(function (s) { return s !== featured; }) : stories.slice();
+    var top = pool.slice(0, TOP_N);
+    var rest = pool.slice(TOP_N);
+
+    var fslot = document.getElementById('tab-news-feature');
+    if (fslot && featured) { fslot.innerHTML = featureHtml(featured, false); wireFeature(fslot, featured); }
+    var hslot = document.getElementById('home-news-feature');
+    if (hslot && featured) { hslot.innerHTML = featureHtml(featured, true); wireFeature(hslot, featured); }
 
     track.innerHTML = top.map(function (s, i) {
       var sp = splitStory(s);

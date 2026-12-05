@@ -1,0 +1,109 @@
+{
+ "fetched_at": "2026-12-05T20:57:56Z",
+ "sources": [
+  {
+   "name": "Oregon Civic Newsstand — Columbia County week view",
+   "status": "ok",
+   "note": "Republishes the county's newsrooms (Columbia County Spotlight et al.) filtered to Columbia County, with headline, link, date, categories and the story's own photo. CCL filter applied: picture required for the main flow, no politics, no heavy news, county-local only; no-picture stories passing every other filter are collected in news-candidates.json for the second-chance picture pass (Travis, 2026-11-21)."
+  },
+  {
+   "name": "Second-chance pictures (agent pass)",
+   "status": "ok",
+   "note": "1 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+  }
+ ],
+ "stories": [
+  {
+   "title": "Stoopid Burger to close Portland, St. Helens locations after financial struggles",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/12/05/stoopid-burger-to-close-portland-st-helens-locations-after-financial-struggles/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/12/Portland2C_Oregon2C_September_2025_-_040.jpg",
+   "date": "2026-12-05",
+   "summary": "Stoopid Burger’s return to a brick-and-mortar restaurant in Portland will be short-lived. The burger business, which traces its roots to a food truck launched in 2014, is closing both its […]",
+   "tier": "high"
+  },
+  {
+   "title": "Scappoose fire department collects $12.7K for Muscular Dystrophy Association",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/12/03/scappoose-fire-department-collects-12-7k-for-muscular-dystrophy-association/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/12/IMG_7704.jpeg",
+   "date": "2026-12-03",
+   "summary": "Scappoose firefighters asked community members to help them “Fill the Boot” with donations for the Muscular Dystrophy Association and raised a record amount of funds. Each year, the Scappoose Rural […]",
+   "tier": "high"
+  },
+  {
+   "title": "One of the Highway 30 Brothers Is Safe. The Other Is Still Out There.",
+   "source": "Columbia County Live",
+   "url": "https://facebook.com/groups/1500528176836781/permalink/4636441253245442/",
+   "img": "img/news/highway-30-dogs.jpg",
+   "date": "2026-12-03",
+   "summary": "This morning on Highway 30 near milepost 36, it took several neighbors working together to catch one of two big white dogs who had been roaming the highway near Tide Creek since last night. He is now with Columbia County Animal Control.\n\nHis brother is still out there. According to the residents who caught the first dog, the second was struck by a vehicle and ran off. Nobody has found him yet.\n\nThe pair first appeared in the county's Facebook groups on Wednesday night: two large white dogs with red collars near Tide Creek. The first post drew 64 reactions and 43 comments in the main Concerned Citizens group, and a second thread opened the same night in the Unfiltered group as drivers reported seeing them along the highway.\n\nBy Thursday morning the story had split in two. One dog is safe, and the resident who reported the catch, Shaila Ojeda, described him as \"sad without his friend.\"\n\nNeighbors around Nicolai and Fairview roads say the pair is familiar. Commenters say the two are seen roaming that area regularly, one calling it \"a daily occurrence.\" The threads kept moving all morning, with neighbors trading sightings and checking back for word. A commenter also posted a photo of the second dog on Thursday, writing, \"we had them last night and they left our place.\" He was alive and moving within the last day. As of Thursday afternoon, nobody has reported catching him.\n\nIf you see him, here is what helps. Call Columbia County dispatch at 503-397-1521 and say where and when you saw him. Do not chase him: a hurt, scared dog will run, and Highway 30 is the last place anyone wants him running. Slowing down near Tide Creek and milepost 36 helps too.\n\nColumbia County Live has asked Columbia County Animal Control to confirm how the caught dog is doing, whether officers are out looking for his brother, and whether an owner has come forward. Animal Control had not responded by the time this was published on Thursday. We will update this story when they answer, and the moment he is found.",
+   "img_origin": "licensed",
+   "img_credit": "File photo: a Great Pyrenees livestock guardian dog, the type neighbors describe. Not the dogs in this story. Photo: Don DeBold, CC BY 2.0, via Wikimedia Commons",
+   "tier": "high"
+  },
+  {
+   "title": "Parade, tree lighting at Rainier Winterfest",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/11/30/parade-tree-lighting-at-rainier-winterfest/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/11/416010210_122124366620053531_5537460915469007202_n.jpg",
+   "date": "2026-11-30",
+   "summary": "Rainier is embracing holiday cheer at its upcoming Winterfest celebration. The event kicks off with a parade of lights starting at 5 p.m. Sunday, Dec. 6. The parade begins at […]",
+   "tier": "high"
+  },
+  {
+   "title": "St. Helens Middle School PTO sets Parents Night Out event",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/12/04/st-helens-middle-school-pto-sets-parents-night-out-event/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/11/sthelensmiddleschool.jpg",
+   "date": "2026-12-04",
+   "summary": "Need to get some gift shopping done without prying little eyes? The St. Helens Middle School Parent Teacher Organization is hosting Parents Night Out from 4-7 p.m. Saturday, Dec. 19, […]",
+   "tier": "useful"
+  },
+  {
+   "title": "St. Helens sets Christmas in the Plaza event",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/12/03/st-helens-sets-christmas-in-the-plaza-event/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/12/121225-spl-christmasintheplaza-01.jpg",
+   "date": "2026-12-03",
+   "summary": "Celebrate the season along the St. Helens riverfront at the annual Christmas in the Plaza event. The free event is set for 4-8 p.m. Saturday, Dec. 12, in St. Helens’ […]",
+   "tier": "useful"
+  },
+  {
+   "title": "Vernonia’s Christmas in the Country Bazaar is coming up",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/11/28/vernonias-christmas-in-the-country-bazaar-is-coming-up/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/11/552ca667bd70b71655d7c04f38500cc8.jpg",
+   "date": "2026-11-28",
+   "summary": "From secret Santas to white elephants, find gifts for the holidays at Vernonia’s Christmas in the Country Bazaar. Set for 10 a.m. to 5 p.m. Saturday, Dec. 5, at the […]",
+   "tier": "useful"
+  },
+  {
+   "title": "Look! It’s old Saint Nick!",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/11/27/look-its-old-saint-nick/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/11/2025-11-1101-Edit201.jpg",
+   "date": "2026-11-27",
+   "summary": "Santa sightings! November 27 Holiday Express All aboard for a festive holiday train ride with Santa Claus and his elves. Pulled by a historic steam locomotive, the decorated, heated vintage […]",
+   "tier": "useful"
+  },
+  {
+   "title": "St. Helens weed shop Gnome Grown acquired by Western Oregon Dispensary",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/12/04/st-helens-weed-shop-gnome-grown-acquired-by-western-oregon-dispensary/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/12/IMG_9776.jpg",
+   "date": "2026-12-04",
+   "summary": "St. Helens’ downtown cannabis shop has new owners. Gnome Grown, which opened its 100 St. Helens Road location in 2021, has been acquired by Western Oregon Dispensary, according to an […]",
+   "tier": "routine"
+  },
+  {
+   "title": "Clatskanie has a new logo",
+   "source": "Columbia County Spotlight",
+   "url": "https://columbiacountyspotlight.com/2026/11/30/clatskanie-has-a-new-logo/",
+   "img": "https://columbiacountyspotlight.com/wp-content/uploads/sites/27/2026/11/925510812_122133203613481919_8886435294976915887_n.jpg",
+   "date": "2026-11-30",
+   "summary": "The “center of the universe” just got a fresh new look. Prompted by an upcoming website redesign scheduled for early 2027, Clatskanie has adopted a new official city logo. According […]",
+   "tier": "routine"
+  }
+ ]
+}

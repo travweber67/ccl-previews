@@ -3226,9 +3226,18 @@ document.documentElement.setAttribute("data-theme",t);})();
 <script src="trails-map/trails-map.js"></script>
 <script src="tab-news.js"></script>
 <script>
-/* PREVIEW ONLY: land on the Events & News tab so the new section is on screen. */
+/* PREVIEW ONLY: land on the Events & News tab so the new section is on screen.
+   Uses the tab button itself (the real user path) and retries until the
+   view is active — a single timed cclShowView call races the view-slide
+   animation and can land back on Today. */
 window.addEventListener('load', function () {
-  setTimeout(function () { if (typeof cclShowView === 'function') cclShowView('more'); }, 350);
+  var tries = 0;
+  var iv = setInterval(function () {
+    var more = document.getElementById('view-more');
+    if ((more && !more.hidden) || tries++ > 12) { clearInterval(iv); return; }
+    var btn = document.querySelector('[data-view-btn="more"]');
+    if (btn) btn.click();
+  }, 600);
 });
 </script>
 </body>

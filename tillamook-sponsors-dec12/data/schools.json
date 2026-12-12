@@ -1,0 +1,37 @@
+{
+ "board": "Tillamook County school closures and delays — a curated, hand-updated storm-day board. This file is NOT fetcher output and no automated feed exists for these districts; it is edited by hand on storm mornings only.",
+ "districts": [
+  {
+   "id": "tillamook",
+   "link_label": "District site",
+   "name": "Tillamook School District 9",
+   "note": "",
+   "status": "no_report",
+   "url": "https://www.tillamook.k12.or.us/"
+  },
+  {
+   "id": "neah-kah-nie",
+   "link_label": "District site",
+   "name": "Neah-Kah-Nie School District",
+   "note": "",
+   "status": "no_report",
+   "url": "https://www.nknsd.org/"
+  },
+  {
+   "id": "nestucca",
+   "link_label": "District site",
+   "name": "Nestucca Valley School District",
+   "note": "",
+   "status": "no_report",
+   "url": "https://www.nestucca.k12.or.us/"
+  },
+  {
+   "id": "nwresd",
+   "link_label": "NWRESD site",
+   "name": "Northwest Regional ESD (NWRESD)",
+   "note": "Regional programs follow NWRESD's own notices",
+   "status": "no_report",
+   "url": "https://www.nwresd.org/"
+  }
+ ]
+}

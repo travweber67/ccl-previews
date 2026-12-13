@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T21:32:49Z",
+ "fetched_at": "2026-12-13T17:03:10Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,40 +9,56 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "2 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "1 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
   {
-   "title": "Search Resumes on Highway 6 for Man Who Fell From Cliff Near Milepost 20",
+   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: SEARCH & RESCUE ON HWY. 6 STARTED LATE DEC. 11; US COAST GUARD ASSISTS, MAN WHO FELL INTO WILSON RIVER FOUND DECEASED SATURDAY AFTERNOON DEC. 12",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-search-us-coast-guard-assists-man-who-fell-into-wilson-river-found-deceased-saturday-afternoon-dec-12/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSOWilsonRiverSAR12.11.jpg",
+   "date": "2026-12-13",
+   "summary": "UPDATE 12/12/26 @5PM: Update on Hwy 6 Search and Rescue The United States Coast Guard was requested by Deputies to assist in searching for the male subject that was missing after...",
+   "tier": "high"
+  },
+  {
+   "title": "PELICAN BREWING LAUNCHES FUNDRAISING EFFORTS TO SUPPORT WILDLIFE CENTER OF THE NORTH COAST NAMESAKE PELICAN RESCUE EFFORTS",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/pelican-brewing-launches-fundraising-efforts-to-support-wildlife-center-of-the-north-coast-namesake-pelican-rescue-efforts/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/PelicanBrewDropOffDonations-960x1200.jpg",
+   "date": "2026-12-13",
+   "summary": "The Brown Pelicans need our help. In response to the recent situation regarding the Brown Pelicans who are stranded and malnourished along the Oregon Coast, Pelican Brewing Company is working alongside the...",
+   "tier": "high"
+  },
+  {
+   "title": "Commission approves 1st yelloweye rockfish harvest opportunity in 20+ years",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-in-20-years/article_25224d77-0087-5eb9-be59-d235ac4a0c53.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/1/7d/17dafff5-88cd-532c-843a-bc87acc42d4f/6b1dc2bd2b6df.image.png?resize=300%2C180",
+   "date": "2026-12-12",
+   "summary": "Recreational anglers will be able to catch and keep limited yelloweye rockfish next year for the first time in 20+ years after the Oregon Department of Fish and Wildlife Commission approved 2027 groundfish regulations.",
+   "tier": "high"
+  },
+  {
+   "title": "Man Who Fell From Cliff on Highway 6 Found Dead in Wilson River",
    "source": "Tillamook County Live",
    "url": "https://tillamookcountylive.com/stories/search-resumes-highway-6-man-fell-cliff-milepost-20/",
    "img": "img/news/highway6-tcso-sar-hero.jpg",
    "date": "2026-12-12",
-   "summary": "TILLAMOOK COUNTY, Ore. Search and rescue crews returned to Highway 6 near milepost 20 on Saturday morning to search for a 51-year-old man who fell from a cliff above the Wilson River on Friday night, the Tillamook County Sheriff's Office confirmed Saturday. Friday night's rescue effort was unsuccessful, and the search continued Saturday with Tillamook County Search and Rescue volunteers and deputies, with Oregon State Police assisting.\n\nUpdated Saturday, Dec. 12, with a statement from the Tillamook County Sheriff's Office posted at 11:39 a.m. This story will be updated as official information is released.\n\nThe sheriff's office said Tillamook County 911 received a call at about 8:36 p.m. Friday, Dec. 11, reporting that a 51-year-old man had fallen off the edge of a cliff on Highway 6 near milepost 20. Family members told responders they had stopped for a break and saw the man go off the edge, according to the statement.\n\nPersonnel immediately began searching and attempting a rescue, but darkness and the sheer steepness of the cliff hindered the effort, the sheriff's office said. A rope rescue team was deployed, drones with thermal cameras were used, and responders were staged downriver. The effort was unsuccessful Friday night.\n\nOn Saturday morning, Tillamook County Search and Rescue volunteers and deputies continued the search, Oregon State Police assisted, and additional resources were being coordinated, according to the sheriff's office.\n\nThe sheriff's office said it had no additional information to release and would release more when and if appropriate. The statement did not release the man's name, announce a road closure, or give guidance for volunteers. It did not say the man had been found.\n\nEarlier reports from scanner traffic and community members described the search in more detail. Those details are retained below, attributed to the people and pages that reported them. They have not all been confirmed by officials.\n\nAccording to a timestamped dispatch log shared in the Tillamook County Community Awareness group, search and rescue was toned out at 8:37 p.m. Friday, Dec. 11. The man's wife reported that they had pulled off the highway so he could use the bathroom and that he fell down the embankment. She told dispatch he had been unresponsive since falling and that she did not know where he was. That account comes from the scanner log, not from the sheriff's statement.\n\nResponders were directed to a white minivan and a black SUV on the north, river side of the highway just east of milepost 20, near the footbridge area, according to the log. A fire unit relayed that it might be the same spot as an incident last summer, with a drop of roughly 35 feet straight down, and crews prepared for a possible water or rope rescue. Other scanner reports put the fall at 40 to 50 feet, and one commenter who followed the search overnight said crews later estimated the drop at 50 to 80 feet. The sheriff's statement did not give a height for the fall.\n\nAn Oregon State Police unit was among the first on scene, according to the log. Crews requested a rope rescue team and notified on-call search and rescue. By about 9 p.m., responders said they could see where the man had fallen and footprints leading toward the water, but they had been unable to locate him. Teams in life vests searched the embankment with flashlights, checked the footbridge area, and brought in a drone.\n\nAt about 9:30 p.m., one rescuer rappelled down the exact spot where the man was last seen, reaching the water without finding him, according to scanner reports posted in The Tillymook County Scanner & Community Page. By 10:06 p.m., crews were asking to search about a mile downriver and requesting more drones. Law enforcement also requested a chaplain to the scene.\n\nSearchers staged additional responders near milepost 12 late Friday, and teams worked the river as far down as milepost 12, according to commenters following the scanner traffic. Multiple people were still searching the bank and river, with drones in the air, at 10:40 p.m.\n\nAround midnight, most crews cleared for the night with no sign of the man, commenters reported, while a chief and Oregon State Police remained on scene for some time. The scanner page reported Saturday morning that the search was called off late Friday night, that a couple of law enforcement officers stayed on scene for a while, and that the search would continue Saturday.\n\nIt did. A commenter reported at 9:04 a.m. Saturday that crews were back on scene searching again, and a driver who passed the area about 8:30 a.m. said search and rescue was set up in the footbridge parking lot. \"Hoping daylight helps find him,\" the driver wrote. Another driver said Friday night that they had passed the area and came to the scanner page to find out what was going on.\n\nThe comment threads, more than 90 comments across the two posts by late Saturday morning, are mostly prayers for the man, his wife, and the rescue crews, and people asking how they can help. One commenter tagged a diver by name Saturday morning. The sheriff's statement included no call for volunteers, and the terrain that took this man, a steep drop to fast water in the dark, is dangerous for anyone untrained. Anyone with information about the incident should contact the Tillamook County Sheriff's Office rather than entering the river or climbing the embankment.\n\nTimeline, from the sheriff's statement and scanner and community reports: About 8:36 p.m. Friday, Dec. 11, Tillamook County 911 receives the call, the sheriff's office said. 8:37 p.m. Friday, search and rescue toned out near milepost 20, wife reports husband fell and is unresponsive, according to the scanner log. 8:46 p.m., responders directed to the vehicles east of milepost 20. About 9 p.m., footprints to the water, man not located, drone requested. About 9:30 p.m., rescuer rappels to the water at the last-seen spot, does not find him. 10:06 p.m., search extends about a mile downriver, more drones and a chaplain requested. 10:40 p.m., crews still searching bank and river. Around midnight, most crews clear, no sign of him. 8:30 a.m. Saturday, search and rescue set up in the footbridge parking lot. 9:04 a.m. Saturday, crews back on scene searching. 11:39 a.m. Saturday, the sheriff's office confirms the fall, says Friday's effort was unsuccessful, and says the search continued Saturday morning.\n\nTips, corrections, and official information: travis@columbiacountylive.com. This story will be updated as official information is released.",
+   "summary": "Updated Saturday, Dec. 12, with an update from the Tillamook County Sheriff's Office posted at 4:16 p.m.\n\nTILLAMOOK COUNTY, Ore. — The 51-year-old man who fell from a cliff above the Wilson River near milepost 20 on Highway 6 Friday night was found dead Saturday, the Tillamook County Sheriff's Office said.\n\nDeputies asked the U.S. Coast Guard to assist in the search, and a Coast Guard helicopter located the man, deceased, about 6 miles downstream from where he fell into the Wilson River, the sheriff's office said in its Saturday afternoon update. The helicopter also assisted in the recovery and extraction of his body.\n\n\"I am very proud of the Sheriff's Office's Search and Rescue volunteers and our deputies. I am incredibly grateful to all the partner agencies that assisted in the search as well. Our hearts go out to this man's family and we extend our deepest condolences during this trying time,\" Sheriff Joshua Brown said in the update.\n\nThe sheriff's office said it will not release the man's name out of respect for his family and has no further information to release at this time.\n\nThe search began Friday night after Tillamook County 911 received a call at about 8:36 p.m. reporting that the man had fallen off the edge of a cliff near milepost 20, the sheriff's office said in an earlier statement Saturday. Family members told responders they had stopped for a break and saw the man go off the edge. Rope rescue teams, drones with thermal cameras, and responders staged downriver searched through Friday night without finding him, and Tillamook County Search and Rescue volunteers and deputies, assisted by Oregon State Police, continued the search Saturday morning.\n\nEarlier reports from scanner traffic and community members described the search in more detail. Those details are retained below, attributed to the people and pages that reported them. They have not all been confirmed by officials.\n\nAccording to a timestamped dispatch log shared in the Tillamook County Community Awareness group, search and rescue was toned out at 8:37 p.m. Friday, Dec. 11. The man's wife reported that they had pulled off the highway so he could use the bathroom and that he fell down the embankment. She told dispatch he had been unresponsive since falling and that she did not know where he was. That account comes from the scanner log, not from the sheriff's statement.\n\nResponders were directed to a white minivan and a black SUV on the north, river side of the highway just east of milepost 20, near the footbridge area, according to the log. A fire unit relayed that it might be the same spot as an incident last summer, with a drop of roughly 35 feet straight down, and crews prepared for a possible water or rope rescue. Other scanner reports put the fall at 40 to 50 feet, and one commenter who followed the search overnight said crews later estimated the drop at 50 to 80 feet. The sheriff's statement did not give a height for the fall.\n\nAn Oregon State Police unit was among the first on scene, according to the log. Crews requested a rope rescue team and notified on-call search and rescue. By about 9 p.m., responders said they could see where the man had fallen and footprints leading toward the water, but they had been unable to locate him. Teams in life vests searched the embankment with flashlights, checked the footbridge area, and brought in a drone.\n\nAt about 9:30 p.m., one rescuer rappelled down the exact spot where the man was last seen, reaching the water without finding him, according to scanner reports posted in The Tillymook County Scanner & Community Page. By 10:06 p.m., crews were asking to search about a mile downriver and requesting more drones. Law enforcement also requested a chaplain to the scene.\n\nSearchers staged additional responders near milepost 12 late Friday, and teams worked the river as far down as milepost 12, according to commenters following the scanner traffic. Multiple people were still searching the bank and river, with drones in the air, at 10:40 p.m.\n\nAround midnight, most crews cleared for the night with no sign of the man, commenters reported, while a chief and Oregon State Police remained on scene for some time. The scanner page reported Saturday morning that the search was called off late Friday night, that a couple of law enforcement officers stayed on scene for a while, and that the search would continue Saturday.\n\nIt did. A commenter reported at 9:04 a.m. Saturday that crews were back on scene searching again, and a driver who passed the area about 8:30 a.m. said search and rescue was set up in the footbridge parking lot. \"Hoping daylight helps find him,\" the driver wrote. Another driver said Friday night that they had passed the area and came to the scanner page to find out what was going on.\n\nThe comment threads, more than 90 comments across the two posts by late Saturday morning, are mostly prayers for the man, his wife, and the rescue crews, and people asking how they can help. One commenter tagged a diver by name Saturday morning. The sheriff's statement included no call for volunteers, and the terrain that took this man, a steep drop to fast water in the dark, is dangerous for anyone untrained. Anyone with information about the incident should contact the Tillamook County Sheriff's Office rather than entering the river or climbing the embankment.\n\nTimeline, from the sheriff's statement and scanner and community reports: About 8:36 p.m. Friday, Dec. 11, Tillamook County 911 receives the call, the sheriff's office said. 8:37 p.m. Friday, search and rescue toned out near milepost 20, wife reports husband fell and is unresponsive, according to the scanner log. 8:46 p.m., responders directed to the vehicles east of milepost 20. About 9 p.m., footprints to the water, man not located, drone requested. About 9:30 p.m., rescuer rappels to the water at the last-seen spot, does not find him. 10:06 p.m., search extends about a mile downriver, more drones and a chaplain requested. 10:40 p.m., crews still searching bank and river. Around midnight, most crews clear, no sign of him. 8:30 a.m. Saturday, search and rescue set up in the footbridge parking lot. 9:04 a.m. Saturday, crews back on scene searching. 11:39 a.m. Saturday, the sheriff's office confirms the fall, says Friday's effort was unsuccessful, and says the search continued Saturday morning. Saturday afternoon, Dec. 12 — A U.S. Coast Guard helicopter locates the man, deceased, about 6 miles downstream from where he fell and assists in recovering his body, the sheriff's office said in an update posted at 4:16 p.m. His name is not being released out of respect for his family.\n\nTips, corrections, and official information: travis@columbiacountylive.com. This story will be updated as official information is released.",
    "img_origin": "official",
    "img_credit": "Search and rescue personnel along the Wilson River below Highway 6 near milepost 20. Photo released by the Tillamook County Sheriff's Office.",
    "tier": "high"
   },
   {
-   "title": "WILDLIFE CENTER OF NORTH COAST: EMERGENCY ORDER EXPANDS RESCUE AREA FOR PELICANS; EMERGENCY PELICAN STRANDING RESPONSE OPERATION – HOW YOU CAN HELP CARE FOR INFLUX OF PELICANS",
+   "title": "OREGON DEPT. OF TRANSPORTATION (ODOT): Update U.S. 20: ODOT identifies repair plan for U.S. 20 collapse near Burnt Woods; Crews aim to reopen by early next week",
    "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-north-coast-emergency-order-expands-rescue-area-for-pelicans-emergency-pelican-stranding-response-operation-how-you-can-help-care-for-influx-of-pelicans/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WCNCWhatdodoPelicans-960x1200.jpg",
-   "date": "2026-12-10",
-   "summary": "Volunteers, Supplies, Fish, Donations – Wish List for Wildlife Center of North Coast (WCNC) Wildlife Center of the North Coast is expanding our reach to help more Brown Pelicans in need! WCNC...",
-   "tier": "high"
-  },
-  {
-   "title": "Crabbing Closed in Nestucca Bay; Netarts and Tillamook Bays Still Open",
-   "source": "Tillamook County Live",
-   "url": "https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone",
-   "img": "img/news/crab-closure.jpg",
-   "date": "2026-12-02",
-   "summary": "Recreational crabbing is closed in Nestucca Bay, and in all ocean and bay waters from Cape Lookout south to Tahkenitch Creek, after Dungeness crab samples came back with domoic acid above the safety threshold, the Oregon Department of Agriculture and the Oregon Department of Fish and Wildlife announced Wednesday. Crabbing stays open from the Washington border to Cape Lookout, which includes Tillamook Bay and Netarts Bay. Cooking does not remove the toxin, and reopening an area takes two consecutive tests below the safety limit. Before harvesting any shellfish, call the Shellfish Safety Hotline at 1-800-448-2474 or check the ODA recreational shellfish biotoxin closures page for the latest status.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of a Dungeness crab by Dan Boone via Wikimedia Commons, public domain (Tillamook County Live, 2026-12-02).",
-   "tier": "high"
+   "url": "https://www.tillamookcountypioneer.net/oregon-dept-of-transportation-odot-update-u-s-20-odot-identifies-repair-plan-for-u-s-20-collapse-near-burnt-woods-crews-aim-to-reopen-by-early-next-week/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/ODOTphotos-of-u-s-20-culvert-collapse-near-burnt-woods-_crop.jpg",
+   "date": "2026-12-12",
+   "summary": "A road collapse has closed U.S. 20 since Thursday December 10, 2026 near Burnt Woods west of Philomath. Passenger vehicles are being detoured via OR 180, Eddyville-Blodgett Road, while ODOT evaluates the...",
+   "tier": "useful"
   },
   {
    "title": "NORTH TILLAMOOK COUNTY FOOD BANK: Community Creativity and Generosity Help Build New Home for North County Food Bank",
@@ -63,31 +79,31 @@
    "tier": "useful"
   },
   {
-   "title": "Plans move ahead for Salmonberry Trail from Manning to Stub Stewart State Park",
-   "source": "Salmonberry Magazine",
-   "url": "https://www.salmonberrytrail.com/salmonberry-trail-council-supports-foundation-license-for-catalyst-loop-county-takes-comments-through-dec-22/",
-   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/PXL_20230626_175438028.jpg",
-   "date": "2026-12-11",
-   "summary": "The Salmonberry Trail Executive Council voted Nov. 30 to support a license agreement that would make the Salmonberry Trail Foundation the lead party for building, running and maintaining the Catalyst Loop, a planned stretch of trail from Manning to L.L. Stub Stewart State Park.",
-   "tier": "useful"
-  },
-  {
-   "title": "OREGON FOOD BANK TILLAMOOK SERVICES FREE HOLIDAY FOOD PANTRY POP-UP AT RED BARN AT TILLAMOOK CREAMERY DEC. 21",
+   "title": "WILDLIFE CENTER OF THE NORTH COAST: COASTWIDE APPROVAL FOR PELICAN RESCUES",
    "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/oregon-food-bank-tillamook-services-free-holiday-food-pantry-pop-up-at-red-barn-at-tillamook-creamery-dec-21/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OFBHolidayFoodPantry12.21spanish-928x1200.jpg",
-   "date": "2026-12-10",
-   "summary": "Oregon Food Bank Tillamook County Services wants to help spread the holiday cheer with a Free Holiday Food Pantry happening in Tillamook! Everyone is welcome, and no ID or qualifications are...",
-   "tier": "useful"
+   "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-the-north-coast-coastwide-approval-for-pelican-rescues/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WCNCPelicansMap-960x1200.jpg",
+   "date": "2026-12-13",
+   "summary": "As of December 11th, and after sustained advocacy, we have received written emergency authorization from ODFW to accept Brown Pelicans from the ENTIRE Oregon coastline. This is a huge step forward for...",
+   "tier": "routine"
   },
   {
-   "title": "Winter Storm Warning issued for the Cascades",
+   "title": "Man who fell from cliff along Highway 6 found dead on Wilson River",
+   "source": "Salmonberry Magazine",
+   "url": "https://www.salmonberrytrail.com/man-falls-from-cliff-along-highway-6-search-underway/",
+   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/tcso-waterfall-search.jpg",
+   "date": "2026-12-12",
+   "summary": "A 51-year-old man who fell from a cliff along Highway 6 near milepost 20 Friday night was found dead Saturday about 6 miles down the Wilson River from where he fell, the Tillamook County Sheriff's Office said.",
+   "tier": "routine"
+  },
+  {
+   "title": "Fast-eroding mountains add carbon to atmosphere, OSU research shows",
    "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/winter-storm-warning-issued-for-the-cascades/article_59178662-5f8a-5b23-8100-3198f27c40ef.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/3/f6/3f605dd1-4b24-513d-afbe-62a03bd42fb4/6b1a7001dbd26.image.png?resize=300%2C170",
-   "date": "2026-12-09",
-   "summary": "The National Weather Service has issued a Winter Storm Warning for the Cascades.",
-   "tier": "useful"
+   "url": "https://www.tillamookheadlightherald.com/news/fast-eroding-mountains-add-carbon-to-atmosphere-osu-research-shows/article_f206890d-c945-57b0-b78c-a33ed3699c20.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/73/573c0e13-2070-57bd-9e72-344f8c469ef0/6b1b5b860a650.image.png?resize=300%2C137",
+   "date": "2026-12-12",
+   "summary": "Mountains that erode slowly are best for pulling carbon dioxide from the atmosphere, whereas ones that erode quickly can be a source of carbon emissions, according to new research by Oregon State University scientists.",
+   "tier": "routine"
   },
   {
    "title": "How the National Diabetes Prevention Program and personalized coaching helped Marcia and Robin make lasting lifestyle changes",
@@ -96,33 +112,6 @@
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/30/830f3220-a098-11ef-8b6c-cf8e01f10e31/6732b46c94373.image.jpg?resize=300%2C202",
    "date": "2026-12-11",
    "summary": "When Robin learned that his A1c was in the prediabetes range and his doctor wanted to put him on medication, he and his wife, Marcia, began looking for ways to improve his health. Marcia initially wanted to participate in the…",
-   "tier": "routine"
-  },
-  {
-   "title": "OREGON STATE POLICE: REMAINS RECOVERED NEAR LINCOLN COUNTY DEC. 5 IDENTIFIED AS CYRUS BUCHHOLZ",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/oregon-state-police-remains-recovered-near-lincoln-county-dec-5-identified-as-cyrus-buchholz/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/06/thumb_2023.Final_Black_OSP_Logo-1.png",
-   "date": "2026-12-11",
-   "summary": "(Lincoln County, OR) – On Saturday, December 5, 2026, the Oregon State Police responded to the area of God’s Thumb in north Lincoln County following a report that a body had washed...",
-   "tier": "routine"
-  },
-  {
-   "title": "OREGON HEALTH AUTHORITY: Family Connects Oregon expands newborn, family support to four counties, includes Tillamook County",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/oregon-health-authority-family-connects-oregon-expands-newborn-family-support-to-four-counties-includes-tillamook-county/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OHAFamilyConnects.png",
-   "date": "2026-12-09",
-   "summary": "Federally funded expansion will bring newborn nurse home visits, provide connections to community resources (PORTLAND, OR)—More rural families will soon have access to support during their babies’ first weeks of...",
-   "tier": "routine"
-  },
-  {
-   "title": "Pump prices dropping below $3 a gallon",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/pump-prices-dropping-below-3-a-gallon/article_895a580b-5f10-5a82-95d3-cb2181f28780.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/d3/dd36fd42-eafa-5441-83b2-fee67e6305a6/6b18d130c73db.image.png?resize=300%2C340",
-   "date": "2026-12-09",
-   "summary": "The average price for regular gas in Oregon has dipped below $4 a gallon for the first time since March 4, according to the latest American Automobile Association (AAA) survey.",
    "tier": "routine"
   }
  ]

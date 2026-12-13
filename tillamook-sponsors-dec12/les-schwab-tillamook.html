@@ -36,7 +36,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="alternate" type="application/rss+xml" title="Tillamook County Live — Stories" href="/feed.xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=98">
+<link rel="stylesheet" href="style.css?v=101">
 <link rel="stylesheet" href="merch.css?v=1">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=2">
@@ -243,13 +243,14 @@ document.documentElement.setAttribute("data-theme",t);})();
   <p class="founding-foot" data-i18n="fsfoot">Every founding sponsor keeps a permanent &ldquo;Founding Sponsor &middot; 2026&rdquo; badge — even if they later change tiers. Founding closes January 31, 2027 — after that, no new founding sponsors ever.</p>
 </div>
 <div class="founding-cells">
-<article class="founding-cell taken in-flow demo-card" id="les-schwab-tillamook-card" aria-label="Founding sponsor, spot 1 of 4: Les Schwab Tire Center">
+<article class="founding-cell taken in-flow demo-card" id="les-schwab-tillamook-card" data-otl-cell aria-label="Founding sponsor, spot 1 of 4: Les Schwab Tire Center">
   <img class="founding-ribbon cell-ribbon" src="img/founding-ribbon.png" alt="Founding Sponsor" title="Founding Sponsor">
   <div class="otl-logo-box demo-logo-box"><div><div class="demo-logo-name">Les Schwab Tire Center</div><div class="demo-logo-town">Tillamook, Oregon</div></div></div>
   <p class="cell-eyebrow">Founding Sponsor &middot; Spot 1 of 4</p>
   <h3>Les Schwab Tire Center <span class="dir-badge">Founding business</span></h3>
   <p>Tires, brakes, alignment and storm-season road help on Main Ave in Tillamook.<br>1220 Main Ave, Tillamook<br><a class="otl-tel" href="tel:+15038425543">(503) 842-5543</a></p>
   <a class="founding-cta" href="https://www.lesschwab.com/stores/or/tillamook/1220-main-ave" target="_blank" rel="noopener">Visit Les Schwab Tire Center &rarr;</a>
+  <button class="otl-more" type="button" data-otl-open aria-haspopup="dialog" aria-controls="otl-sheet" aria-expanded="false">See hours &amp; what&rsquo;s on &rarr;</button>
 </article>
 <article class="founding-cell invite in-flow">
   <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span data-i18n="fslogohere">Your logo here</span></div>
@@ -1544,6 +1545,42 @@ document.documentElement.setAttribute("data-theme",t);})();
      from her directory listing; her listing itself, photo included,
      stays unchanged. -->
 <div class="sheet-backdrop" id="otl-backdrop" hidden></div>
+<aside class="getapp-sheet otl-sheet" id="otl-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="otl-sheet-title">
+  <div class="getapp-head">
+    <span class="getapp-title" id="otl-sheet-title">Les Schwab Tire Center</span>
+    <button class="drawer-close" id="otl-close" type="button" aria-label="Close the Les Schwab Tire Center card">✕</button>
+  </div>
+  <div class="otl-sheet-body">
+    <article class="otl-card">
+      <img class="founding-ribbon sheet-ribbon" src="img/founding-ribbon.png" alt="Founding Sponsor" title="Founding Sponsor">
+      <img src="img/tc/cape-meares-lighthouse-wide.jpg" alt="Cape Meares Lighthouse, west of Tillamook." loading="lazy" decoding="async" style="width:100%;height:180px;object-fit:cover;display:block">
+      <div class="otl-body">
+        <div class="otl-logo-box demo-logo-box" style="margin-bottom:16px"><div><div class="demo-logo-name">Les Schwab Tire Center</div><div class="demo-logo-town">Tillamook, Oregon</div></div></div>
+        <h3>Les Schwab Tire Center <span class="dir-badge">Founding Sponsor &middot; Preview</span></h3>
+        <p class="otl-tag">Tires, brakes and storm-season road help</p>
+        <p class="otl-blurb">Tire and automotive service center on Main Ave in Tillamook, offering new tires, alignments, brakes and other essential automotive care.</p>
+        <div class="otl-grid">
+          <div>
+            <h4>Hours</h4>
+            <table class="otl-hours"><tr><td>Monday – Friday</td><td>7 AM – 6 PM</td></tr><tr><td>Saturday</td><td>7 AM – 5 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table>
+            <p class="small" style="margin-top:8px">Hours from the Tillamook store page at lesschwab.com. Peak winter service time; call for extended hours.</p>
+          </div>
+          <div>
+            <h4>What&rsquo;s on</h4>
+            <ul class="otl-list"><li>New tires</li><li>Alignments</li><li>Brakes</li><li>Essential automotive care</li></ul>
+          </div>
+        </div>
+        <div class="otl-actions">
+          <a class="founding-cta" style="background:var(--accent);border-color:var(--accent);color:#fff" href="tel:+15038425543">Call (503) 842-5543</a>
+          <a class="founding-cta alt" style="color:var(--accent-dark);border-color:var(--accent)" href="https://www.lesschwab.com/stores/or/tillamook/1220-main-ave" target="_blank" rel="noopener">www.lesschwab.com/stores/or/tillamook/1220-main-ave</a>
+          <a class="founding-cta alt" style="color:var(--accent-dark);border-color:var(--accent)" href="https://www.google.com/maps/search/?api=1&amp;query=Les+Schwab+Tire+Center+1220+Main+Ave,+Tillamook+OR" target="_blank" rel="noopener">1220 Main Ave, Tillamook</a>
+        </div>
+        <p class="small" style="margin-top:10px">Cape Meares Lighthouse, west of Tillamook. Photo from the Tillamook County Live library; your own photo and logo go here when you claim the spot.</p>
+      </div>
+    </article>
+  </div>
+</aside>
+
 
 
 <div class="wall-overlay" id="wall-overlay" hidden role="dialog" aria-modal="true" aria-label="County wall display — the county's answers, big and rotating">
@@ -1594,7 +1631,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=98"></script>
+<script src="app.js?v=101"></script>
 <script src="tab-news.js?v=5" defer></script>
 <script src="merch.js?v=1" defer></script>
 
@@ -1610,6 +1647,10 @@ document.documentElement.setAttribute("data-theme",t);})();
 .demo-logo-town{margin-top:5px;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#7a3c00}
 .demo-card{scroll-margin-top:84px}
 .demo-card .cell-ribbon{position:absolute;top:10px;right:10px;width:44px;z-index:3}
+.demo-card .otl-more{color:#b05e00 !important;font-weight:800}
+.demo-card .otl-more:hover{color:#8a4a00 !important}
+.otl-card{position:relative}
+.otl-card .sheet-ribbon{position:absolute;top:10px;right:10px;width:44px;z-index:3}
 .demo-card.demo-highlight{animation:demo-pulse 1.15s ease-in-out 2}
 @keyframes demo-pulse{0%,100%{box-shadow:0 4px 10px rgba(35,30,22,.12),0 16px 38px rgba(35,30,22,.22),0 30px 60px rgba(35,30,22,.13)}50%{box-shadow:0 0 0 5px rgba(232,93,4,.92),0 0 42px rgba(232,93,4,.7),0 16px 38px rgba(35,30,22,.22)}}
 </style>

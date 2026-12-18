@@ -1,0 +1,244 @@
+{
+ "fetched_at": "2026-12-18T01:03:42Z",
+ "sources": [
+  {
+   "name": "City of St. Helens calendar (CivicPlus)",
+   "status": "ok",
+   "note": "5 events in the next 14 days."
+  },
+  {
+   "name": "City of Scappoose calendar (CivicPlus)",
+   "status": "ok",
+   "note": "3 events in the next 14 days."
+  },
+  {
+   "name": "Columbia County calendar (EvoGov)",
+   "status": "ok",
+   "note": "7 upcoming events extracted from the rendered December 2026 county calendar (headless Chromium); each event's time comes from its own event page."
+  },
+  {
+   "name": "Scappoose Public Library events (Plone)",
+   "status": "ok",
+   "note": "16 library events in the next 14 days."
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-17",
+   "time": "6:00 PM",
+   "title": "Board Game Night",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/board-game-night-4/2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "11:00 AM",
+   "title": "Crown Z Trail Advisory Committee",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102776/"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "4:00 PM",
+   "title": "Teen Program: Cookie Decorating & Card Making",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/teen-program-cookie-decorating-card-making"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "1:00 PM",
+   "title": "Jail Operating Citizens Advisory Committee",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/101925/"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "1:00 PM",
+   "title": "Maker Friday",
+   "source": "City of St. Helens",
+   "url": "https://www.sthelensoregon.gov/Calendar.aspx?EID=771"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:30 AM",
+   "title": "Story Time",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/story-time/2026-12-18"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "2:00 PM",
+   "title": "Writing Group",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/writing-group-3/2026-12-20"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "All Day Event",
+   "title": "***No City Council meeting*** (Verify meetings, get virtual meeting details, and more meeting information can be found on our website at www.scappoose.gov.)",
+   "source": "City of Scappoose",
+   "url": "https://www.scappoose.gov/Calendar.aspx?EID=388"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "3:00 PM",
+   "title": "Maker Monday",
+   "source": "City of St. Helens",
+   "url": "https://www.sthelensoregon.gov/Calendar.aspx?EID=722"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "6:00 PM",
+   "title": "True Crime Book Club: The Man From The Train",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/true-crime-book-club-the-man-from-the-train"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "6:00 PM",
+   "title": "Fiber Friends",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/fiber-friends-7/2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:30 AM",
+   "title": "Music and Movement",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/music-and-movement-2/2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "3:30 PM",
+   "title": "Teen & Tween Drop-In",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/teen-tween-drop-in/2026-12-22"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:00 AM",
+   "title": "Board of Commissioners Meeting",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102889/"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "1:00 PM",
+   "title": "Board of County Commissioners Work Session",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102897/"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "2:00 PM",
+   "title": "LEGO Open Play",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/lego-open-play-5/2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:00 AM",
+   "title": "Produce Distribution",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/produce-distribution-6/2026-12-23"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "All Day Event",
+   "title": "Christmas Eve - CLOSED",
+   "source": "City of St. Helens",
+   "url": "https://www.sthelensoregon.gov/Calendar.aspx?EID=376"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "8:00 AM",
+   "title": "Christmas Eve ~ City offices closed",
+   "source": "City of Scappoose",
+   "url": "https://www.scappoose.gov/Calendar.aspx?EID=398"
+  },
+  {
+   "date": "2026-12-24",
+   "time": null,
+   "title": "Closed for Christmas",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/closed-for-christmas-6"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "",
+   "title": "Non-Essential County Offices Closed-Furlough",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/100444/"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "All Day Event",
+   "title": "Christmas Day - CLOSED",
+   "source": "City of St. Helens",
+   "url": "https://www.sthelensoregon.gov/Calendar.aspx?EID=320"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "8:00 AM",
+   "title": "Christmas Day ~ City offices closed",
+   "source": "City of Scappoose",
+   "url": "https://www.scappoose.gov/Calendar.aspx?EID=320"
+  },
+  {
+   "date": "2026-12-25",
+   "time": null,
+   "title": "Closed for Christmas",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/closed-for-christmas-6"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "3:00 PM",
+   "title": "Maker Monday",
+   "source": "City of St. Helens",
+   "url": "https://www.sthelensoregon.gov/Calendar.aspx?EID=723"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "6:00 PM",
+   "title": "Fiber Friends",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/fiber-friends-7/2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "10:30 AM",
+   "title": "Music and Movement",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/music-and-movement-2/2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "3:30 PM",
+   "title": "Teen & Tween Drop-In",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/teen-tween-drop-in/2026-12-29"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:00 AM",
+   "title": "Board of Commissioners Meeting",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102890/"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "1:00 PM",
+   "title": "Board of County Commissioners Work Session",
+   "source": "Columbia County",
+   "url": "https://www.columbiacountyor.gov/events/102898/"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2:00 PM",
+   "title": "LEGO Open Play",
+   "source": "Scappoose Public Library",
+   "url": "https://www.scappooselibrary.org/news-events/lego-open-play-5/2026-12-30"
+  }
+ ]
+}

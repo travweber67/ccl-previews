@@ -1,71 +1,47 @@
 {
- "fetched_at": "2026-12-18T02:50:32Z",
+ "fetched_at": "2026-12-18T03:03:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions inside the county box.",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions inside the county box.",
  "ships": [
   {
-   "mmsi": 367496010,
-   "name": "DELIVERANCE",
-   "lat": 46.09446,
-   "lon": -122.92586,
-   "sog_kn": 0.6,
-   "cog": 288.2,
+   "mmsi": 367653630,
+   "name": "OSCAR B",
+   "lat": 46.14751,
+   "lon": -123.38262,
+   "sog_kn": 7.9,
+   "cog": 219.7,
    "heading": 511,
    "nav_status": 0,
-   "updated": "2026-12-18 02:50:44.123143468 +0000 UTC"
+   "updated": "2026-12-18 03:04:38.178298683 +0000 UTC"
   },
   {
-   "mmsi": 367642530,
-   "name": "BO BRUSCO",
-   "lat": 46.08973,
-   "lon": -122.92899,
+   "mmsi": 367380280,
+   "name": "WESTERN STAR",
+   "lat": 46.15707,
+   "lon": -123.40235,
    "sog_kn": 0,
-   "cog": 251.6,
-   "heading": 101,
+   "cog": 360,
+   "heading": 134,
    "nav_status": 0,
-   "updated": "2026-12-18 02:50:46.821720052 +0000 UTC"
+   "updated": "2026-12-18 03:04:41.77995281 +0000 UTC"
   },
   {
-   "mmsi": 367309480,
-   "name": "W E IVANOFF",
-   "lat": 46.09439,
-   "lon": -122.92598,
-   "sog_kn": 0.4,
-   "cog": 262.5,
-   "heading": 217,
-   "nav_status": 0,
-   "updated": "2026-12-18 02:50:47.940729525 +0000 UTC"
-  },
-  {
-   "mmsi": 368202070,
-   "name": "TERILYN",
-   "lat": 46.10678,
-   "lon": -122.95891,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 130,
-   "nav_status": 0,
-   "updated": "2026-12-18 02:50:51.791296501 +0000 UTC"
-  },
-  {
-   "mmsi": 367363590,
-   "name": "CLARKSTON",
-   "lat": 45.91892,
-   "lon": -122.80921,
-   "sog_kn": 5.2,
-   "cog": 174,
-   "heading": 170,
-   "nav_status": 0,
-   "updated": "2026-12-18 02:50:59.076034669 +0000 UTC"
+   "mmsi": 367476050,
+   "name": "CLACKAMAS",
+   "lat": 46.09421,
+   "lon": -122.92576,
+   "type_code": 52,
+   "destination": "US^03F8>02T9",
+   "updated": "2026-12-18 03:04:47.927939761 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
    "lat": 46.20113,
-   "lon": -123.38692,
+   "lon": -123.3869,
    "type_code": 52,
    "destination": "SEATTLE WA",
-   "updated": "2026-12-18 02:51:00.153574453 +0000 UTC"
+   "updated": "2026-12-18 03:04:56.276016581 +0000 UTC"
   }
  ]
 }

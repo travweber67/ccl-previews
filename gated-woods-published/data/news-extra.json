@@ -7,10 +7,17 @@
    "docs": [
     {
      "after": "Public land is about 6 percent, and Oregon sets no ownership limit",
-     "alt": "Chart: who owns Columbia County forestland. Weyerhaeuser 37 percent, other private owners 57 percent, public 6 percent.",
-     "caption": "Who owns the woods, not where the public may go. Ownership and access are different questions: this chart shows ownership only. Weyerhaeuser holds about 37 percent of Columbia County forestland; private owners combined hold 94 percent.",
-     "img": "img/news/gated-woods-ownership.png",
-     "source": "Sources: Oregon Forest Resources Institute via OSU Extension; Columbia County parcel records, 2026."
+     "alt": "Chapter graphic: Who owns the county woods? Oregon map highlighting Columbia County and donut showing Weyerhaeuser about 37 percent, nearly 137,000 acres. An ownership estimate, not a map of what is closed.",
+     "caption": "Who owns the woods, not where the public may go. Ownership and access are different questions: this graphic shows ownership only. Weyerhaeuser holds about 37 percent of Columbia County forestland, nearly 137,000 acres.",
+     "img": "img/news/gated-woods-ownership-chapter.png",
+     "source": "Source: County Live analysis of April 2026 parcel records and estimated county forest acreage. Map shows county boundary, not individual parcels."
+    },
+    {
+     "after": "across 125,749 acres",
+     "alt": "Chapter graphic: What does it cost to go back? Motorized permit $375 with gate key and camping included. Walk-in permit $125, day use only, no camping. Gate outside St. Helens with Manulife signage.",
+     "caption": "What does it cost to go back? The $375 permit is motorized access with a gate key and camping. Walking in is $125, day use only, no camping. The gate pictured carries Manulife signage; prices shown are Weyerhaeuser Columbia-Washington Counties permit area.",
+     "img": "img/news/gated-woods-permit-chapter.png",
+     "source": "2026-27 permit listing: Weyerhaeuser Recreation. Photo: Travis Weber / Columbia County Live."
     },
     {
      "after": "The comment card here blurs the face and name",

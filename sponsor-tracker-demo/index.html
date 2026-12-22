@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Sponsor Tracker Dashboard</title>
+<style>
+:root{color-scheme:light dark;--bg:#eef2ee;--surface:#ffffff;--surface2:#f4f7f4;--text:#1a2420;--dim:#4b5a53;--border:#d8e0d8;--accent:#14532d;--on-accent:#ffffff;--amber:#b45309;--amber-bg:#fef3c7;--brick:#b91c1c;--brick-bg:#fee2e2;--green-bg:#dcfce7}
+@media (prefers-color-scheme:dark){:root{--bg:#101613;--surface:#1a211c;--surface2:#222b24;--text:#eef4ee;--dim:#a7b8ab;--border:#2e3a30;--accent:#4ade80;--on-accent:#0b1f12;--amber:#fbbf24;--amber-bg:#3a2c07;--brick:#f87171;--brick-bg:#3b1111;--green-bg:#14301d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,select,summary,input:not([type="checkbox"]):not([type="radio"]){min-height:2.25rem;font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none}
+a{color:var(--accent)}
+.serif{font-family:Georgia,"Times New Roman",serif}
+.tnum{font-variant-numeric:tabular-nums}
+main{max-width:64rem;margin:0 auto;width:100%;padding:0 1rem 4rem}
+header{padding:1.5rem 0 1rem}
+.kicker{font-size:.875rem;font-weight:600;color:var(--accent);margin:0}
+h1{font-size:1.875rem;line-height:1.2;margin:.25rem 0 0}
+.lede{margin:.5rem 0 0;max-width:42rem;color:var(--dim);line-height:1.5}
+nav{position:sticky;top:0;z-index:20;margin:0 -1rem;padding:.5rem 1rem;background:var(--bg)}
+.tabs{display:flex;flex-wrap:wrap;gap:.375rem}
+.tab{border-radius:999px;padding:.5rem .875rem;font-size:.875rem;font-weight:600;background:var(--surface);color:var(--dim);border:1px solid var(--border)}
+.tab[aria-selected="true"]{background:var(--accent);color:var(--on-accent);border-color:transparent}
+.notice{margin-top:.75rem;border-radius:.75rem;background:var(--surface);border:1px solid var(--border);padding:.625rem 1rem;font-size:.875rem}
+.card{background:var(--surface);border-radius:1rem;padding:1.25rem}
+.mt4{margin-top:1rem}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem}
+.stat{background:var(--surface);border-radius:1rem;padding:1rem}
+.stat .big{font-size:2.25rem;line-height:1;font-weight:700;color:var(--accent);margin:0}
+.stat .label{font-weight:600;margin:.25rem 0 0}
+.stat .sub{font-size:.875rem;color:var(--dim);margin:0}
+h2{font-size:1.25rem;margin:0}
+.dim{color:var(--dim)} .small{font-size:.875rem}
+.pills{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.pill{border-radius:999px;padding:.375rem .75rem;font-size:.875rem;background:var(--surface2);color:var(--dim)}
+.pill.on{background:var(--green-bg);font-weight:600;color:var(--accent)}
+.cols{display:grid;gap:1rem;margin-top:1rem}
+.side{display:grid;gap:1rem;align-content:start}
+.row-between{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem}
+.linkbtn{font-size:.875rem;font-weight:600;color:var(--accent);text-decoration:underline;padding:.25rem 0;flex-shrink:0}
+ol.ranked{list-style:none;margin:.75rem 0 0;padding:0}
+ol.ranked li+li{border-top:1px solid var(--border)}
+.rankrow{display:flex;width:100%;align-items:center;gap:.75rem;padding:.75rem 0;text-align:left}
+.ranknum{width:1.5rem;flex-shrink:0;text-align:center;font-weight:700;color:var(--dim)}
+.grow{flex:1;min-width:0}
+.bizname{display:block;font-size:1.125rem;font-weight:700;line-height:1.35}
+.score{flex-shrink:0;border-radius:.75rem;background:var(--accent);color:var(--on-accent);padding:.25rem .625rem;font-size:.875rem;font-weight:700}
+.score span{font-weight:400;opacity:.7}
+.rubric{display:grid;gap:.625rem;margin-top:.75rem}
+.rubric .rrow{display:flex;justify-content:space-between;gap:.75rem;font-size:.875rem}
+.bar{margin-top:.25rem;height:.5rem;border-radius:999px;background:var(--surface2)}
+.bar>div{height:.5rem;border-radius:999px;background:var(--accent)}
+.fu-item{margin-top:.75rem;border-top:1px solid var(--border);padding-top:.75rem}
+.fu-item:first-of-type{border-top:0;padding-top:0}
+.badge{display:inline-block;border-radius:999px;padding:.125rem .5rem;font-size:.75rem;font-weight:600;background:var(--surface2);color:var(--dim)}
+.badge.amber{background:var(--amber-bg);color:var(--amber)}
+.badge.green{background:var(--green-bg);color:var(--accent)}
+.badge.brick{background:var(--brick-bg);color:var(--brick)}
+.badges{display:flex;flex-wrap:wrap;gap:.375rem;margin:.625rem 0 0}
+.how{display:grid;gap:1rem;margin-top:.75rem;font-size:.875rem;line-height:1.6}
+.callout{margin-top:1rem;border-radius:.75rem;background:var(--surface2);padding:.75rem 1rem;font-size:.875rem}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+.toolbar .spacer-text{flex:1;min-width:12rem}
+input[type="search"],input[type="text"],input[type="number"],input[type="date"],input[type="datetime-local"],select,textarea{border:1px solid var(--border);background:var(--surface);border-radius:.75rem;padding:.625rem .875rem;font-size:1rem;color:var(--text)}
+.toolbar input[type="search"]{width:100%}
+.btn-accent{border-radius:.75rem;background:var(--accent);color:var(--on-accent);padding:.625rem 1rem;font-weight:600;flex-shrink:0}
+.btn{border-radius:.5rem;border:1px solid var(--border);padding:.375rem .75rem;font-size:.875rem;font-weight:500;background:transparent}
+.btn.danger{color:var(--brick)}
+.btn.confirm{background:var(--brick);color:#fff;border-color:transparent;font-weight:600}
+.grid2{display:grid;gap:.75rem;margin-top:.75rem}
+.grid1{display:grid;gap:.75rem;margin-top:1rem}
+h3{margin:0}
+.cardhead{display:flex;align-items:flex-start;gap:.75rem}
+.why{margin:.75rem 0 0;font-size:.875rem;line-height:1.6}
+.angle{margin:.375rem 0 0;font-size:.875rem;line-height:1.6}
+.nextbox{margin:.75rem 0 0;border-radius:.75rem;background:var(--surface2);padding:.625rem .875rem;font-size:.875rem}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.75rem}
+.btn-record{border-radius:.5rem;background:var(--accent);color:var(--on-accent);padding:.375rem .75rem;font-size:.875rem;font-weight:600}
+.srclink{padding:.375rem .25rem;font-size:.875rem;font-weight:600}
+dl.details{display:grid;gap:.625rem 1.5rem;margin:.75rem 0 0}
+dl.details dt{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--dim)}
+dl.details dd{margin:.125rem 0 0;white-space:pre-wrap;word-break:break-word;font-size:.875rem}
+.arrow{width:2.25rem;height:2.25rem;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:999px;font-size:1rem;font-weight:700;background:var(--amber-bg);color:var(--amber)}
+.arrow.in{background:var(--green-bg);color:var(--accent)}
+.said{margin:.5rem 0 0;border-radius:.75rem;background:var(--surface2);padding:.625rem .875rem;font-size:.875rem}
+.said.they{background:var(--green-bg)}
+.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:1rem}
+.total{background:var(--surface);border-radius:1rem;padding:.875rem;text-align:center}
+.total .v{font-size:1.5rem;font-weight:700;color:var(--accent);margin:0}
+.total .l{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--dim);margin:0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:.75rem;text-align:center}
+.metric{border-radius:.75rem;background:var(--surface2);padding:.5rem .25rem}
+.metric .v{font-weight:700;margin:0}.metric .l{font-size:.75rem;color:var(--dim);margin:0}
+.check{margin-top:.125rem;width:2.25rem;height:2.25rem;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:999px;border:2px solid var(--border);font-size:1rem;font-weight:700;color:transparent;background:transparent}
+.check.done{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
+.done-card{opacity:.6}.strike{text-decoration:line-through}
+.br-sm{display:none}
+.empty{padding:2rem 0;text-align:center;color:var(--dim)}
+.overlay{position:fixed;inset:0;z-index:40;display:flex;align-items:flex-end;background:rgba(0,0,0,.5)}
+.sheet{max-height:92vh;width:100%;overflow-y:auto;border-radius:1.5rem 1.5rem 0 0;background:var(--bg);padding:1.25rem;padding-bottom:max(1.25rem,env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.sheet h2{font-size:1.5rem}
+.closebtn{border-radius:999px;border:1px solid var(--border);background:var(--surface);padding:.375rem .875rem;font-weight:600}
+.formgrid{display:grid;gap:.875rem;margin-top:1rem}
+.formgrid label{display:block;font-size:.875rem;font-weight:600;margin-bottom:.25rem}
+.formgrid input,.formgrid select,.formgrid textarea{width:100%}
+.morebtn{margin-top:1rem;border-radius:.5rem;border:1px solid var(--border);background:var(--surface);padding:.5rem .875rem;font-size:.875rem;font-weight:600}
+.formerror{margin-top:.75rem;font-size:.875rem;font-weight:600;color:var(--brick)}
+.formactions{display:flex;gap:.5rem;margin-top:1.25rem}
+.savebtn{flex:1;border-radius:.75rem;background:var(--accent);color:var(--on-accent);padding:.75rem 1.25rem;font-weight:700}
+.cancelbtn{border-radius:.75rem;border:1px solid var(--border);background:var(--surface);padding:.75rem 1.25rem;font-weight:600}
+@media(min-width:640px){
+ .br-sm{display:inline}
+ .toolbar input[type="search"]{width:auto;flex:1}
+ dl.details{grid-template-columns:1fr 1fr}
+ .how{grid-template-columns:1fr 1fr}
+ .overlay{align-items:center;justify-content:center}
+ .sheet{max-width:42rem;border-radius:1.5rem}
+ .formgrid{grid-template-columns:1fr 1fr}
+ .formgrid .wide{grid-column:span 2}
+}
+@media(min-width:768px){.grid2{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){
+ .stats{grid-template-columns:repeat(4,1fr)}
+ .cols{grid-template-columns:repeat(5,1fr)}
+ .cols .main-col{grid-column:span 3}
+ .cols .side{grid-column:span 2}
+ .totals{grid-template-columns:repeat(6,1fr)}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">Sponsor tracker · experiment</p>
+<h1 class="serif">Every sponsor, every word,<br class="br-sm" /> every next step.</h1>
+<p class="lede">The same information as the spreadsheet: contacts and decision-makers, what we said and what they said, email and Facebook results, and every follow-up with a date and owner.</p>
+</header>
+<nav aria-label="Tracker sections"><div class="tabs" role="tablist" id="tabs"></div></nav>
+<div id="notice"></div>
+<div id="view"></div>
+</main>
+<div id="modal"></div>
+<script>
+"use strict";
+var STATUSES=["Not contacted","Researching","Pitched","Replied","Meeting set","Proposal sent","Closed","Passed","Renewal due","Do not contact"];
+var WARMTH=["Warm","Renewal","Referral","Cold","Unknown"];
+var DIRECTIONS=["Outbound","Inbound","Internal note"];
+var CHANNELS=["Email","Facebook message","Facebook comment","Instagram DM","Phone","Meeting","Mail","In person","Research","Other"];
+var YESNO=["Yes","No","Unknown"];
+var SENTIMENTS=["Positive","Neutral","Negative","Unknown"];
+var PRIORITIES=["High","Medium","Low"];
+var TASK_STATUSES=["Open","Waiting","Done","Cancelled"];
+var RUBRIC=[{label:"Already spends to be seen",pts:3},{label:"Fits grocery & household shoppers",pts:3},{label:"Ticket size and likely budget",pts:2},{label:"Local decision-maker we can reach",pts:1},{label:"Fresh moment, renewal, or seasonal reason",pts:1}];
+
+function sample(id,rank,business,category,score,warmth,whyFits,pitchAngle,placementIdea,sourceUrl,nextStep,notes){
+ return{id:id,kind:"sample",rank:rank,business:business,category:category,score:score,warmth:warmth,whyFits:whyFits,pitchAngle:pitchAngle,placementIdea:placementIdea,sourceUrl:sourceUrl,status:"Not contacted",nextStep:nextStep,owner:"Travis",notes:notes||"Sample only"};
+}
+var data={
+contacts:[
+ sample(1,1,"Kitchen Kaboodle","Kitchen / home retail",9,"Warm - Savers Club Card partner","Portland since 1975, 4 stores, runs print ads, household-shopper fit","Entrée week around seasonal sale, mockup first","Entrée (Tue+Thu)","https://www.kitchenkaboodle.com/about-us","Verify decision-maker, build mockup"),
+ sample(2,2,"Wild Mike's Ultimate Pizza","Food brand / frozen pizza",9,"Renewal - past campaign","Already bought a Stumptown campaign, Bryan hoped to work together again, heavy ad history","Renewal with results recap, back-to-school / family dinner week","Entrée (Tue+Thu)","https://www.eriscreative.com/portfolio/wild-mikes/","Get past campaign results from Bryan"),
+ sample(3,3,"OnPoint Community Credit Union","Household finance",8,"Cold","Oregon largest credit union, title sponsor OSAA, household finance fits cost-of-living audience","Financial wellness week, no rate claims without compliance review","Entrée (Tue+Thu)","https://www.osaa.org/demo/mobile/today/3490","Find sponsorship contact, start early (slow cycle)"),
+ sample(4,4,"Unitus Community Credit Union","Household finance",8,"Cold","Member-owned local, $585,047 donations/sponsorships in 2025, food-access partners","Community / food security sponsorship adjacency","Entrée (Tue+Thu)","https://gowestassociation.org/2026/10/28/unitus-community-credit-unions-commitment-to-community-earns-top-corporate-giving-recognition/","Find sponsorship contact"),
+ sample(5,5,"Bob's Red Mill","Food brand / pantry staples",8,"Cold","Employee-owned, Milwaukie since 1978, pantry staples in readers' carts","Recipe / deals-adjacent labeled placement, baking season","Appetizer or Entrée","https://en.wikipedia.org/wiki/Bob%27s_Red_Mill","Verify marketing contact publicly"),
+ sample(6,6,"Meals on Wheels People","Nonprofit / food access",7,"Renewal / partner","Placement image on partner page, Donate Dinner raised $420,000+ in 2025, mission fit exact","Donate Dinner week Entrée + social","Entrée (Tue+Thu) + social","https://www.mowp.org/donate-dinner/","Confirm partner contact from Bryan","Sample only; nonprofit budget, seasonal November moment"),
+ sample(7,7,"Dave's Killer Bread","Food brand / bread",7,"Cold","Milwaukie roots, grocery staple, Portland Farmers Market flagship sponsor","Farmers market season","Appetizer or Entrée","https://akta.pro/company-profiles/000zq73/portland-farmers-market","Brand team route (Flowers Foods parent, slower approval)"),
+ sample(8,8,"Grand Central Bakery","Bakery / cafes + wholesale",7,"Cold","Independent, 8 Portland-area cafes plus wholesale, purpose-trust mission","Neighborhood cafe + grocery loaf, holiday pre-order week","Appetizer or Entrée","https://en.wikipedia.org/wiki/Grand_Central_Bakery","Find marketing contact"),
+ sample(9,9,"Neil Kelly Company","Home / design-build remodel",7,"Cold","Portland since 1947, high ticket, kitchen remodels speak to grocery/kitchen audience, marketing director on staff","Kitchen refresh Entrée, lead quality over volume","Entrée (Tue+Thu)","https://www.linkedin.com/company/neil-kelly-company","Find marketing director contact"),
+ sample(10,10,"Portland Farmers Market","Nonprofit / markets",6,"Cold","Five markets, up to 9,000 weekly shoppers at PSU, SNAP/Double Up, own sponsor program","Season-opening week, reciprocal promotion","Appetizer or Entrée","https://akta.pro/company-profiles/000zq73/portland-farmers-market","Find sponsor program contact","Sample only; nonprofit budget constraint, total audience overlap"),
+ {id:11,kind:"example",contactCode:"EX-001",business:"EXAMPLE Bakery Co.",category:"Food retail",contactName:"EXAMPLE Alex Lee",role:"Owner",decisionMaker:"Yes",email:"alex@example.com",facebookUrl:"https://facebook.com/examplebakery",website:"https://example.com",city:"Example City",source:"EXAMPLE referral",warmth:"Warm",score:8,status:"Replied",firstIdentified:"2026-01-05",lastTouchDate:"2026-01-12",lastTouchChannel:"Email",lastOutboundDate:"2026-01-09",lastInboundDate:"2026-01-12",nextStep:"Send one-page placement mockup",nextStepDate:"2026-01-14",owner:"Travis",placementInterest:"Newsletter placement",budgetSignal:"Unknown",personalizationNotes:"EXAMPLE: seasonal product launch mentioned on public page",doNotContact:"No",notes:"Fictional example only. Delete before live use."},
+ {id:12,kind:"example",contactCode:"EX-002",business:"EXAMPLE Credit Union",category:"Household finance",role:"Sponsorship manager",decisionMaker:"Unknown",website:"https://example.org",city:"Example City",source:"EXAMPLE public sponsor page",warmth:"Cold",score:7,status:"Researching",firstIdentified:"2026-01-06",nextStep:"Verify sponsorship contact",nextStepDate:"2026-01-16",owner:"Travis",placementInterest:"Community placement",budgetSignal:"Sponsors local events",personalizationNotes:"EXAMPLE: public community giving page",doNotContact:"No",notes:"Fictional example only. Contact details intentionally blank until verified."}
+],
+communications:[
+ {id:1,kind:"example",commCode:"EX-C001",business:"EXAMPLE Bakery Co.",dateTime:"2026-01-09T09:00",direction:"Outbound",channel:"Email",campaign:"Touch 1",subject:"EXAMPLE subject: A local placement idea",whatWeSaid:"EXAMPLE: introduced the audience, named one placement idea, and offered a mockup.",exactWording:"EXAMPLE opening line only.",attachment:"Mockup link placeholder",replyReceived:"Yes",responseHours:72,sentiment:"Positive",commitment:"We offered a one-page mockup",followUpNeeded:"Yes",followUpDate:"2026-01-14",owner:"Travis",sourceLink:"EXAMPLE sent-mail record",notes:"Fictional example only."},
+ {id:2,kind:"example",commCode:"EX-C002",business:"EXAMPLE Bakery Co.",dateTime:"2026-01-12T09:00",direction:"Inbound",channel:"Email",campaign:"Touch 1 reply",subject:"Re: EXAMPLE subject",whatTheySaid:"EXAMPLE: asked what placements are available and when the next opening is.",exactWording:"EXAMPLE exact wording would go here.",replyReceived:"Yes",sentiment:"Positive",objection:"Asked about timing",commitment:"Send placement options",followUpNeeded:"Yes",followUpDate:"2026-01-14",owner:"Travis",sourceLink:"EXAMPLE inbox record",notes:"Fictional example only."},
+ {id:3,kind:"example",commCode:"EX-C003",business:"EXAMPLE Credit Union",dateTime:"2026-01-10T11:30",direction:"Outbound",channel:"Facebook message",campaign:"Touch 1",subject:"EXAMPLE page message",whatWeSaid:"EXAMPLE: asked who handles community sponsorships and said email details could follow.",replyReceived:"No",sentiment:"Unknown",commitment:"None",followUpNeeded:"Yes",followUpDate:"2026-01-16",owner:"Travis",sourceLink:"EXAMPLE Facebook thread",notes:"Fictional example only."}
+],
+analytics:[
+ {id:1,kind:"example",analyticsCode:"EX-A001",business:"EXAMPLE Bakery Co.",campaign:"Touch 1",channel:"Email",sendDate:"2026-01-09",subject:"EXAMPLE subject line",audienceSize:1,delivered:1,opens:1,uniqueOpens:1,clicks:1,uniqueClicks:1,replies:1,positiveReplies:1,meetingsBooked:0,bounces:0,optOuts:0,metricsSource:"EXAMPLE email platform",notes:"Fictional example metrics only."},
+ {id:2,kind:"example",analyticsCode:"EX-A002",business:"EXAMPLE Credit Union",campaign:"Touch 1",channel:"Facebook message",sendDate:"2026-01-10",subject:"EXAMPLE page message",metricsSource:"EXAMPLE Facebook record",notes:"Fictional example only. Unknown metrics stay blank."}
+],
+followups:[
+ {id:1,kind:"example",taskCode:"EX-F001",business:"EXAMPLE Bakery Co.",priority:"High",status:"Open",nextStep:"Send one-page placement mockup",dueDate:"2026-01-14",owner:"Travis",lastTouchDate:"2026-01-12",plannedChannel:"Email",draftReady:"No",approvalNeeded:"Yes",notes:"Fictional example only."},
+ {id:2,kind:"example",taskCode:"EX-F002",business:"EXAMPLE Credit Union",priority:"Medium",status:"Open",nextStep:"Verify sponsorship contact",dueDate:"2026-01-16",owner:"Travis",lastTouchDate:"2026-01-10",plannedChannel:"Research",draftReady:"No",approvalNeeded:"No",blocker:"Contact not verified yet",notes:"Fictional example only."}
+]};
+var nextId={contact:13,comm:4,analytics:3,followup:3};
+
+var FIELDS={
+contact:[
+ {key:"business",label:"Business"},{key:"category",label:"Category"},
+ {key:"status",label:"Status",type:"select",options:STATUSES},
+ {key:"warmth",label:"Warmth",type:"select",options:WARMTH},
+ {key:"score",label:"Score (of 10)",type:"number",step:"0.5"},
+ {key:"nextStep",label:"Next step"},{key:"nextStepDate",label:"Next step date",type:"date"},
+ {key:"owner",label:"Owner"},{key:"whyFits",label:"Why it fits",type:"textarea"},
+ {key:"pitchAngle",label:"Pitch angle",type:"textarea"},{key:"placementIdea",label:"Placement idea"},
+ {key:"contactName",label:"Contact name",more:1},{key:"role",label:"Role",more:1},
+ {key:"decisionMaker",label:"Decision-maker?",type:"select",options:YESNO,more:1},
+ {key:"email",label:"Email",more:1},{key:"phone",label:"Phone",more:1},
+ {key:"facebookUrl",label:"Facebook page/profile URL",more:1},{key:"website",label:"Website",more:1},
+ {key:"city",label:"City",more:1},{key:"source",label:"Source",more:1},
+ {key:"sourceUrl",label:"Source URL",more:1},{key:"contactCode",label:"Contact ID",more:1},
+ {key:"rank",label:"Rank",type:"number",more:1},
+ {key:"firstIdentified",label:"First identified",type:"date",more:1},
+ {key:"lastTouchDate",label:"Last touch date",type:"date",more:1},
+ {key:"lastTouchChannel",label:"Last touch channel",type:"select",options:CHANNELS,more:1},
+ {key:"lastOutboundDate",label:"Last outbound date",type:"date",more:1},
+ {key:"lastInboundDate",label:"Last inbound date",type:"date",more:1},
+ {key:"placementInterest",label:"Placement interest",more:1},
+ {key:"budgetSignal",label:"Budget signal",more:1},
+ {key:"personalizationNotes",label:"Personalization notes",type:"textarea",more:1},
+ {key:"doNotContact",label:"Do not contact?",type:"select",options:YESNO,more:1},
+ {key:"notes",label:"Notes",type:"textarea",more:1}],
+comm:[
+ {key:"business",label:"Business"},{key:"dateTime",label:"Date/time (PT)",type:"datetime-local"},
+ {key:"direction",label:"Direction",type:"select",options:DIRECTIONS},
+ {key:"channel",label:"Channel",type:"select",options:CHANNELS},
+ {key:"campaign",label:"Campaign / touch #"},{key:"subject",label:"Subject or thread"},
+ {key:"whatWeSaid",label:"What we said (summary)",type:"textarea"},
+ {key:"whatTheySaid",label:"What they said (summary)",type:"textarea"},
+ {key:"exactWording",label:"Exact key wording",type:"textarea",more:1},
+ {key:"attachment",label:"Attachment or link sent",more:1},
+ {key:"replyReceived",label:"Reply received?",type:"select",options:YESNO,more:1},
+ {key:"responseHours",label:"Response time (hours)",type:"number",more:1},
+ {key:"sentiment",label:"Sentiment",type:"select",options:SENTIMENTS,more:1},
+ {key:"objection",label:"Objection or question",more:1},
+ {key:"commitment",label:"Commitment made",more:1},
+ {key:"followUpNeeded",label:"Follow-up needed?",type:"select",options:YESNO,more:1},
+ {key:"followUpDate",label:"Follow-up date",type:"date",more:1},
+ {key:"owner",label:"Owner",more:1},
+ {key:"sourceLink",label:"Source link / record location",more:1},
+ {key:"commCode",label:"Comm ID",more:1},{key:"notes",label:"Notes",type:"textarea",more:1}],
+analytics:[
+ {key:"business",label:"Business"},{key:"campaign",label:"Campaign / touch"},
+ {key:"channel",label:"Channel",type:"select",options:CHANNELS},
+ {key:"sendDate",label:"Send/post date",type:"date"},{key:"subject",label:"Subject or creative"},
+ {key:"audienceSize",label:"Audience / list size",type:"number"},
+ {key:"delivered",label:"Delivered",type:"number"},{key:"opens",label:"Opens",type:"number"},
+ {key:"uniqueOpens",label:"Unique opens",type:"number"},{key:"clicks",label:"Clicks",type:"number"},
+ {key:"uniqueClicks",label:"Unique clicks",type:"number"},{key:"replies",label:"Replies",type:"number"},
+ {key:"positiveReplies",label:"Positive replies",type:"number",more:1},
+ {key:"meetingsBooked",label:"Meetings booked",type:"number",more:1},
+ {key:"bounces",label:"Bounces",type:"number",more:1},
+ {key:"optOuts",label:"Unsubscribes / opt-outs",type:"number",more:1},
+ {key:"fbReach",label:"Facebook reach",type:"number",more:1},
+ {key:"fbReactions",label:"Facebook reactions",type:"number",more:1},
+ {key:"fbComments",label:"Facebook comments",type:"number",more:1},
+ {key:"fbShares",label:"Facebook shares",type:"number",more:1},
+ {key:"fbLinkClicks",label:"Facebook link clicks",type:"number",more:1},
+ {key:"pageVisits",label:"Page/profile visits",type:"number",more:1},
+ {key:"cost",label:"Cost ($)",type:"number",step:"0.01",more:1},
+ {key:"revenue",label:"Revenue attributed ($)",type:"number",step:"0.01",more:1},
+ {key:"metricsSource",label:"Metrics source",more:1},
+ {key:"analyticsCode",label:"Analytics ID",more:1},
+ {key:"notes",label:"Notes",type:"textarea",more:1}],
+followup:[
+ {key:"business",label:"Business"},{key:"nextStep",label:"Next step"},
+ {key:"priority",label:"Priority",type:"select",options:PRIORITIES},
+ {key:"status",label:"Status",type:"select",options:TASK_STATUSES},
+ {key:"dueDate",label:"Due date",type:"date"},{key:"owner",label:"Owner"},
+ {key:"plannedChannel",label:"Planned channel",type:"select",options:CHANNELS},
+ {key:"lastTouchDate",label:"Last touch date",type:"date",more:1},
+ {key:"draftReady",label:"Draft ready?",type:"select",options:YESNO,more:1},
+ {key:"approvalNeeded",label:"Approval needed?",type:"select",options:YESNO,more:1},
+ {key:"blocker",label:"Blocker",more:1},
+ {key:"completionDate",label:"Completion date",type:"date",more:1},
+ {key:"outcome",label:"Outcome",more:1},{key:"taskCode",label:"Task ID",more:1},
+ {key:"notes",label:"Notes",type:"textarea",more:1}]};
+var TITLES={contact:"contact",comm:"log entry",analytics:"analytics row",followup:"follow-up"};
+var LISTS={contact:"contacts",comm:"communications",analytics:"analytics",followup:"followups"};
+
+var state={tab:"overview",notice:"",editing:null,confirmDelete:"",search:"",kindFilter:"all",expanded:null,showMore:false,formError:""};
+
+function esc(v){return String(v==null?"":v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function fmtDate(v){if(!v)return "—";var d=new Date(v.length<=10?v+"T00:00:00":v);if(isNaN(d))return v;return d.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})}
+function fmtDateTime(v){if(!v)return "—";var d=new Date(v);if(isNaN(d))return v;return d.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})+" · "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"})+" PT"}
+function num(v){return v==null?"—":Number(v).toLocaleString()}
+function money(v){return v==null?"—":"$"+Number(v).toLocaleString(undefined,{maximumFractionDigits:2})}
+function pct(a,b){return a==null||b==null||b===0?"—":(Math.round(a/b*1000)/10)+"%"}
+function daysSince(v){if(!v)return null;var d=new Date(v.slice(0,10)+"T00:00:00");var t=new Date();t.setHours(0,0,0,0);return Math.round((t-d)/86400000)}
+function isWarm(c){return /warm|renewal|referral/i.test(c.warmth||"")&&!/^cold/i.test(c.warmth||"")}
+function badge(text,tone){return '<span class="badge '+(tone||"")+'">'+esc(text)+'</span>'}
+function kindBadge(kind){if(kind==="sample")return badge("Sample · not contacted","amber");if(kind==="example")return badge("EXAMPLE");return ""}
+function scoreBadge(s){if(s==null)return "";return '<span aria-label="Score '+s+' of 10" class="score tnum">'+esc(s)+'<span>/10</span></span>'}
+function sortedContacts(){return data.contacts.slice().sort(function(a,b){return ((b.score==null?-1:b.score)-(a.score==null?-1:a.score))||((a.rank==null?99:a.rank)-(b.rank==null?99:b.rank))})}
+function openFollowups(){return data.followups.filter(function(f){return f.status==="Open"||f.status==="Waiting"}).sort(function(a,b){return (a.dueDate||"9999").localeCompare(b.dueDate||"9999")})}
+function detailGrid(items){
+ var shown=items.filter(function(p){return p[1]!=null&&String(p[1]).trim()!==""});
+ if(!shown.length)return "";
+ return '<dl class="details">'+shown.map(function(p){return "<div><dt>"+esc(p[0])+"</dt><dd>"+esc(p[1])+"</dd></div>"}).join("")+"</dl>";
+}
+function editBtn(entity,id,label){return '<button type="button" class="btn" data-action="edit" data-entity="'+entity+'" data-id="'+id+'" aria-label="Edit '+esc(label)+'">Edit</button>'}
+function deleteBtn(entity,id,label){
+ var key=entity+"-"+id;
+ if(state.confirmDelete===key)return '<span style="display:inline-flex;gap:.5rem"><button type="button" class="btn confirm" data-action="delete-confirm" data-entity="'+entity+'" data-id="'+id+'" aria-label="Confirm delete '+esc(label)+'">Delete it</button><button type="button" class="btn" data-action="delete-cancel" aria-label="Cancel delete">Keep</button></span>';
+ return '<button type="button" class="btn danger" data-action="delete" data-entity="'+entity+'" data-id="'+id+'" aria-label="Delete '+esc(label)+'">Delete</button>';
+}
+
+function overviewHTML(){
+ var contacts=sortedContacts(),sample=contacts.filter(function(c){return c.kind==="sample"});
+ var fus=openFollowups();
+ var avg=sample.length?Math.round(sample.reduce(function(t,c){return t+(c.score||0)},0)/sample.length*10)/10:null;
+ var warm=sample.filter(isWarm).length;
+ var stats=[[sample.length,"sample businesses","ranked, none contacted"],[warm,"warm or renewal","work these first"],[avg==null?"—":avg,"average score","out of 10"],[fus.length,"open follow-ups","with a date and owner"]];
+ var h='<div class="mt4"><section aria-label="Pipeline at a glance" class="stats">';
+ stats.forEach(function(s){h+='<div class="stat"><p class="big serif tnum">'+esc(s[0])+'</p><p class="label">'+esc(s[1])+'</p><p class="sub">'+esc(s[2])+"</p></div>"});
+ h+='</section><section aria-label="Pipeline status" class="card mt4"><h2 class="serif">Where everyone stands</h2>';
+ h+='<p class="small dim" style="margin:.25rem 0 0">Not contacted → Researching → Pitched → Replied → Meeting set → Proposal sent → Closed. Do not contact the moment someone opts out.</p><div class="pills">';
+ STATUSES.forEach(function(st){var n=contacts.filter(function(c){return c.status===st}).length;
+  h+='<span class="pill'+(n?" on":"")+'">'+esc(st)+' · <span class="tnum">'+n+"</span></span>"});
+ h+='</div></section><div class="cols">';
+ h+='<section aria-label="Ranked sample list" class="card main-col"><div class="row-between"><h2 class="serif">The sample list, ranked</h2><button type="button" class="linkbtn" data-action="go" data-tab="contacts">All contacts</button></div>';
+ h+='<p class="small dim" style="margin:.25rem 0 0">Warm relationships first, then household finance, food brands, and home. Tap any name for the full record.</p><ol class="ranked">';
+ if(!sample.length)h+='<li style="padding:1rem 0" class="dim">No sample businesses loaded yet.</li>';
+ sample.forEach(function(c){
+  h+='<li><button type="button" class="rankrow" data-action="expand" data-id="'+c.id+'" aria-label="Open '+esc(c.business)+'"><span class="ranknum tnum">'+esc(c.rank==null?"·":c.rank)+'</span><span class="grow"><span class="bizname serif">'+esc(c.business)+'</span><span class="small dim" style="display:block">'+esc(c.category||"")+" · "+esc(c.warmth||"")+'</span><span class="small" style="display:block">Next: '+esc(c.nextStep||"—")+"</span></span>"+scoreBadge(c.score)+"</button></li>";
+ });
+ h+='</ol></section><div class="side">';
+ h+='<section aria-label="How scoring works" class="card"><h2 class="serif">How the score works</h2><div class="rubric">';
+ RUBRIC.forEach(function(r){h+='<div><div class="rrow"><span>'+esc(r.label)+'</span><span class="tnum" style="font-weight:700">'+r.pts+' pts</span></div><div class="bar"><div style="width:'+(r.pts/3*100)+'%"></div></div></div>'});
+ h+='</div><p class="small dim" style="margin:.75rem 0 0">10 points total. The score is a work order, not a guarantee: verify the right contact and current budget signal before any outreach.</p></section>';
+ h+='<section aria-label="Next follow-ups" class="card"><div class="row-between"><h2 class="serif">Follow-ups owed</h2><button type="button" class="linkbtn" data-action="go" data-tab="followups">All follow-ups</button></div>';
+ if(!fus.length)h+='<p class="small dim" style="margin:.5rem 0 0">Nothing owed right now.</p>';
+ fus.slice(0,4).forEach(function(f){
+  h+='<div class="fu-item"><p style="font-weight:600;margin:0">'+esc(f.nextStep)+'</p><p class="small dim" style="margin:0">'+esc(f.business)+" · due "+esc(fmtDate(f.dueDate))+" · "+esc(f.owner||"unassigned")+'</p><p class="badges" style="margin-top:.25rem">'+kindBadge(f.kind)+(f.priority?badge(f.priority+" priority",f.priority==="High"?"brick":"amber"):"")+"</p></div>";
+ });
+ h+='</div></div>';
+ h+='<section aria-label="How this tracker works" class="card mt4"><h2 class="serif">How this tracker works</h2><div class="how">';
+ h+='<p style="margin:0"><strong>Contacts.</strong> One record per business: contact, decision-maker status, source, warmth, score, status, last touch, next step, do-not-contact flag.</p>';
+ h+='<p style="margin:0"><strong>Conversation log.</strong> One row per touch in either direction, what we said kept separate from what they said, exact key wording kept, plus objections, commitments, and the follow-up owed. '+data.communications.length+' logged so far.</p>';
+ h+='<p style="margin:0"><strong>Outreach analytics.</strong> Delivered, opens, clicks, replies, meetings, bounces, opt-outs for email; reach, reactions, comments, shares, link clicks for Facebook; cost and attributed revenue when known. '+data.analytics.length+' rows so far.</p>';
+ h+='<p style="margin:0"><strong>The honesty rule.</strong> Unknown contacts and metrics stay blank until verified. No invented replies, opens, clicks, reach, budget, or revenue. EXAMPLE rows are fictional; delete them before live use.</p>';
+ h+='</div><p class="callout"><strong>Before closing,</strong> always try to meet in person or talk by video or phone. That real conversation is usually where the trust gets built.</p></section></div>';
+ return h;
+}
+
+function contactCard(c){
+ var open=state.expanded===c.id;
+ var h='<article class="card"><div class="cardhead"><div class="grow"><h3 class="serif" style="font-size:1.25rem;line-height:1.35">'+(c.rank!=null?'<span class="tnum dim">#'+c.rank+"</span> ":"")+esc(c.business)+'</h3>';
+ h+='<p class="small dim" style="margin:.125rem 0 0">'+esc([c.category,c.city].filter(Boolean).join(" · "))+"</p></div>"+scoreBadge(c.score)+"</div>";
+ h+='<p class="badges">'+kindBadge(c.kind)+badge(c.status||"",c.status==="Do not contact"?"brick":(c.status==="Closed"||c.status==="Replied")?"green":"")+(c.warmth?badge(c.warmth,isWarm(c)?"amber":""):"")+(c.doNotContact==="Yes"?badge("Do not contact","brick"):"")+"</p>";
+ if(c.whyFits)h+='<p class="why"><strong>Why it fits:</strong> '+esc(c.whyFits)+"</p>";
+ if(c.pitchAngle)h+='<p class="angle"><strong>First angle:</strong> '+esc(c.pitchAngle)+"</p>";
+ if(c.nextStep)h+='<p class="nextbox"><strong>Next step:</strong> '+esc(c.nextStep)+(c.nextStepDate?" · by "+esc(fmtDate(c.nextStepDate)):"")+(c.owner?" · "+esc(c.owner):"")+"</p>";
+ h+='<div class="actions"><button type="button" class="btn-record" data-action="toggle-record" data-id="'+c.id+'" aria-expanded="'+open+'" aria-label="'+(open?"Hide":"Show")+" full record for "+esc(c.business)+'">'+(open?"Hide full record":"Full record")+"</button>";
+ h+=editBtn("contact",c.id,c.business)+deleteBtn("contact",c.id,c.business);
+ if(c.sourceUrl)h+='<a class="srclink" href="'+esc(c.sourceUrl)+'" target="_blank" rel="noreferrer">Source</a>';
+ h+="</div>";
+ if(open)h+=detailGrid([["Contact ID",c.contactCode],["Contact name",c.contactName],["Role",c.role],["Decision-maker?",c.decisionMaker],["Email",c.email],["Phone",c.phone],["Facebook",c.facebookUrl],["Website",c.website],["Source",c.source],["Placement idea",c.placementIdea],["Placement interest",c.placementInterest],["Budget signal",c.budgetSignal],["Personalization notes",c.personalizationNotes],["First identified",c.firstIdentified&&fmtDate(c.firstIdentified)],["Last touch",c.lastTouchDate&&(fmtDate(c.lastTouchDate)+(c.lastTouchChannel?" · "+c.lastTouchChannel:""))],["Last outbound",c.lastOutboundDate&&fmtDate(c.lastOutboundDate)],["Last inbound",c.lastInboundDate&&fmtDate(c.lastInboundDate)],["Do not contact?",c.doNotContact],["Notes",c.notes]]);
+ return h+"</article>";
+}
+function contactGridHTML(){
+ var list=sortedContacts().filter(function(c){return state.kindFilter==="all"||c.kind===state.kindFilter})
+  .filter(function(c){return !state.search||JSON.stringify(c).toLowerCase().indexOf(state.search.toLowerCase())>=0});
+ if(!data.contacts.length)return '<p class="empty">No contacts yet. Add one above.</p>';
+ return list.map(contactCard).join("");
+}
+function contactsHTML(){
+ var h='<section class="mt4"><div class="toolbar">';
+ h+='<input type="search" id="search" aria-label="Search contacts" placeholder="Search business, category, next step…" value="'+esc(state.search)+'">';
+ h+='<select id="kindFilter" aria-label="Filter contacts by type">';
+ [["all","All contacts"],["sample","Sample list"],["example","EXAMPLE rows"],["live","Live contacts"]].forEach(function(o){
+  h+='<option value="'+o[0]+'"'+(state.kindFilter===o[0]?" selected":"")+">"+o[1]+"</option>"});
+ h+='</select><button type="button" class="btn-accent" data-action="add" data-entity="contact">+ Add contact</button></div>';
+ h+='<p class="small dim" style="margin:.75rem 0 0">Ranked by score. Tap a business to see every field the sheet carries.</p>';
+ h+='<div class="grid2" id="contactGrid">'+contactGridHTML()+"</div></section>";
+ return h;
+}
+
+function commCard(m){
+ var inbound=m.direction==="Inbound";
+ var h='<article class="card"><div style="display:flex;flex-wrap:wrap;align-items:center;gap:.5rem">';
+ h+='<span aria-hidden="true" class="arrow'+(inbound?" in":"")+'">'+(inbound?"←":"→")+'</span><div class="grow"><h3 class="serif" style="font-size:1.125rem">'+esc(m.business)+'</h3><p class="small dim" style="margin:0">'+esc(m.direction||"Touch")+" · "+esc(m.channel||"")+" · "+esc(fmtDateTime(m.dateTime))+"</p></div>";
+ h+=kindBadge(m.kind);
+ if(m.sentiment&&m.sentiment!=="Unknown")h+=badge(m.sentiment,m.sentiment==="Positive"?"green":m.sentiment==="Negative"?"brick":"");
+ h+="</div>";
+ if(m.subject)h+='<p class="small" style="margin:.625rem 0 0"><strong>Subject/thread:</strong> '+esc(m.subject)+(m.campaign?' <span class="dim">· '+esc(m.campaign)+"</span>":"")+"</p>";
+ if(m.whatWeSaid)h+='<p class="said"><strong>We said:</strong> '+esc(m.whatWeSaid)+"</p>";
+ if(m.whatTheySaid)h+='<p class="said they"><strong>They said:</strong> '+esc(m.whatTheySaid)+"</p>";
+ h+=detailGrid([["Exact key wording",m.exactWording],["Attachment/link sent",m.attachment],["Reply received?",m.replyReceived],["Response time",m.responseHours!=null?m.responseHours+" hours":null],["Objection or question",m.objection],["Commitment made",m.commitment],["Follow-up",m.followUpNeeded==="Yes"?"Yes"+(m.followUpDate?" · by "+fmtDate(m.followUpDate):""):m.followUpNeeded],["Owner",m.owner],["Source record",m.sourceLink],["Comm ID",m.commCode],["Notes",m.notes]]);
+ h+='<div class="actions">'+editBtn("comm",m.id,"log entry for "+m.business)+deleteBtn("comm",m.id,"log entry for "+m.business)+"</div></article>";
+ return h;
+}
+function logHTML(){
+ var h='<section class="mt4"><div class="toolbar"><p class="small dim spacer-text" style="margin:0">One row per touch, either direction. What we said stays separate from what they said.</p><button type="button" class="btn-accent" data-action="add" data-entity="comm">+ Log a touch</button></div><div class="grid1">';
+ var rows=data.communications.slice().sort(function(a,b){return (b.dateTime||"").localeCompare(a.dateTime||"")});
+ h+=rows.length?rows.map(commCard).join(""):'<p class="empty">Nothing logged yet.</p>';
+ return h+"</div></section>";
+}
+function analyticsHTML(){
+ var rows=data.analytics;
+ function sum(k){return rows.reduce(function(t,r){return t+(typeof r[k]==="number"?r[k]:0)},0)}
+ function has(k){return rows.some(function(r){return r[k]!=null})}
+ var totals=[["Delivered",has("delivered")?num(sum("delivered")):"—"],["Opens",has("opens")?num(sum("opens")):"—"],["Clicks",has("clicks")?num(sum("clicks")):"—"],["Replies",has("replies")?num(sum("replies")):"—"],["Meetings",has("meetingsBooked")?num(sum("meetingsBooked")):"—"],["Revenue",has("revenue")?money(sum("revenue")):"—"]];
+ var h='<section class="mt4"><div class="toolbar"><p class="small dim spacer-text" style="margin:0">Measured results only. Unknown metrics stay blank, never invented.</p><button type="button" class="btn-accent" data-action="add" data-entity="analytics">+ Add results</button></div>';
+ h+='<div class="totals">'+totals.map(function(t){return '<div class="total"><p class="v serif tnum">'+esc(t[1])+'</p><p class="l">'+esc(t[0])+"</p></div>"}).join("")+"</div>";
+ h+='<div class="grid2">';
+ var sorted=rows.slice().sort(function(a,b){return (b.sendDate||"").localeCompare(a.sendDate||"")});
+ if(!sorted.length)h+='<p class="empty">No outreach results recorded yet.</p>';
+ sorted.forEach(function(a){
+  h+='<article class="card"><div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:.5rem"><div class="grow"><h3 class="serif" style="font-size:1.125rem">'+esc(a.business)+'</h3><p class="small dim" style="margin:0">'+esc([a.campaign,a.channel,a.sendDate&&fmtDate(a.sendDate)].filter(Boolean).join(" · "))+"</p></div>"+kindBadge(a.kind)+"</div>";
+  if(a.subject)h+='<p class="small" style="margin:.5rem 0 0"><strong>Subject/creative:</strong> '+esc(a.subject)+"</p>";
+  var mets=[["Delivered",num(a.delivered)],["Open rate",pct(a.uniqueOpens!=null?a.uniqueOpens:a.opens,a.delivered)],["Click rate",pct(a.uniqueClicks!=null?a.uniqueClicks:a.clicks,a.delivered)],["Replies",num(a.replies)],["FB reach",num(a.fbReach)],["Revenue",money(a.revenue)]];
+  h+='<div class="metrics tnum">'+mets.map(function(m){return '<div class="metric"><p class="v">'+esc(m[1])+'</p><p class="l">'+esc(m[0])+"</p></div>"}).join("")+"</div>";
+  h+=detailGrid([["Audience / list size",a.audienceSize!=null?num(a.audienceSize):null],
+   ["Opens (unique)",(a.opens!=null||a.uniqueOpens!=null)?num(a.opens)+" ("+num(a.uniqueOpens)+")":null],
+   ["Clicks (unique)",(a.clicks!=null||a.uniqueClicks!=null)?num(a.clicks)+" ("+num(a.uniqueClicks)+")":null],
+   ["Positive replies",a.positiveReplies!=null?num(a.positiveReplies):null],
+   ["Meetings booked",a.meetingsBooked!=null?num(a.meetingsBooked):null],
+   ["Bounces",a.bounces!=null?num(a.bounces):null],
+   ["Unsubscribes / opt-outs",a.optOuts!=null?num(a.optOuts):null],
+   ["FB reactions / comments / shares",[a.fbReactions,a.fbComments,a.fbShares].some(function(v){return v!=null})?num(a.fbReactions)+" / "+num(a.fbComments)+" / "+num(a.fbShares):null],
+   ["FB link clicks",a.fbLinkClicks!=null?num(a.fbLinkClicks):null],
+   ["Page/profile visits",a.pageVisits!=null?num(a.pageVisits):null],
+   ["Cost",a.cost!=null?money(a.cost):null],["Metrics source",a.metricsSource],
+   ["Analytics ID",a.analyticsCode],["Notes",a.notes]]);
+  h+='<div class="actions">'+editBtn("analytics",a.id,"analytics for "+a.business)+deleteBtn("analytics",a.id,"analytics for "+a.business)+"</div></article>";
+ });
+ return h+"</div></section>";
+}
+function followupCard(f){
+ var done=f.status==="Done"||f.status==="Cancelled";
+ var overdue=!done&&f.dueDate!=null&&(daysSince(f.dueDate)||0)>0;
+ var since=daysSince(f.lastTouchDate);
+ var h='<article class="card'+(done?" done-card":"")+'"><div style="display:flex;align-items:flex-start;gap:.75rem">';
+ h+='<button type="button" class="check'+(done?" done":"")+'" data-action="complete" data-id="'+f.id+'" aria-label="'+(done?"Reopen":"Mark done")+': '+esc(f.nextStep)+'">✓</button>';
+ h+='<div class="grow"><h3 class="serif'+(done?" strike":"")+'" style="font-size:1.125rem">'+esc(f.nextStep)+'</h3>';
+ h+='<p class="small dim" style="margin:0">'+esc(f.business)+" · due "+esc(fmtDate(f.dueDate))+" · "+esc(f.owner||"unassigned")+(f.plannedChannel?" · via "+esc(f.plannedChannel):"")+(since!=null?" · last touch "+since+" day"+(since===1?"":"s")+" ago":"")+"</p>";
+ h+='<p class="badges" style="margin-top:.5rem">'+kindBadge(f.kind)+badge(f.status||"",done?"green":"")+(f.priority?badge(f.priority+" priority",f.priority==="High"?"brick":"amber"):"")+(overdue?badge("Overdue","brick"):"")+(f.approvalNeeded==="Yes"?badge("Approval needed","amber"):"")+(f.draftReady==="Yes"?badge("Draft ready","green"):"")+"</p>";
+ h+=detailGrid([["Blocker",f.blocker],["Draft ready?",f.draftReady],["Approval needed?",f.approvalNeeded],["Completion date",f.completionDate&&fmtDate(f.completionDate)],["Outcome",f.outcome],["Task ID",f.taskCode],["Notes",f.notes]]);
+ h+='<div class="actions">'+editBtn("followup",f.id,"follow-up for "+f.business)+deleteBtn("followup",f.id,"follow-up for "+f.business)+"</div></div></div></article>";
+ return h;
+}
+function followupsHTML(){
+ var h='<section class="mt4"><div class="toolbar"><p class="small dim spacer-text" style="margin:0">Open next steps first, by due date. Review overdue daily, pipeline weekly.</p><button type="button" class="btn-accent" data-action="add" data-entity="followup">+ Add follow-up</button></div><div class="grid1">';
+ var rows=data.followups.slice().sort(function(a,b){
+  return (Number(a.status==="Done"||a.status==="Cancelled")-Number(b.status==="Done"||b.status==="Cancelled"))||(a.dueDate||"9999").localeCompare(b.dueDate||"9999")});
+ h+=rows.length?rows.map(followupCard).join(""):'<p class="empty">No follow-ups yet.</p>';
+ return h+"</div></section>";
+}
+
+function render(){
+ var tabs=[["overview","Overview"],["contacts","Contacts ("+data.contacts.length+")"],["log","Conversation log"],["analytics","Outreach analytics"],["followups","Follow-ups ("+openFollowups().length+" open)"]];
+ document.getElementById("tabs").innerHTML=tabs.map(function(t){
+  return '<button type="button" class="tab" role="tab" aria-selected="'+(state.tab===t[0])+'" data-action="go" data-tab="'+t[0]+'">'+esc(t[1])+"</button>"}).join("");
+ document.getElementById("notice").innerHTML=state.notice?'<p role="status" class="notice">'+esc(state.notice)+"</p>":"";
+ var view=document.getElementById("view");
+ view.innerHTML=state.tab==="overview"?overviewHTML():state.tab==="contacts"?contactsHTML():state.tab==="log"?logHTML():state.tab==="analytics"?analyticsHTML():followupsHTML();
+ var s=document.getElementById("search");
+ if(s)s.addEventListener("input",function(){state.search=s.value;document.getElementById("contactGrid").innerHTML=contactGridHTML()});
+ var k=document.getElementById("kindFilter");
+ if(k)k.addEventListener("change",function(){state.kindFilter=k.value;document.getElementById("contactGrid").innerHTML=contactGridHTML()});
+ renderModal();
+}
+
+function fieldHTML(f,row){
+ var src=row||(state.editing&&state.editing.draft);var v=src&&src[f.key]!=null?String(src[f.key]):"";
+ if(!row&&state.editing){
+  if(state.editing.entity==="contact"&&f.key==="status")v="Not contacted";
+  if(state.editing.entity==="followup"&&f.key==="status")v="Open";
+  if(state.editing.entity==="followup"&&f.key==="priority")v="Medium";
+  if(state.editing.entity==="comm"&&f.key==="direction")v="Outbound";
+ }
+ var id="field-"+f.key;
+ var h='<div class="'+(f.type==="textarea"?"wide":"")+'"><label for="'+id+'">'+esc(f.label)+"</label>";
+ if(f.type==="select"){
+  h+='<select id="'+id+'" name="'+f.key+'" aria-label="'+esc(f.label)+'"><option value="">— blank / unknown —</option>';
+  f.options.forEach(function(o){h+='<option value="'+esc(o)+'"'+(v===o?" selected":"")+">"+esc(o)+"</option>"});
+  if(v&&f.options.indexOf(v)<0)h+='<option value="'+esc(v)+'" selected>'+esc(v)+"</option>";
+  h+="</select>";
+ }else if(f.type==="textarea"){
+  h+='<textarea id="'+id+'" name="'+f.key+'" aria-label="'+esc(f.label)+'" rows="3">'+esc(v)+"</textarea>";
+ }else{
+  h+='<input id="'+id+'" name="'+f.key+'" aria-label="'+esc(f.label)+'" type="'+(f.type||"text")+'"'+(f.step?' step="'+f.step+'"':"")+(f.key==="business"?' list="business-list"':"")+' value="'+esc(v)+'">';
+ }
+ return h+"</div>";
+}
+function renderModal(){
+ var box=document.getElementById("modal");
+ if(!state.editing){box.innerHTML="";return}
+ var entity=state.editing.entity,row=state.editing.row,fields=FIELDS[entity];
+ var h='<div class="overlay" role="dialog" aria-modal="true" aria-label="'+(row?"Edit":"Add")+" "+TITLES[entity]+'">';
+ h+='<form class="sheet" id="editForm"><div class="row-between" style="align-items:center"><h2 class="serif">'+(row?"Edit":"Add")+" "+TITLES[entity]+'</h2><button type="button" class="closebtn" data-action="close-form" aria-label="Close form">✕</button></div>';
+ h+='<p class="small dim" style="margin:.25rem 0 0">Leave anything unverified blank. Blank means unknown, never a guess.</p>';
+ h+='<datalist id="business-list">'+data.contacts.map(function(c){return '<option value="'+esc(c.business)+'">'}).join("")+"</datalist>";
+ h+='<div class="formgrid">'+fields.filter(function(f){return !f.more}).map(function(f){return fieldHTML(f,row)}).join("")+"</div>";
+ h+='<button type="button" class="morebtn" data-action="toggle-more" aria-expanded="'+state.showMore+'">'+(state.showMore?"Hide extra fields":"Show every sheet field")+"</button>";
+ if(state.showMore)h+='<div class="formgrid">'+fields.filter(function(f){return f.more}).map(function(f){return fieldHTML(f,row)}).join("")+"</div>";
+ if(state.formError)h+='<p role="alert" class="formerror">'+esc(state.formError)+"</p>";
+ h+='<div class="formactions"><button type="submit" class="savebtn">Save</button><button type="button" class="cancelbtn" data-action="close-form">Cancel</button></div></form></div>';
+ box.innerHTML=h;
+ document.getElementById("editForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var fd=new FormData(e.target),values={};
+  fields.forEach(function(f){
+   var raw=fd.get(f.key);
+   if(raw==null){var src2=row||state.editing.draft;raw=src2&&src2[f.key]!=null?String(src2[f.key]):""}
+   raw=String(raw==null?"":raw).trim();
+   values[f.key]=raw===""?null:(f.type==="number"?Number(raw):raw);
+  });
+  if(!values.business){state.formError="Business name is required.";renderModal();return}
+  if(entity==="followup"&&!values.nextStep){state.formError="Next step is required.";renderModal();return}
+  if(entity==="contact"&&!values.status)values.status="Not contacted";
+  if(entity==="followup"&&!values.status)values.status="Open";
+  var list=data[LISTS[entity]];
+  if(row){
+   var idx=list.findIndex(function(r){return r.id===row.id});
+   if(idx>=0)list[idx]=Object.assign({},row,values);
+  }else{
+   values.id=nextId[entity]++;values.kind="live";list.push(values);
+  }
+  state.editing=null;state.showMore=false;state.formError="";state.notice="Saved.";render();
+ });
+}
+
+document.addEventListener("click",function(e){
+ var el=e.target.closest("[data-action]");
+ if(!el)return;
+ var action=el.getAttribute("data-action"),entity=el.getAttribute("data-entity"),id=Number(el.getAttribute("data-id"));
+ if(action==="go"){state.tab=el.getAttribute("data-tab");render()}
+ else if(action==="expand"){state.expanded=id;state.tab="contacts";render()}
+ else if(action==="toggle-record"){state.expanded=state.expanded===id?null:id;render()}
+ else if(action==="add"){state.editing={entity:entity,row:null};state.showMore=false;state.formError="";renderModal()}
+ else if(action==="edit"){
+  var row=data[LISTS[entity]].find(function(r){return r.id===id});
+  state.editing={entity:entity,row:row};state.showMore=false;state.formError="";renderModal();
+ }
+ else if(action==="delete"){state.confirmDelete=entity+"-"+id;render()}
+ else if(action==="delete-cancel"){state.confirmDelete="";render()}
+ else if(action==="delete-confirm"){
+  data[LISTS[entity]]=data[LISTS[entity]].filter(function(r){return r.id!==id});
+  state.confirmDelete="";state.notice="Deleted.";render();
+ }
+ else if(action==="complete"){
+  var f=data.followups.find(function(r){return r.id===id});
+  if(f){var done=f.status==="Done";f.status=done?"Open":"Done";f.completionDate=done?null:new Date().toISOString().slice(0,10)}
+  render();
+ }
+ else if(action==="close-form"){state.editing=null;state.formError="";renderModal()}
+ else if(action==="toggle-more"){
+  var form=document.getElementById("editForm");
+  var current={};
+  if(form){var fd=new FormData(form);fd.forEach(function(v,k){current[k]=v})}
+  state.showMore=!state.showMore;
+  if(state.editing)state.editing.draft=Object.assign({},state.editing.draft||{},current);
+  renderModal();
+ }
+});
+render();
+</script>
+</body>
+</html>

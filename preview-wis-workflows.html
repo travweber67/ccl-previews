@@ -3208,7 +3208,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <script>
 (function(){var of=window.fetch;window.fetch=function(u,o){if(typeof u==="string"&&/^(data\/|img\/|county\.geojson)/.test(u))u="https://columbiacountylive.com/"+u;return of(u,o);};
 try{if(navigator.serviceWorker)navigator.serviceWorker.register=function(){return Promise.reject(new Error("preview"));};}catch(e){}
-document.addEventListener("DOMContentLoaded",function(){var el=document.getElementById("section-sponsor-preview");if(el&&location.hash==="#section-sponsor-preview"){setTimeout(function(){var b=document.querySelector("[data-view-btn=travel]");if(b)b.click();},700);setTimeout(function(){el.scrollIntoView({block:"center"});},1600);}});})();
+document.addEventListener("DOMContentLoaded",function(){var el=document.getElementById("section-sponsor-preview");if(el&&location.hash==="#section-sponsor-preview"){setTimeout(function(){var b=document.querySelector("[data-view-btn=travel]");if(b)b.click();var c=document.querySelector("[data-dirfilter=pro]");if(c)c.click();},700);setTimeout(function(){el.scrollIntoView({block:"center"});},1600);}});})();
 </script>
 <style>@keyframes wisflash{0%,100%{outline:3px solid #f59e0b}50%{outline:3px solid rgba(245,158,11,.25)}}#section-sponsor-preview{animation:wisflash 1.6s ease-in-out infinite;outline-offset:4px;border-radius:12px;scroll-margin-top:120px}</style>
 <script src="https://columbiacountylive.com/app.js?v=296"></script>

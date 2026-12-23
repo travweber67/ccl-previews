@@ -3298,8 +3298,13 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="stylesheet" href="https://columbiacountylive.com/trails-map/trails-map.css">
 <script src="https://columbiacountylive.com/trails-map/trails-map.js"></script>
 <script>
-/* PREVIEW ONLY: open directly at the merch card */
-window.addEventListener('load',function(){setTimeout(function(){var el=document.getElementById('merch-card-today');if(el){el.scrollIntoView({block:'start'});window.scrollBy(0,-70);}},600);});
+/* PREVIEW ONLY: point JS-set relative images at the live site, and open at the merch card */
+(function(){var B='https://columbiacountylive.com/';
+function fixImgs(){document.querySelectorAll('img').forEach(function(im){var s=im.getAttribute('src')||'';if(s.indexOf('img/')===0){im.src=B+s;}});}
+var stop=false;['wheel','touchstart','keydown'].forEach(function(e){window.addEventListener(e,function(){stop=true;},{passive:true});});
+var n=0;var iv=setInterval(function(){fixImgs();n++;
+ if(!stop){var el=document.getElementById('merch-card-today');if(el){var r=el.getBoundingClientRect();if(Math.abs(r.top-70)>4){window.scrollBy(0,r.top-70);}}}
+ if(n>40)clearInterval(iv);},500);})();
 </script>
 </body>
 </html>

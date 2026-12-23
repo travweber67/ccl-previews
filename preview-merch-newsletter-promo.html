@@ -51,6 +51,8 @@ document.documentElement.setAttribute("data-theme",t);})();
 .merch-newsletter-promo{margin:12px auto 0;max-width:480px;font-size:.92rem;line-height:1.4;font-weight:700;color:#2e1503;background:rgba(255,248,236,.82);border:1px solid rgba(96,45,4,.35);border-radius:999px;padding:8px 16px;}
 .merch-newsletter-promo a{color:#1e4228;text-decoration:underline;text-underline-offset:2px;}
 .merch-in-slot .merch-newsletter-promo{font-size:.85rem;border-radius:16px;}
+/* PREVIEW ONLY: show first product if slider JS has not initialized */
+.merch-viewport .merch-slide:first-of-type{visibility:visible;transform:translateX(0);}
 </style>
 <script>/* PREVIEW ONLY: no service worker on preview */try{Object.defineProperty(navigator,'serviceWorker',{get:function(){return undefined;}});}catch(e){}</script>
 </head>
@@ -3303,7 +3305,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 function fixImgs(){document.querySelectorAll('img').forEach(function(im){var s=im.getAttribute('src')||'';if(s.indexOf('img/')===0){im.src=B+s;}});}
 var stop=false;['wheel','touchstart','keydown'].forEach(function(e){window.addEventListener(e,function(){stop=true;},{passive:true});});
 var n=0;var iv=setInterval(function(){fixImgs();n++;
- if(!stop){var el=document.getElementById('merch-card-today');if(el){var r=el.getBoundingClientRect();if(Math.abs(r.top-70)>4){window.scrollBy(0,r.top-70);}}}
+ if(!stop){var el=document.getElementById('merch-card-today');if(el){var r=el.getBoundingClientRect();if(r.top>200||r.top<0){window.scrollBy(0,r.top-70);}}}
  if(n>40)clearInterval(iv);},500);})();
 </script>
 </body>

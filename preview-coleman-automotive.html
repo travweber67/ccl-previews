@@ -1723,9 +1723,9 @@ document.documentElement.setAttribute("data-theme",t);})();
   /* Start now, not on DOMContentLoaded: a slow CDN script can hold
      DOMContentLoaded (and load) for many seconds while the page is
      already rendered, and the card is already in the DOM above. */
-  var stopAt = Date.now() + 20000;
+  var stopAt = Date.now() + 25000;
   window.addEventListener("load", function () {
-    stopAt = Math.min(stopAt, Date.now() + 1600);
+    stopAt = Math.min(stopAt, Date.now() + 4500);
   });
   toCard();
   var iv = setInterval(function () {

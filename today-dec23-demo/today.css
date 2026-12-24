@@ -187,3 +187,6 @@ body.cl-today .cl-cover[data-view=today]+.tabbar .tab-btn{text-shadow:none}
 .cl-paper .cl-list{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
 @media(max-height:690px){.cl-paper{padding:19px 20px 17px}.cl-paper .cl-agenda{margin-top:12px;padding-top:10px}.cl-paper h2{font-size:1.8rem}}
 @media(max-height:510px){.cl-paper{max-height:none}.cl-paper .cl-list{overflow:visible}}
+@media(max-width:360px),(min-width:761px) and (max-width:960px){
+  .cl-row strong,.cl-row small{text-wrap:balance}
+}

@@ -1972,13 +1972,13 @@ async function loadQuadWx() {
   renderDayPlan();
 }
 const QUAD_CORNERS = {
-  anchor: { name: 'Anchoring', cls: 'qc-br', icon: 'preview-icon-anchor.jpg',
+  anchor: { name: 'Anchoring', cls: 'qc-br', icon: 'https://columbiacountylive.com/preview-icon-anchor.jpg',
     line: 'Anchor up and let the push work your gear.' },
-  troll: { name: 'Trolling', cls: 'qc-tr', icon: 'preview-icon-troll.jpg',
+  troll: { name: 'Trolling', cls: 'qc-tr', icon: 'https://columbiacountylive.com/preview-icon-troll.jpg',
     line: 'Too rough to sit still, keep moving and troll through it.' },
-  plunk: { name: 'Plunking', cls: 'qc-tl', icon: 'preview-icon-plunk.jpg',
+  plunk: { name: 'Plunking', cls: 'qc-tl', icon: 'https://columbiacountylive.com/preview-icon-plunk.jpg',
     line: 'Bank weather, plunk it with enough lead to hold bottom.' },
-  steel: { name: 'Bank steelhead', cls: 'qc-bl', icon: 'preview-icon-steel.jpg',
+  steel: { name: 'Bank steelhead', cls: 'qc-bl', icon: 'https://columbiacountylive.com/preview-icon-steel.jpg',
     line: 'Soft water, work the bank and the creeks.' }
 };
 function quadCall(x, rough) {

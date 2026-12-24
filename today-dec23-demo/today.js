@@ -199,6 +199,34 @@
     window.addEventListener('resize',placeWarning);
     new MutationObserver(placeWarning).observe(hero,{attributes:true,attributeFilter:['data-view']});
   }
+  // The stock router tries to scroll 30 ms into a view swap, while its
+  // destination is still hidden. Complete only jumps from this cover when
+  // the original slide finishes. Leave the calendar's day selection alone.
+  function finishJump(e) {
+    const target=e.target;
+    if (hero.dataset.view!=='today' || (e.type==='keydown' && e.key!=='Enter'))return;
+    const a=target.closest('.hero-status a');
+    const id=a ? a.hash.slice(1) : water.contains(target) ? 'tidechart-card' : '';
+    if (!id && !finder.contains(target) && !target.closest(".finder-result")) return;
+    queueMicrotask(()=>{
+      if (!document.body.classList.contains('view-anim')) return;
+      const watcher=new MutationObserver(()=>{
+        if(document.body.classList.contains('view-anim'))return;
+        watcher.disconnect();
+        // Allow the hero to release its locked height and the map to resize.
+        setTimeout(()=>{
+          if(document.body.classList.contains('view-anim'))return;
+          const dest=id ? el(id) : document.querySelector('.view-active .finder-flash-row,.view-active .finder-flash');
+          if(!dest?.getClientRects().length) return;
+          window.scrollTo({top:window.scrollY+dest.getBoundingClientRect().top-42,behavior:'instant'});
+        },140);
+      });
+      watcher.observe(document.body,{attributes:true,attributeFilter:['class']});
+      setTimeout(()=>watcher.disconnect(),3000);
+    });
+  }
+  hero.addEventListener('click',finishJump);
+  finder.addEventListener('keydown',finishJump);
   const appUpdates=new MutationObserver(()=>{const items=paintRows();if(sheet.open && !list.children.length) calendar(items);});
   [track,tide,nextEl].forEach(node=>appUpdates.observe(node,{childList:true,characterData:true,subtree:true}));
   new MutationObserver(()=>{words();paintRows()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});

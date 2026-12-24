@@ -484,7 +484,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 
 <section class="card band-card schools-card" id="schools-card" aria-label="School closures and delays, the Tillamook County districts">
-      <div class="card-band" aria-hidden="true"><img src="https://tillamookcountylive.com/img/dusk/events-night.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="card-band" aria-hidden="true"><img src="https://tillamookcountylive.com/img/dusk/hero-night.jpg" alt="" loading="lazy" decoding="async"></div>
   <div class="card-head">
     <img class="card-ico" src="https://tillamookcountylive.com/img/icons/icon-school.png" alt="" aria-hidden="true"><h2 data-i18n="schoolsh2">Schools: Closures &amp; Delays</h2>
     <span class="updated" id="schools-updated"></span>
@@ -1055,7 +1055,24 @@ document.documentElement.setAttribute("data-theme",t);})();
     }
     g.addEventListener("input", update); update();
   }
+  /* Preview header fix Dec 24: live TCL card-courthouse.jpg is the
+     Columbia County Courthouse (St. Helens), mislabeled as Tillamook.
+     Swap it (and its night twin) for live TCL's own hero assets:
+     Cape Kiwanda/Haystack Rock day, hero-night dusk. Preview only. */
+  function fixHeader() {
+    document.querySelectorAll("img").forEach(function (im) {
+      if (im.src.indexOf("card-courthouse.jpg") !== -1) {
+        im.src = "https://tillamookcountylive.com/img/hero-bridge.jpg";
+        im.alt = "Cape Kiwanda and Haystack Rock at Pacific City, Tillamook County, Oregon";
+      } else if (im.src.indexOf("dusk/events-night.jpg") !== -1) {
+        im.src = "https://tillamookcountylive.com/img/dusk/hero-night.jpg";
+      }
+    });
+  }
+  new MutationObserver(fixHeader).observe(document.documentElement,
+    { subtree: true, attributes: true, attributeFilter: ["src"] });
   function enrich() {
+    fixHeader();
     var box = document.getElementById("tab-news-reader");
     if (!box || box.hidden) return;
     var title = document.getElementById("tab-news-reader-title");
@@ -1142,7 +1159,7 @@ img.fairview-contain{object-fit:contain!important;background:#fffcf6}
 <script src="https://tillamookcountylive.com/tab-news.js?v=19"></script>
 
 <div class="card photo-card" id="events-card">
-      <div class="card-photo photo-courthouse"><img src="https://tillamookcountylive.com/img/card-courthouse.jpg" alt="The Tillamook County Courthouse in Tillamook, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="https://tillamookcountylive.com/img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
+      <div class="card-photo photo-courthouse"><img src="https://tillamookcountylive.com/img/hero-bridge.jpg" alt="Cape Kiwanda and Haystack Rock at Pacific City, Tillamook County, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="https://tillamookcountylive.com/img/dusk/hero-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
       <div class="card-head">
         <img class="card-ico" src="https://tillamookcountylive.com/img/icons/icon-events.png" alt="" aria-hidden="true"><h2 data-i18n="eventsh2">Events: Next Two Weeks</h2>
         <span class="updated" id="events-updated"></span>

@@ -205,24 +205,45 @@
   function finishJump(e) {
     const target=e.target;
     if (hero.dataset.view!=='today' || (e.type==='keydown' && e.key!=='Enter'))return;
+    if(e.type==='click' && target.closest('.cl-spot svg'))return;
     const a=target.closest('.hero-status a');
     const id=a ? a.hash.slice(1) : water.contains(target) ? 'tidechart-card' : '';
     if (!id && !finder.contains(target) && !target.closest(".finder-result")) return;
+    // Cancel at the first sign of reader input. Asynchronous forecast and
+    // map panels above the target can grow after the slide has finished.
+    const route=new AbortController();
+    const cancel=()=>route.abort();
+    for(const type of ['pointerdown','touchstart','wheel','keydown','pagehide','resize']){
+      window.addEventListener(type,cancel,{capture:true,passive:true,signal:route.signal});
+    }
+    function land() {
+      if(route.signal.aborted || document.body.classList.contains('view-anim'))return;
+      const dest=id ? el(id) : document.querySelector('.view-active .finder-flash-row,.view-active .finder-flash');
+      if(!dest?.getClientRects().length)return;
+      function align(first) {
+        if(route.signal.aborted || !dest.isConnected || !dest.getClientRects().length)return;
+        const drift=dest.getBoundingClientRect().top-42;
+        if(first || Math.abs(drift)>60)window.scrollBy({top:drift,behavior:'instant'});
+      }
+      align(true);
+      // A short settling window handles images, live data and the page's
+      // first-load scroll reset without changing normal scrolling behavior.
+      const settling=setInterval(()=>align(false),220);
+      route.signal.addEventListener('abort',()=>clearInterval(settling),{once:true});
+    }
+    setTimeout(cancel,6500);
     queueMicrotask(()=>{
-      if (!document.body.classList.contains('view-anim')) return;
+      if(!document.body.classList.contains('view-anim')){
+        if(id)setTimeout(land,100);
+        return;
+      }
       const watcher=new MutationObserver(()=>{
         if(document.body.classList.contains('view-anim'))return;
         watcher.disconnect();
-        // Allow the hero to release its locked height and the map to resize.
-        setTimeout(()=>{
-          if(document.body.classList.contains('view-anim'))return;
-          const dest=id ? el(id) : document.querySelector('.view-active .finder-flash-row,.view-active .finder-flash');
-          if(!dest?.getClientRects().length) return;
-          window.scrollTo({top:window.scrollY+dest.getBoundingClientRect().top-42,behavior:'instant'});
-        },140);
+        setTimeout(land,140);
       });
       watcher.observe(document.body,{attributes:true,attributeFilter:['class']});
-      setTimeout(()=>watcher.disconnect(),3000);
+      route.signal.addEventListener('abort',()=>watcher.disconnect(),{once:true});
     });
   }
   hero.addEventListener('click',finishJump);

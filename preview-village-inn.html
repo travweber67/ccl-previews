@@ -37,8 +37,8 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="https://columbiacountylive.com/manifest.webmanifest?v=98">
 <link rel="apple-touch-icon" href="https://columbiacountylive.com/img/apple-touch-icon.png?v=98">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="https://columbiacountylive.com/style.css?v=297">
-<link rel="stylesheet" href="https://columbiacountylive.com/merch.css?v=5">
+<link rel="stylesheet" href="https://columbiacountylive.com/style.css?v=302">
+<link rel="stylesheet" href="https://columbiacountylive.com/merch.css?v=6">
 <link rel="icon" type="image/png" sizes="48x48" href="https://columbiacountylive.com/img/favicon-48.png?v=98">
 <link rel="icon" type="image/png" sizes="32x32" href="https://columbiacountylive.com/img/favicon-32.png?v=98">
 <!-- v4 load pass: the two Today backgrounds (one per theme) are the
@@ -505,6 +505,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <span class="merch-count" aria-hidden="true">1 / 6</span>
       <a data-goatcounter-click="merch-card-today" class="merch-btn" href="https://vryy5m-dh.myshopify.com/collections/columbia-county-live" target="_blank" rel="noopener">Shop the collection <span aria-hidden="true">&rarr;</span></a>
     </div>
+    <p class="merch-newsletter-promo">Sign up for the <a href="https://countyliveweekly.beehiiv.com/subscribe" target="_blank" rel="noopener">free Monday newsletter</a> and get a 10% off promo code for County Live merchandise in the Dec. 28 issue, while codes last.</p>
   </div>
 </article>
 
@@ -2108,7 +2109,7 @@ document.documentElement.setAttribute("data-theme",t);})();
      tab-news never ran, leaving Today without its exclusive card
      (Watchdog Dec 13, 2026). DOM above exists; cclShowView is only
      needed on click, by then app.js has run. -->
-<script src="https://columbiacountylive.com/tab-news.js?v=20"></script>
+<script src="https://columbiacountylive.com/tab-news.js?v=22"></script>
 
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="https://columbiacountylive.com/img/card-courthouse.jpg" alt="The historic Columbia County Courthouse in St. Helens, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="https://columbiacountylive.com/img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
@@ -2172,6 +2173,7 @@ document.documentElement.setAttribute("data-theme",t);})();
       <span class="merch-count" aria-hidden="true">1 / 6</span>
       <a data-goatcounter-click="merch-card-events" class="merch-btn" href="https://vryy5m-dh.myshopify.com/collections/columbia-county-live" target="_blank" rel="noopener">Shop the collection <span aria-hidden="true">&rarr;</span></a>
     </div>
+    <p class="merch-newsletter-promo">Sign up for the <a href="https://countyliveweekly.beehiiv.com/subscribe" target="_blank" rel="noopener">free Monday newsletter</a> and get a 10% off promo code for County Live merchandise in the Dec. 28 issue, while codes last.</p>
   </div>
 </article>
 
@@ -3223,7 +3225,7 @@ try{if(navigator.serviceWorker)navigator.serviceWorker.register=function(){retur
 document.addEventListener("DOMContentLoaded",function(){var el=document.getElementById("section-sponsor-preview");if(!el||location.hash!=="#section-sponsor-preview")return;var stop=false;["wheel","touchstart","keydown","mousedown"].forEach(function(ev){window.addEventListener(ev,function(){stop=true;},{once:true,passive:true});});var n=0,clickedAt=0;var iv=setInterval(function(){if(stop||++n>60){clearInterval(iv);return;}var view=document.getElementById("view-more");if(view&&view.hidden){if(!clickedAt){clickedAt=n;var b=document.querySelector("[data-view-btn=more]");if(b)b.click();}else if(n>clickedAt+3){document.querySelectorAll(".view[data-view]").forEach(function(v){var on=v.id==="view-more";v.hidden=!on;v.classList.toggle("view-active",on);v.classList.remove("view-leaving","view-entering","view-enter-go","rev");});document.querySelectorAll(".tab-btn").forEach(function(b){var on=b.dataset&&b.dataset.viewBtn==="more";b.classList.toggle("active",on);b.setAttribute("aria-pressed",on?"true":"false");});}return;}if(n%4!==0)return;var r=el.getBoundingClientRect();var cy=r.top+r.height/2;if(Math.abs(cy-window.innerHeight/2)>120)el.scrollIntoView({block:"center"});},500);});})();
 </script>
 <style>@keyframes demoflash{0%,100%{outline:3px solid #f59e0b}50%{outline:3px solid rgba(245,158,11,.25)}}#section-sponsor-preview{animation:demoflash 1.6s ease-in-out infinite;outline-offset:4px;scroll-margin-top:120px}</style>
-<script src="https://columbiacountylive.com/app.js?v=297"></script>
+<script src="https://columbiacountylive.com/app.js?v=302"></script>
 <script src="https://columbiacountylive.com/merch.js?v=5" defer></script>
 <script data-goatcounter="https://columbiacountylive.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

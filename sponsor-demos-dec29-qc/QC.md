@@ -1,5 +1,5 @@
 # December 29 sponsor previews — corrected QC pass
-Live base fetched December 29 09:33 Pacific: SHA-256 3e19919fee990cbf0931bc15c6d09c8cc16de99c081f09f565b62e2475242602, style/app v302. Seven individual copies of the same full page, each uses the existing Community Partner open slot in Events & News. Existing founding placements unchanged. Same CSS/fonts/assets. Preview-only accommodations: no indexing, no service worker, no live analytics, real live data fetch, card hash landing and native-style details sheet. No production deployment or prospect contact.
+Built from Columbia County Live v306. Each of the seven full-site previews fills the existing Events & News Community Partner opening with one proposed sponsor. The four County Partner openings, three founders and other views are unchanged from production. Preview pages use live feeds with snapshot fallback, no indexing, no service worker registration and no live analytics. The older walk-in links lead here.
 
 Assets and details:
 - Modern Artifacts: https://modern-artifacts.com/contact/; logo and Fuelman photo from business site.

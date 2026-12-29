@@ -1,428 +1,20 @@
 [
   {
-    "slug": "modern-artifacts",
-    "width": 390,
-    "metrics": {
-      "name": "Modern Artifacts",
-      "rect": {
-        "x": 33,
-        "y": 145.109375,
-        "width": 324,
-        "height": 552.828125,
-        "top": 145.109375,
-        "right": 357,
-        "bottom": 697.9375,
-        "left": 33
-      },
-      "scroll": 8362,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          141,
-          99
-        ],
-        [
-          520,
-          520
-        ]
-      ],
-      "logoRatio": 1.0009053870529652
-    },
-    "hours": "REGULAR HOURS\n\nShowroom by appointment only\n\nCONTACT\n\n52220 SE 2nd Street, Scappoose, OR 97056\n503-961-5941",
-    "errors": []
-  },
-  {
-    "slug": "modern-artifacts",
-    "width": 1280,
-    "metrics": {
-      "name": "Modern Artifacts",
-      "rect": {
-        "x": 81,
-        "y": 183.859375,
-        "width": 553,
-        "height": 531.953125,
-        "top": 183.859375,
-        "right": 634,
-        "bottom": 715.8125,
-        "left": 81
-      },
-      "scroll": 6944,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          141,
-          99
-        ],
-        [
-          520,
-          520
-        ]
-      ],
-      "logoRatio": 1.0009053870529652
-    },
-    "hours": "REGULAR HOURS\n\nShowroom by appointment only\n\nCONTACT\n\n52220 SE 2nd Street, Scappoose, OR 97056\n503-961-5941",
-    "errors": []
-  },
-  {
-    "slug": "dons-rental",
-    "width": 390,
-    "metrics": {
-      "name": "Don's Rental & The Party Peddler",
-      "rect": {
-        "x": 33,
-        "y": 145.109375,
-        "width": 324,
-        "height": 552.828125,
-        "top": 145.109375,
-        "right": 357,
-        "bottom": 697.9375,
-        "left": 33
-      },
-      "scroll": 8362,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          96,
-          64
-        ],
-        [
-          500,
-          295
-        ]
-      ],
-      "logoRatio": 1
-    },
-    "hours": "REGULAR HOURS\n\nMon\u2013Sat 7:30 AM\u20135:30 PM; Sun 9 AM\u20134 PM\n\nCONTACT\n\n2274 Columbia Blvd, St. Helens, OR 97051\n503-397-0585",
-    "errors": []
-  },
-  {
-    "slug": "dons-rental",
-    "width": 1280,
-    "metrics": {
-      "name": "Don's Rental & The Party Peddler",
-      "rect": {
-        "x": 81,
-        "y": 183.859375,
-        "width": 553,
-        "height": 531.953125,
-        "top": 183.859375,
-        "right": 634,
-        "bottom": 715.8125,
-        "left": 81
-      },
-      "scroll": 6944,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          96,
-          64
-        ],
-        [
-          500,
-          295
-        ]
-      ],
-      "logoRatio": 1
-    },
-    "hours": "REGULAR HOURS\n\nMon\u2013Sat 7:30 AM\u20135:30 PM; Sun 9 AM\u20134 PM\n\nCONTACT\n\n2274 Columbia Blvd, St. Helens, OR 97051\n503-397-0585",
-    "errors": []
-  },
-  {
-    "slug": "dahlgrens",
-    "width": 390,
-    "metrics": {
-      "name": "Dahlgren's Building Supply",
-      "rect": {
-        "x": 33,
-        "y": 135.109375,
-        "width": 324,
-        "height": 573.703125,
-        "top": 135.109375,
-        "right": 357,
-        "bottom": 708.8125,
-        "left": 33
-      },
-      "scroll": 8372,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          448,
-          332
-        ],
-        [
-          856,
-          482
-        ]
-      ],
-      "logoRatio": 1.001234802431611
-    },
-    "hours": "REGULAR HOURS\n\nMon\u2013Fri 7:30 AM\u20135 PM; Sat 7:30 AM\u20134 PM; Sun 9 AM\u20133 PM\n\nCONTACT\n\n58351 Columbia River Hwy, St. Helens, OR 97051\n503-397-0086",
-    "errors": []
-  },
-  {
-    "slug": "dahlgrens",
-    "width": 1280,
-    "metrics": {
-      "name": "Dahlgren's Building Supply",
-      "rect": {
-        "x": 81,
-        "y": 183.859375,
-        "width": 553,
-        "height": 531.953125,
-        "top": 183.859375,
-        "right": 634,
-        "bottom": 715.8125,
-        "left": 81
-      },
-      "scroll": 6944,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          448,
-          332
-        ],
-        [
-          856,
-          482
-        ]
-      ],
-      "logoRatio": 1.001234802431611
-    },
-    "hours": "REGULAR HOURS\n\nMon\u2013Fri 7:30 AM\u20135 PM; Sat 7:30 AM\u20134 PM; Sun 9 AM\u20133 PM\n\nCONTACT\n\n58351 Columbia River Hwy, St. Helens, OR 97051\n503-397-0086",
-    "errors": []
-  },
-  {
-    "slug": "paulson-printing",
-    "width": 390,
-    "metrics": {
-      "name": "Paulson Printing Co.",
-      "rect": {
-        "x": 33,
-        "y": 145.109375,
-        "width": 324,
-        "height": 552.828125,
-        "top": 145.109375,
-        "right": 357,
-        "bottom": 697.9375,
-        "left": 33
-      },
-      "scroll": 8362,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          1006,
-          270
-        ],
-        [
-          760,
-          760
-        ]
-      ],
-      "logoRatio": 1.0084944876197361
-    },
-    "hours": "REGULAR HOURS\n\nTue\u2013Fri 9 AM\u20135 PM (closed 12:30\u20131:15); Mon by appointment; Sat\u2013Sun closed\n\nCONTACT\n\n125 N 19th St., St. Helens, OR 97051\n503-397-1224",
-    "errors": []
-  },
-  {
-    "slug": "paulson-printing",
-    "width": 1280,
-    "metrics": {
-      "name": "Paulson Printing Co.",
-      "rect": {
-        "x": 81,
-        "y": 183.859375,
-        "width": 553,
-        "height": 531.953125,
-        "top": 183.859375,
-        "right": 634,
-        "bottom": 715.8125,
-        "left": 81
-      },
-      "scroll": 6944,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          1006,
-          270
-        ],
-        [
-          760,
-          760
-        ]
-      ],
-      "logoRatio": 0.9993232096781016
-    },
-    "hours": "REGULAR HOURS\n\nTue\u2013Fri 9 AM\u20135 PM (closed 12:30\u20131:15); Mon by appointment; Sat\u2013Sun closed\n\nCONTACT\n\n125 N 19th St., St. Helens, OR 97051\n503-397-1224",
-    "errors": []
-  },
-  {
-    "slug": "bertucci-chocolates",
-    "width": 390,
-    "metrics": {
-      "name": "Bertucci's Chocolates",
-      "rect": {
-        "x": 33,
-        "y": 145.109375,
-        "width": 324,
-        "height": 552.828125,
-        "top": 145.109375,
-        "right": 357,
-        "bottom": 697.9375,
-        "left": 33
-      },
-      "scroll": 8362,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          391,
-          242
-        ],
-        [
-          760,
-          426
-        ]
-      ],
-      "logoRatio": 1.0008162376884147
-    },
-    "hours": "REGULAR HOURS\n\nMon\u2013Fri 9 AM\u20135 PM; Sat 10 AM\u20134 PM; Sun closed\n\nCONTACT\n\n2017 Columbia Blvd, St. Helens, OR 97051\n503-366-9602",
-    "errors": []
-  },
-  {
-    "slug": "bertucci-chocolates",
-    "width": 1280,
-    "metrics": {
-      "name": "Bertucci's Chocolates",
-      "rect": {
-        "x": 81,
-        "y": 183.859375,
-        "width": 553,
-        "height": 531.953125,
-        "top": 183.859375,
-        "right": 634,
-        "bottom": 715.8125,
-        "left": 81
-      },
-      "scroll": 6944,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          391,
-          242
-        ],
-        [
-          760,
-          426
-        ]
-      ],
-      "logoRatio": 1.0008162376884147
-    },
-    "hours": "REGULAR HOURS\n\nMon\u2013Fri 9 AM\u20135 PM; Sat 10 AM\u20134 PM; Sun closed\n\nCONTACT\n\n2017 Columbia Blvd, St. Helens, OR 97051\n503-366-9602",
-    "errors": []
-  },
-  {
-    "slug": "northwest-plumbing-sass",
-    "width": 390,
-    "metrics": {
-      "name": "Northwest Plumbing Services / Sass at Home",
-      "rect": {
-        "x": 33,
-        "y": 113.109375,
-        "width": 324,
-        "height": 617.21875,
-        "top": 113.109375,
-        "right": 357,
-        "bottom": 730.328125,
-        "left": 33
-      },
-      "scroll": 8394,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          922,
-          292
-        ],
-        [
-          1000,
-          665
-        ]
-      ],
-      "logoRatio": 1.0069525557594972
-    },
-    "hours": "REGULAR HOURS\n\nSass shop: Mon\u2013Fri 8 AM\u20136 PM; Sat 10 AM\u20134 PM; Sun noon\u20134 PM. Plumbing: contact office for current service hours.\n\nCONTACT\n\n1271 Columbia Blvd, St. Helens, OR 97051\n503-366-1323\nShop: 503-410-5197",
-    "errors": []
-  },
-  {
-    "slug": "northwest-plumbing-sass",
-    "width": 1280,
-    "metrics": {
-      "name": "Northwest Plumbing Services / Sass at Home",
-      "rect": {
-        "x": 81,
-        "y": 173.859375,
-        "width": 553,
-        "height": 552.828125,
-        "top": 173.859375,
-        "right": 634,
-        "bottom": 726.6875,
-        "left": 81
-      },
-      "scroll": 6954,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          922,
-          292
-        ],
-        [
-          1000,
-          665
-        ]
-      ],
-      "logoRatio": 1.0006461439054783
-    },
-    "hours": "REGULAR HOURS\n\nSass shop: Mon\u2013Fri 8 AM\u20136 PM; Sat 10 AM\u20134 PM; Sun noon\u20134 PM. Plumbing: contact office for current service hours.\n\nCONTACT\n\n1271 Columbia Blvd, St. Helens, OR 97051\n503-366-1323\nShop: 503-410-5197",
-    "errors": []
-  },
-  {
     "slug": "ace-hardware-st-helens",
     "width": 390,
     "metrics": {
       "name": "St. Helens Ace Hardware",
       "rect": {
-        "x": 33,
-        "y": 135.296875,
-        "width": 324,
-        "height": 573.703125,
-        "top": 135.296875,
-        "right": 357,
-        "bottom": 709,
-        "left": 33
+        "x": 12,
+        "y": 89.265625,
+        "width": 366,
+        "height": 594.140625,
+        "top": 89.265625,
+        "right": 378,
+        "bottom": 683.40625,
+        "left": 12
       },
-      "scroll": 8824,
+      "scroll": 1690,
       "tab": "Events & News",
       "founders": 3,
       "sw": false,
@@ -436,9 +28,16 @@
           281
         ]
       ],
-      "logoRatio": 0.9950617283950618
+      "logoRatio": 1.0002777777777778,
+      "open": 4,
+      "place": "view view-active",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 662.40625,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/ace-hardware-st-helens/logo.png",
+      "weekend": "view-more"
     },
-    "hours": "REGULAR HOURS\n\nMon\u2013Sat 8 AM\u20137 PM; Sun 8 AM\u20136 PM\n\nCONTACT\n\n155 S Columbia River Hwy, St. Helens, OR 97051\n503-366-1363",
+    "hours": "REGULAR HOURS\n\nMon–Sat 8 AM–7 PM; Sun 8 AM–6 PM\n\nCONTACT\n\n155 S Columbia River Hwy, St. Helens, OR 97051\n503-366-1363",
     "errors": []
   },
   {
@@ -447,16 +46,16 @@
     "metrics": {
       "name": "St. Helens Ace Hardware",
       "rect": {
-        "x": 81,
-        "y": 183.859375,
-        "width": 553,
-        "height": 531.953125,
-        "top": 183.859375,
-        "right": 634,
-        "bottom": 715.8125,
-        "left": 81
+        "x": 60,
+        "y": 421.390625,
+        "width": 1160,
+        "height": 230.984375,
+        "top": 421.390625,
+        "right": 1220,
+        "bottom": 652.375,
+        "left": 60
       },
-      "scroll": 6944,
+      "scroll": 0,
       "tab": "Events & News",
       "founders": 3,
       "sw": false,
@@ -470,9 +69,508 @@
           281
         ]
       ],
-      "logoRatio": 1.004340277777778
+      "logoRatio": 0.9930555555555556,
+      "open": 4,
+      "place": "section-partners",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 623.375,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/ace-hardware-st-helens/logo.png",
+      "weekend": "view-more"
     },
-    "hours": "REGULAR HOURS\n\nMon\u2013Sat 8 AM\u20137 PM; Sun 8 AM\u20136 PM\n\nCONTACT\n\n155 S Columbia River Hwy, St. Helens, OR 97051\n503-366-1363",
+    "hours": "REGULAR HOURS\n\nMon–Sat 8 AM–7 PM; Sun 8 AM–6 PM\n\nCONTACT\n\n155 S Columbia River Hwy, St. Helens, OR 97051\n503-366-1363",
+    "errors": []
+  },
+  {
+    "slug": "bertucci-chocolates",
+    "width": 390,
+    "metrics": {
+      "name": "Bertucci's Chocolates",
+      "rect": {
+        "x": 12,
+        "y": 127.265625,
+        "width": 366,
+        "height": 518.171875,
+        "top": 127.265625,
+        "right": 378,
+        "bottom": 645.4375,
+        "left": 12
+      },
+      "scroll": 1652,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          391,
+          242
+        ],
+        [
+          760,
+          426
+        ]
+      ],
+      "logoRatio": 1.0008162376884147,
+      "open": 4,
+      "place": "view view-active",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 616.4375,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/bertucci-chocolates/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nMon–Fri 9 AM–5 PM; Sat 10 AM–4 PM; Sun closed\n\nCONTACT\n\n2017 Columbia Blvd, St. Helens, OR 97051\n503-366-9602",
+    "errors": []
+  },
+  {
+    "slug": "bertucci-chocolates",
+    "width": 1280,
+    "metrics": {
+      "name": "Bertucci's Chocolates",
+      "rect": {
+        "x": 60,
+        "y": 421.390625,
+        "width": 1160,
+        "height": 208.296875,
+        "top": 421.390625,
+        "right": 1220,
+        "bottom": 629.6875,
+        "left": 60
+      },
+      "scroll": 0,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          391,
+          242
+        ],
+        [
+          760,
+          426
+        ]
+      ],
+      "logoRatio": 1.0008162376884147,
+      "open": 4,
+      "place": "section-partners",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 600.6875,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/bertucci-chocolates/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nMon–Fri 9 AM–5 PM; Sat 10 AM–4 PM; Sun closed\n\nCONTACT\n\n2017 Columbia Blvd, St. Helens, OR 97051\n503-366-9602",
+    "errors": []
+  },
+  {
+    "slug": "dahlgrens",
+    "width": 390,
+    "metrics": {
+      "name": "Dahlgren's Building Supply",
+      "rect": {
+        "x": 12,
+        "y": 116.265625,
+        "width": 366,
+        "height": 539.046875,
+        "top": 116.265625,
+        "right": 378,
+        "bottom": 655.3125,
+        "left": 12
+      },
+      "scroll": 1663,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          448,
+          332
+        ],
+        [
+          856,
+          482
+        ]
+      ],
+      "logoRatio": 1.001234802431611,
+      "open": 4,
+      "place": "view view-active",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 626.3125,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/dahlgrens/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nMon–Fri 7:30 AM–5 PM; Sat 7:30 AM–4 PM; Sun 9 AM–3 PM\n\nCONTACT\n\n58351 Columbia River Hwy, St. Helens, OR 97051\n503-397-0086",
+    "errors": []
+  },
+  {
+    "slug": "dahlgrens",
+    "width": 1280,
+    "metrics": {
+      "name": "Dahlgren's Building Supply",
+      "rect": {
+        "x": 60,
+        "y": 421.390625,
+        "width": 1160,
+        "height": 208.296875,
+        "top": 421.390625,
+        "right": 1220,
+        "bottom": 629.6875,
+        "left": 60
+      },
+      "scroll": 0,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          448,
+          332
+        ],
+        [
+          856,
+          482
+        ]
+      ],
+      "logoRatio": 1.001234802431611,
+      "open": 4,
+      "place": "section-partners",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 600.6875,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/dahlgrens/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nMon–Fri 7:30 AM–5 PM; Sat 7:30 AM–4 PM; Sun 9 AM–3 PM\n\nCONTACT\n\n58351 Columbia River Hwy, St. Helens, OR 97051\n503-397-0086",
+    "errors": []
+  },
+  {
+    "slug": "dons-rental",
+    "width": 390,
+    "metrics": {
+      "name": "Don's Rental & The Party Peddler",
+      "rect": {
+        "x": 12,
+        "y": 110.265625,
+        "width": 366,
+        "height": 550.578125,
+        "top": 110.265625,
+        "right": 378,
+        "bottom": 660.84375,
+        "left": 12
+      },
+      "scroll": 1669,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          96,
+          64
+        ],
+        [
+          500,
+          295
+        ]
+      ],
+      "logoRatio": 1,
+      "open": 4,
+      "place": "view view-active",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 639.84375,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/dons-rental/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nMon–Sat 7:30 AM–5:30 PM; Sun 9 AM–4 PM\n\nCONTACT\n\n2274 Columbia Blvd, St. Helens, OR 97051\n503-397-0585",
+    "errors": []
+  },
+  {
+    "slug": "dons-rental",
+    "width": 1280,
+    "metrics": {
+      "name": "Don's Rental & The Party Peddler",
+      "rect": {
+        "x": 60,
+        "y": 421.390625,
+        "width": 1160,
+        "height": 208.296875,
+        "top": 421.390625,
+        "right": 1220,
+        "bottom": 629.6875,
+        "left": 60
+      },
+      "scroll": 0,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          96,
+          64
+        ],
+        [
+          500,
+          295
+        ]
+      ],
+      "logoRatio": 1,
+      "open": 4,
+      "place": "section-partners",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 600.6875,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/dons-rental/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nMon–Sat 7:30 AM–5:30 PM; Sun 9 AM–4 PM\n\nCONTACT\n\n2274 Columbia Blvd, St. Helens, OR 97051\n503-397-0585",
+    "errors": []
+  },
+  {
+    "slug": "modern-artifacts",
+    "width": 390,
+    "metrics": {
+      "name": "Modern Artifacts",
+      "rect": {
+        "x": 12,
+        "y": 110.265625,
+        "width": 366,
+        "height": 550.578125,
+        "top": 110.265625,
+        "right": 378,
+        "bottom": 660.84375,
+        "left": 12
+      },
+      "scroll": 1669,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          141,
+          99
+        ],
+        [
+          520,
+          520
+        ]
+      ],
+      "logoRatio": 1.0009053870529652,
+      "open": 4,
+      "place": "view view-active",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 639.84375,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/modern-artifacts/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nShowroom by appointment only\n\nCONTACT\n\n52220 SE 2nd Street, Scappoose, OR 97056\n503-961-5941",
+    "errors": []
+  },
+  {
+    "slug": "modern-artifacts",
+    "width": 1280,
+    "metrics": {
+      "name": "Modern Artifacts",
+      "rect": {
+        "x": 60,
+        "y": 421.390625,
+        "width": 1160,
+        "height": 208.296875,
+        "top": 421.390625,
+        "right": 1220,
+        "bottom": 629.6875,
+        "left": 60
+      },
+      "scroll": 0,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          141,
+          99
+        ],
+        [
+          520,
+          520
+        ]
+      ],
+      "logoRatio": 1.0009053870529652,
+      "open": 4,
+      "place": "section-partners",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 600.6875,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/modern-artifacts/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nShowroom by appointment only\n\nCONTACT\n\n52220 SE 2nd Street, Scappoose, OR 97056\n503-961-5941",
+    "errors": []
+  },
+  {
+    "slug": "northwest-plumbing-sass",
+    "width": 390,
+    "metrics": {
+      "name": "Northwest Plumbing Services / Sass at Home",
+      "rect": {
+        "x": 12,
+        "y": 72.265625,
+        "width": 366,
+        "height": 627.71875,
+        "top": 72.265625,
+        "right": 378,
+        "bottom": 699.984375,
+        "left": 12
+      },
+      "scroll": 1707,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          922,
+          292
+        ],
+        [
+          1000,
+          665
+        ]
+      ],
+      "logoRatio": 0.9968941037270757,
+      "open": 4,
+      "place": "view view-active",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 678.984375,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/northwest-plumbing-sass/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nSass shop: Mon–Fri 8 AM–6 PM; Sat 10 AM–4 PM; Sun noon–4 PM. Plumbing: contact office for current service hours.\n\nCONTACT\n\n1271 Columbia Blvd, St. Helens, OR 97051\n503-366-1323\nShop: 503-410-5197",
+    "errors": []
+  },
+  {
+    "slug": "northwest-plumbing-sass",
+    "width": 1280,
+    "metrics": {
+      "name": "Northwest Plumbing Services / Sass at Home",
+      "rect": {
+        "x": 60,
+        "y": 421.390625,
+        "width": 1160,
+        "height": 229.171875,
+        "top": 421.390625,
+        "right": 1220,
+        "bottom": 650.5625,
+        "left": 60
+      },
+      "scroll": 0,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          922,
+          292
+        ],
+        [
+          1000,
+          665
+        ]
+      ],
+      "logoRatio": 0.9953517198636505,
+      "open": 4,
+      "place": "section-partners",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 621.5625,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/northwest-plumbing-sass/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nSass shop: Mon–Fri 8 AM–6 PM; Sat 10 AM–4 PM; Sun noon–4 PM. Plumbing: contact office for current service hours.\n\nCONTACT\n\n1271 Columbia Blvd, St. Helens, OR 97051\n503-366-1323\nShop: 503-410-5197",
+    "errors": []
+  },
+  {
+    "slug": "paulson-printing",
+    "width": 390,
+    "metrics": {
+      "name": "Paulson Printing Co.",
+      "rect": {
+        "x": 12,
+        "y": 105.265625,
+        "width": 366,
+        "height": 561.578125,
+        "top": 105.265625,
+        "right": 378,
+        "bottom": 666.84375,
+        "left": 12
+      },
+      "scroll": 1674,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          1006,
+          270
+        ],
+        [
+          760,
+          760
+        ]
+      ],
+      "logoRatio": 1.0046477889420236,
+      "open": 4,
+      "place": "view view-active",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 645.84375,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/paulson-printing/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nTue–Fri 9 AM–5 PM (closed 12:30–1:15); Mon by appointment; Sat–Sun closed\n\nCONTACT\n\n125 N 19th St., St. Helens, OR 97051\n503-397-1224",
+    "errors": []
+  },
+  {
+    "slug": "paulson-printing",
+    "width": 1280,
+    "metrics": {
+      "name": "Paulson Printing Co.",
+      "rect": {
+        "x": 60,
+        "y": 421.390625,
+        "width": 1160,
+        "height": 208.296875,
+        "top": 421.390625,
+        "right": 1220,
+        "bottom": 629.6875,
+        "left": 60
+      },
+      "scroll": 0,
+      "tab": "Events & News",
+      "founders": 3,
+      "sw": false,
+      "images": [
+        [
+          1006,
+          270
+        ],
+        [
+          760,
+          760
+        ]
+      ],
+      "logoRatio": 0.9992353570882399,
+      "open": 4,
+      "place": "section-partners",
+      "duplicate": 1,
+      "overflow": 0,
+      "button": 600.6875,
+      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/paulson-printing/logo.png",
+      "weekend": "view-more"
+    },
+    "hours": "REGULAR HOURS\n\nTue–Fri 9 AM–5 PM (closed 12:30–1:15); Mon by appointment; Sat–Sun closed\n\nCONTACT\n\n125 N 19th St., St. Helens, OR 97051\n503-397-1224",
     "errors": []
   }
 ]

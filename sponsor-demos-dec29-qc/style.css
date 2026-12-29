@@ -6215,3 +6215,20 @@ html[data-theme="dark"] .rail-card{
 #wf-lightbox img{display:block;max-width:100%;height:auto;margin:34px auto 10px;background:#fff}
 #wf-lightbox button{position:fixed;top:10px;right:14px;width:42px;height:42px;border-radius:50%;border:0;background:#f59e0b;color:#111;font-size:26px;line-height:1;cursor:pointer}
 .wf-lb-cap{color:#f3efe4;font:15px/1.5 Georgia,serif;max-width:860px;margin:0 auto 30px}
+
+/* v305 (Travis, 2026-12-29): sponsor / weekend split. The Community
+   Partner sponsor card and the house "This weekend" card no longer
+   share one dark container. Each sits in its own section container,
+   16px apart: stacked on phones, side by side on desktop. The pair
+   keeps the 16px neighbour rhythm with Local News above and Events
+   below (view flex gap; direct children carry no extra margins). */
+#view-more>*{margin-top:0;margin-bottom:0}
+.featured-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin:0}
+@media (max-width:640px){.featured-pair{grid-template-columns:1fr}}
+.featured-pair>.featured-local{margin:0;min-width:0}
+.weekend-local .featured-card,html[data-theme="dark"] .weekend-local .featured-card{
+  background:linear-gradient(rgba(255,255,255,.45),rgba(255,255,255,.45)),url('img/founding-paint.jpg') center/cover,#fff8f0;
+  color:#2b211b}
+.weekend-local .featured-card h3{color:#241708}
+.weekend-local .featured-card p{color:#574433}
+.weekend-local .featured-card .cell-eyebrow{color:#7a3c00}

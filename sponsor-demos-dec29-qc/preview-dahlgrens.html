@@ -37,7 +37,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="manifest" href="manifest.webmanifest?v=98">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=98">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=302">
+<link rel="stylesheet" href="style.css?v=305">
 <link rel="stylesheet" href="merch.css?v=6">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=98">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=98">
@@ -2112,11 +2112,11 @@ document.documentElement.setAttribute("data-theme",t);})();
 <script>(function(){const f=window.fetch;window.fetch=function(u,o){if(typeof u==='string' && u.startsWith('data/'))u='https://columbiacountylive.com/'+u;return f.call(window,u,o)}})();</script>
 <script src="tab-news.js?v=22"></script>
 
+<div class="featured-pair">
 <section class="featured-local photo-behind" id="featured-local" aria-label="Featured local businesses">
   <div class="card-bgphoto" aria-hidden="true"><img src="img/featured-vintage.jpg" alt="" loading="lazy" decoding="async"></div>
   <h2 class="featured-title">Local businesses that keep Columbia County Live free</h2>
-  <div class="featured-row">
-    <article class="featured-card" id="section-sponsor-preview" data-demo-cell>
+  <article class="featured-card" id="section-sponsor-preview" data-demo-cell>
       <div class="otl-logo-box"><img src="sponsor-assets/dahlgrens/logo.png" alt="Dahlgren&#x27;s Building Supply logo" loading="eager" style="height:auto;width:auto;max-height:94px;max-width:86%;border-radius:0;object-fit:contain"></div>
       <img class="dir-photo" src="sponsor-assets/dahlgrens/photo.jpg" alt="Dahlgren&#x27;s Building Supply — example business photo" loading="eager" style="width:100%;height:155px;object-fit:cover">
       <p class="cell-eyebrow">Community Partner · Proposed placement</p>
@@ -2125,14 +2125,17 @@ document.documentElement.setAttribute("data-theme",t);})();
       <a class="founding-cta" href="https://www.doitbest.com/dahlgrens-building-supply/about-us/" target="_blank" rel="noopener">Visit Dahlgren’s &rarr;</a>
       <button class="otl-more dir-otl-more" type="button" data-demo-open aria-haspopup="dialog" aria-controls="demo-sheet" aria-expanded="false">See hours &amp; details &rarr;</button>
     </article>
-    <article class="featured-card house">
+</section>
+<section class="featured-local weekend-local photo-behind" id="weekend-local" aria-label="This weekend in Columbia County">
+  <div class="card-bgphoto" aria-hidden="true"><img src="img/featured-vintage.jpg" alt="" loading="lazy" decoding="async"></div>
+  <article class="featured-card house">
       <p class="cell-eyebrow">From the site</p>
       <h3>This weekend in Columbia County</h3>
       <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
       <a class="founding-cta alt" href="#events-card">See what&rsquo;s on &rarr;</a>
     </article>
-  </div>
 </section>
+</div>
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="img/card-courthouse.jpg" alt="The historic Columbia County Courthouse in St. Helens, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
       <div class="card-head">

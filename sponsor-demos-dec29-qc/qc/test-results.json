@@ -1,576 +1,8163 @@
 [
-  {
-    "slug": "ace-hardware-st-helens",
-    "width": 390,
-    "metrics": {
-      "name": "St. Helens Ace Hardware",
-      "rect": {
-        "x": 12,
-        "y": 89.265625,
-        "width": 366,
-        "height": 594.140625,
-        "top": 89.265625,
-        "right": 378,
-        "bottom": 683.40625,
-        "left": 12
-      },
-      "scroll": 1690,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          1080,
-          195
-        ],
-        [
-          500,
-          281
-        ]
-      ],
-      "logoRatio": 1.0002777777777778,
-      "open": 4,
-      "place": "view view-active",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 662.40625,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/ace-hardware-st-helens/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nMon–Sat 8 AM–7 PM; Sun 8 AM–6 PM\n\nCONTACT\n\n155 S Columbia River Hwy, St. Helens, OR 97051\n503-366-1363",
-    "errors": []
+ {
+  "file": "ace-hardware-st-helens",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
   },
-  {
-    "slug": "ace-hardware-st-helens",
-    "width": 1280,
-    "metrics": {
-      "name": "St. Helens Ace Hardware",
-      "rect": {
-        "x": 60,
-        "y": 421.390625,
-        "width": 1160,
-        "height": 230.984375,
-        "top": 421.390625,
-        "right": 1220,
-        "bottom": 652.375,
-        "left": 60
-      },
-      "scroll": 0,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          1080,
-          195
-        ],
-        [
-          500,
-          281
-        ]
-      ],
-      "logoRatio": 0.9930555555555556,
-      "open": 4,
-      "place": "section-partners",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 623.375,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/ace-hardware-st-helens/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nMon–Sat 8 AM–7 PM; Sun 8 AM–6 PM\n\nCONTACT\n\n155 S Columbia River Hwy, St. Helens, OR 97051\n503-366-1363",
-    "errors": []
+  "card": {
+   "x": 12,
+   "y": 187.828125,
+   "w": 366,
+   "h": 392,
+   "bottom": 579.828125,
+   "top": 9339.828125,
+   "sw": 0,
+   "name": "St. Helens Ace Hardware",
+   "images": [
+    [
+     1080,
+     195
+    ],
+    [
+     500,
+     281
+    ]
+   ],
+   "scroll": 9152
   },
-  {
-    "slug": "bertucci-chocolates",
-    "width": 390,
-    "metrics": {
-      "name": "Bertucci's Chocolates",
-      "rect": {
-        "x": 12,
-        "y": 127.265625,
-        "width": 366,
-        "height": 518.171875,
-        "top": 127.265625,
-        "right": 378,
-        "bottom": 645.4375,
-        "left": 12
-      },
-      "scroll": 1652,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          391,
-          242
-        ],
-        [
-          760,
-          426
-        ]
-      ],
-      "logoRatio": 1.0008162376884147,
-      "open": 4,
-      "place": "view view-active",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 616.4375,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/bertucci-chocolates/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nMon–Fri 9 AM–5 PM; Sat 10 AM–4 PM; Sun closed\n\nCONTACT\n\n2017 Columbia Blvd, St. Helens, OR 97051\n503-366-9602",
-    "errors": []
-  },
-  {
-    "slug": "bertucci-chocolates",
-    "width": 1280,
-    "metrics": {
-      "name": "Bertucci's Chocolates",
-      "rect": {
-        "x": 60,
-        "y": 421.390625,
-        "width": 1160,
-        "height": 208.296875,
-        "top": 421.390625,
-        "right": 1220,
-        "bottom": 629.6875,
-        "left": 60
-      },
-      "scroll": 0,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          391,
-          242
-        ],
-        [
-          760,
-          426
-        ]
-      ],
-      "logoRatio": 1.0008162376884147,
-      "open": 4,
-      "place": "section-partners",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 600.6875,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/bertucci-chocolates/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nMon–Fri 9 AM–5 PM; Sat 10 AM–4 PM; Sun closed\n\nCONTACT\n\n2017 Columbia Blvd, St. Helens, OR 97051\n503-366-9602",
-    "errors": []
-  },
-  {
-    "slug": "dahlgrens",
-    "width": 390,
-    "metrics": {
-      "name": "Dahlgren's Building Supply",
-      "rect": {
-        "x": 12,
-        "y": 116.265625,
-        "width": 366,
-        "height": 539.046875,
-        "top": 116.265625,
-        "right": 378,
-        "bottom": 655.3125,
-        "left": 12
-      },
-      "scroll": 1663,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          448,
-          332
-        ],
-        [
-          856,
-          482
-        ]
-      ],
-      "logoRatio": 1.001234802431611,
-      "open": 4,
-      "place": "view view-active",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 626.3125,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/dahlgrens/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nMon–Fri 7:30 AM–5 PM; Sat 7:30 AM–4 PM; Sun 9 AM–3 PM\n\nCONTACT\n\n58351 Columbia River Hwy, St. Helens, OR 97051\n503-397-0086",
-    "errors": []
-  },
-  {
-    "slug": "dahlgrens",
-    "width": 1280,
-    "metrics": {
-      "name": "Dahlgren's Building Supply",
-      "rect": {
-        "x": 60,
-        "y": 421.390625,
-        "width": 1160,
-        "height": 208.296875,
-        "top": 421.390625,
-        "right": 1220,
-        "bottom": 629.6875,
-        "left": 60
-      },
-      "scroll": 0,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          448,
-          332
-        ],
-        [
-          856,
-          482
-        ]
-      ],
-      "logoRatio": 1.001234802431611,
-      "open": 4,
-      "place": "section-partners",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 600.6875,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/dahlgrens/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nMon–Fri 7:30 AM–5 PM; Sat 7:30 AM–4 PM; Sun 9 AM–3 PM\n\nCONTACT\n\n58351 Columbia River Hwy, St. Helens, OR 97051\n503-397-0086",
-    "errors": []
-  },
-  {
-    "slug": "dons-rental",
-    "width": 390,
-    "metrics": {
-      "name": "Don's Rental & The Party Peddler",
-      "rect": {
-        "x": 12,
-        "y": 110.265625,
-        "width": 366,
-        "height": 550.578125,
-        "top": 110.265625,
-        "right": 378,
-        "bottom": 660.84375,
-        "left": 12
-      },
-      "scroll": 1669,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          96,
-          64
-        ],
-        [
-          500,
-          295
-        ]
-      ],
-      "logoRatio": 1,
-      "open": 4,
-      "place": "view view-active",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 639.84375,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/dons-rental/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nMon–Sat 7:30 AM–5:30 PM; Sun 9 AM–4 PM\n\nCONTACT\n\n2274 Columbia Blvd, St. Helens, OR 97051\n503-397-0585",
-    "errors": []
-  },
-  {
-    "slug": "dons-rental",
-    "width": 1280,
-    "metrics": {
-      "name": "Don's Rental & The Party Peddler",
-      "rect": {
-        "x": 60,
-        "y": 421.390625,
-        "width": 1160,
-        "height": 208.296875,
-        "top": 421.390625,
-        "right": 1220,
-        "bottom": 629.6875,
-        "left": 60
-      },
-      "scroll": 0,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          96,
-          64
-        ],
-        [
-          500,
-          295
-        ]
-      ],
-      "logoRatio": 1,
-      "open": 4,
-      "place": "section-partners",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 600.6875,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/dons-rental/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nMon–Sat 7:30 AM–5:30 PM; Sun 9 AM–4 PM\n\nCONTACT\n\n2274 Columbia Blvd, St. Helens, OR 97051\n503-397-0585",
-    "errors": []
-  },
-  {
-    "slug": "modern-artifacts",
-    "width": 390,
-    "metrics": {
-      "name": "Modern Artifacts",
-      "rect": {
-        "x": 12,
-        "y": 110.265625,
-        "width": 366,
-        "height": 550.578125,
-        "top": 110.265625,
-        "right": 378,
-        "bottom": 660.84375,
-        "left": 12
-      },
-      "scroll": 1669,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          141,
-          99
-        ],
-        [
-          520,
-          520
-        ]
-      ],
-      "logoRatio": 1.0009053870529652,
-      "open": 4,
-      "place": "view view-active",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 639.84375,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/modern-artifacts/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nShowroom by appointment only\n\nCONTACT\n\n52220 SE 2nd Street, Scappoose, OR 97056\n503-961-5941",
-    "errors": []
-  },
-  {
-    "slug": "modern-artifacts",
-    "width": 1280,
-    "metrics": {
-      "name": "Modern Artifacts",
-      "rect": {
-        "x": 60,
-        "y": 421.390625,
-        "width": 1160,
-        "height": 208.296875,
-        "top": 421.390625,
-        "right": 1220,
-        "bottom": 629.6875,
-        "left": 60
-      },
-      "scroll": 0,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          141,
-          99
-        ],
-        [
-          520,
-          520
-        ]
-      ],
-      "logoRatio": 1.0009053870529652,
-      "open": 4,
-      "place": "section-partners",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 600.6875,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/modern-artifacts/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nShowroom by appointment only\n\nCONTACT\n\n52220 SE 2nd Street, Scappoose, OR 97056\n503-961-5941",
-    "errors": []
-  },
-  {
-    "slug": "northwest-plumbing-sass",
-    "width": 390,
-    "metrics": {
-      "name": "Northwest Plumbing Services / Sass at Home",
-      "rect": {
-        "x": 12,
-        "y": 72.265625,
-        "width": 366,
-        "height": 627.71875,
-        "top": 72.265625,
-        "right": 378,
-        "bottom": 699.984375,
-        "left": 12
-      },
-      "scroll": 1707,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          922,
-          292
-        ],
-        [
-          1000,
-          665
-        ]
-      ],
-      "logoRatio": 0.9968941037270757,
-      "open": 4,
-      "place": "view view-active",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 678.984375,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/northwest-plumbing-sass/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nSass shop: Mon–Fri 8 AM–6 PM; Sat 10 AM–4 PM; Sun noon–4 PM. Plumbing: contact office for current service hours.\n\nCONTACT\n\n1271 Columbia Blvd, St. Helens, OR 97051\n503-366-1323\nShop: 503-410-5197",
-    "errors": []
-  },
-  {
-    "slug": "northwest-plumbing-sass",
-    "width": 1280,
-    "metrics": {
-      "name": "Northwest Plumbing Services / Sass at Home",
-      "rect": {
-        "x": 60,
-        "y": 421.390625,
-        "width": 1160,
-        "height": 229.171875,
-        "top": 421.390625,
-        "right": 1220,
-        "bottom": 650.5625,
-        "left": 60
-      },
-      "scroll": 0,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          922,
-          292
-        ],
-        [
-          1000,
-          665
-        ]
-      ],
-      "logoRatio": 0.9953517198636505,
-      "open": 4,
-      "place": "section-partners",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 621.5625,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/northwest-plumbing-sass/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nSass shop: Mon–Fri 8 AM–6 PM; Sat 10 AM–4 PM; Sun noon–4 PM. Plumbing: contact office for current service hours.\n\nCONTACT\n\n1271 Columbia Blvd, St. Helens, OR 97051\n503-366-1323\nShop: 503-410-5197",
-    "errors": []
-  },
-  {
-    "slug": "paulson-printing",
-    "width": 390,
-    "metrics": {
-      "name": "Paulson Printing Co.",
-      "rect": {
-        "x": 12,
-        "y": 105.265625,
-        "width": 366,
-        "height": 561.578125,
-        "top": 105.265625,
-        "right": 378,
-        "bottom": 666.84375,
-        "left": 12
-      },
-      "scroll": 1674,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          1006,
-          270
-        ],
-        [
-          760,
-          760
-        ]
-      ],
-      "logoRatio": 1.0046477889420236,
-      "open": 4,
-      "place": "view view-active",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 645.84375,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/paulson-printing/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nTue–Fri 9 AM–5 PM (closed 12:30–1:15); Mon by appointment; Sat–Sun closed\n\nCONTACT\n\n125 N 19th St., St. Helens, OR 97051\n503-397-1224",
-    "errors": []
-  },
-  {
-    "slug": "paulson-printing",
-    "width": 1280,
-    "metrics": {
-      "name": "Paulson Printing Co.",
-      "rect": {
-        "x": 60,
-        "y": 421.390625,
-        "width": 1160,
-        "height": 208.296875,
-        "top": 421.390625,
-        "right": 1220,
-        "bottom": 629.6875,
-        "left": 60
-      },
-      "scroll": 0,
-      "tab": "Events & News",
-      "founders": 3,
-      "sw": false,
-      "images": [
-        [
-          1006,
-          270
-        ],
-        [
-          760,
-          760
-        ]
-      ],
-      "logoRatio": 0.9992353570882399,
-      "open": 4,
-      "place": "section-partners",
-      "duplicate": 1,
-      "overflow": 0,
-      "button": 600.6875,
-      "correct": "http://127.0.0.1:8734/preview/sponsor-demos-dec29-qc/sponsor-assets/paulson-printing/logo.png",
-      "weekend": "view-more"
-    },
-    "hours": "REGULAR HOURS\n\nTue–Fri 9 AM–5 PM (closed 12:30–1:15); Mon by appointment; Sat–Sun closed\n\nCONTACT\n\n125 N 19th St., St. Helens, OR 97051\n503-397-1224",
-    "errors": []
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10217.84375,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16097
+   }
   }
+ },
+ {
+  "file": "ace-hardware-st-helens",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 319.734375,
+   "w": 254.65625,
+   "h": 465,
+   "bottom": 784.734375,
+   "top": 950.734375,
+   "sw": 0,
+   "name": "St. Helens Ace Hardware",
+   "images": [
+    [
+     1080,
+     195
+    ],
+    [
+     500,
+     281
+    ]
+   ],
+   "scroll": 631
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      796,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "events-community-02",
+      282.65625,
+      950.734375,
+      525.34375,
+      465,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14400
+   }
+  }
+ },
+ {
+  "file": "ace-hardware-st-helens",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 231.390625,
+   "w": 278,
+   "h": 438,
+   "bottom": 669.390625,
+   "top": 997.390625,
+   "sw": 0,
+   "name": "St. Helens Ace Hardware",
+   "images": [
+    [
+     1080,
+     195
+    ],
+    [
+     500,
+     281
+    ]
+   ],
+   "scroll": 766
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      1160,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-02",
+      354,
+      997.390625,
+      866,
+      438,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11380
+   }
+  }
+ },
+ {
+  "file": "ace-hardware-st-helens-county",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 104.65625,
+   "w": 366,
+   "h": 558,
+   "bottom": 662.65625,
+   "top": 5121.65625,
+   "sw": 0,
+   "name": "St. Helens Ace Hardware",
+   "images": [
+    [
+     500,
+     281
+    ],
+    [
+     1080,
+     195
+    ]
+   ],
+   "scroll": 5017
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10563.84375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16326
+   }
+  }
+ },
+ {
+  "file": "ace-hardware-st-helens-county",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 256.734375,
+   "w": 390,
+   "h": 590,
+   "bottom": 846.734375,
+   "top": 344.734375,
+   "sw": 0,
+   "name": "St. Helens Ace Hardware",
+   "images": [
+    [
+     500,
+     281
+    ],
+    [
+     1080,
+     195
+    ]
+   ],
+   "scroll": 88
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-county-02",
+      418,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      796,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14209
+   }
+  }
+ },
+ {
+  "file": "ace-hardware-st-helens-county",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 170.390625,
+   "w": 572,
+   "h": 560,
+   "bottom": 730.390625,
+   "top": 421.390625,
+   "sw": 0,
+   "name": "St. Helens Ace Hardware",
+   "images": [
+    [
+     500,
+     281
+    ],
+    [
+     1080,
+     195
+    ]
+   ],
+   "scroll": 251
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-county-02",
+      648,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      1160,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11216
+   }
+  }
+ },
+ {
+  "file": "bertucci-chocolates",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 187.828125,
+   "w": 366,
+   "h": 392,
+   "bottom": 579.828125,
+   "top": 9339.828125,
+   "sw": 0,
+   "name": "Bertucci's Chocolates",
+   "images": [
+    [
+     391,
+     242
+    ],
+    [
+     760,
+     426
+    ]
+   ],
+   "scroll": 9152
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10217.84375,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16097
+   }
+  }
+ },
+ {
+  "file": "bertucci-chocolates",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 319.734375,
+   "w": 254.65625,
+   "h": 465,
+   "bottom": 784.734375,
+   "top": 950.734375,
+   "sw": 0,
+   "name": "Bertucci's Chocolates",
+   "images": [
+    [
+     391,
+     242
+    ],
+    [
+     760,
+     426
+    ]
+   ],
+   "scroll": 631
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      796,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "events-community-02",
+      282.65625,
+      950.734375,
+      525.34375,
+      465,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14400
+   }
+  }
+ },
+ {
+  "file": "bertucci-chocolates",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 231.390625,
+   "w": 278,
+   "h": 438,
+   "bottom": 669.390625,
+   "top": 997.390625,
+   "sw": 0,
+   "name": "Bertucci's Chocolates",
+   "images": [
+    [
+     391,
+     242
+    ],
+    [
+     760,
+     426
+    ]
+   ],
+   "scroll": 766
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      1160,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-02",
+      354,
+      997.390625,
+      866,
+      438,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11380
+   }
+  }
+ },
+ {
+  "file": "bertucci-chocolates-county",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 104.65625,
+   "w": 366,
+   "h": 558,
+   "bottom": 662.65625,
+   "top": 5121.65625,
+   "sw": 0,
+   "name": "Bertucci's Chocolates",
+   "images": [
+    [
+     760,
+     426
+    ],
+    [
+     391,
+     242
+    ]
+   ],
+   "scroll": 5017
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10563.84375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16326
+   }
+  }
+ },
+ {
+  "file": "bertucci-chocolates-county",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 256.734375,
+   "w": 390,
+   "h": 590,
+   "bottom": 846.734375,
+   "top": 344.734375,
+   "sw": 0,
+   "name": "Bertucci's Chocolates",
+   "images": [
+    [
+     760,
+     426
+    ],
+    [
+     391,
+     242
+    ]
+   ],
+   "scroll": 88
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-county-02",
+      418,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      796,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14209
+   }
+  }
+ },
+ {
+  "file": "bertucci-chocolates-county",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 170.390625,
+   "w": 572,
+   "h": 560,
+   "bottom": 730.390625,
+   "top": 421.390625,
+   "sw": 0,
+   "name": "Bertucci's Chocolates",
+   "images": [
+    [
+     760,
+     426
+    ],
+    [
+     391,
+     242
+    ]
+   ],
+   "scroll": 251
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-county-02",
+      648,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      1160,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11216
+   }
+  }
+ },
+ {
+  "file": "dahlgrens",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 187.828125,
+   "w": 366,
+   "h": 392,
+   "bottom": 579.828125,
+   "top": 9339.828125,
+   "sw": 0,
+   "name": "Dahlgren's Building Supply",
+   "images": [
+    [
+     448,
+     332
+    ],
+    [
+     856,
+     482
+    ]
+   ],
+   "scroll": 9152
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10217.84375,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16097
+   }
+  }
+ },
+ {
+  "file": "dahlgrens",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 319.734375,
+   "w": 254.65625,
+   "h": 465,
+   "bottom": 784.734375,
+   "top": 950.734375,
+   "sw": 0,
+   "name": "Dahlgren's Building Supply",
+   "images": [
+    [
+     448,
+     332
+    ],
+    [
+     856,
+     482
+    ]
+   ],
+   "scroll": 631
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      796,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "events-community-02",
+      282.65625,
+      950.734375,
+      525.34375,
+      465,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14400
+   }
+  }
+ },
+ {
+  "file": "dahlgrens",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 231.390625,
+   "w": 278,
+   "h": 438,
+   "bottom": 669.390625,
+   "top": 997.390625,
+   "sw": 0,
+   "name": "Dahlgren's Building Supply",
+   "images": [
+    [
+     448,
+     332
+    ],
+    [
+     856,
+     482
+    ]
+   ],
+   "scroll": 766
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      1160,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-02",
+      354,
+      997.390625,
+      866,
+      438,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11380
+   }
+  }
+ },
+ {
+  "file": "dahlgrens-county",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 104.65625,
+   "w": 366,
+   "h": 558,
+   "bottom": 662.65625,
+   "top": 5121.65625,
+   "sw": 0,
+   "name": "Dahlgren's Building Supply",
+   "images": [
+    [
+     856,
+     482
+    ],
+    [
+     448,
+     332
+    ]
+   ],
+   "scroll": 5017
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10563.84375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16326
+   }
+  }
+ },
+ {
+  "file": "dahlgrens-county",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 256.734375,
+   "w": 390,
+   "h": 590,
+   "bottom": 846.734375,
+   "top": 344.734375,
+   "sw": 0,
+   "name": "Dahlgren's Building Supply",
+   "images": [
+    [
+     856,
+     482
+    ],
+    [
+     448,
+     332
+    ]
+   ],
+   "scroll": 88
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-county-02",
+      418,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      796,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14209
+   }
+  }
+ },
+ {
+  "file": "dahlgrens-county",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 170.390625,
+   "w": 572,
+   "h": 560,
+   "bottom": 730.390625,
+   "top": 421.390625,
+   "sw": 0,
+   "name": "Dahlgren's Building Supply",
+   "images": [
+    [
+     856,
+     482
+    ],
+    [
+     448,
+     332
+    ]
+   ],
+   "scroll": 251
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-county-02",
+      648,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      1160,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11216
+   }
+  }
+ },
+ {
+  "file": "dons-rental",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 187.828125,
+   "w": 366,
+   "h": 392,
+   "bottom": 579.828125,
+   "top": 9339.828125,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     96,
+     64
+    ],
+    [
+     500,
+     295
+    ]
+   ],
+   "scroll": 9152
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10217.84375,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16097
+   },
+   "travel": {
+    "list": [
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "roads-county-01",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "roads-county-02",
+     "incidents-card",
+     "routeahead-card",
+     "roads-community-01",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      12,
+      2178.578125,
+      366,
+      212,
+      0
+     ],
+     [
+      "roads-county-02",
+      12,
+      5698.390625,
+      366,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      12,
+      7676.140625,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card"
+     ],
+     [
+      "incidents-card",
+      "routeahead-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 15186
+   },
+   "outdoors": {
+    "list": [
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "outdoors-county-01",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "outdoors-community-01",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      12,
+      819.953125,
+      366,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      12,
+      3740.109375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 8849
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 5423
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "since-card",
+     "home-card",
+     "support-card",
+     "go-card",
+     "founding-cell",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell",
+     "founding-cell-nonprofit",
+     "news-scroll",
+     "merch-card-today",
+     "briefing-card"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 10134
+   }
+  }
+ },
+ {
+  "file": "dons-rental",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 319.734375,
+   "w": 254.65625,
+   "h": 465,
+   "bottom": 784.734375,
+   "top": 950.734375,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     96,
+     64
+    ],
+    [
+     500,
+     295
+    ]
+   ],
+   "scroll": 631
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      796,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "events-community-02",
+      282.65625,
+      950.734375,
+      525.34375,
+      465,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14400
+   },
+   "travel": {
+    "list": [
+     "tier-area-travel",
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "incidents-card",
+     "routeahead-card",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      12,
+      409.078125,
+      390,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      418,
+      462.234375,
+      390,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 10273
+   },
+   "outdoors": {
+    "list": [
+     "tier-area-outdoors",
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      12,
+      344.734375,
+      390,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      418,
+      397.890625,
+      390,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 6574
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 2924
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "since-card",
+     "home-card",
+     "support-card",
+     "go-card",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell-nonprofit",
+     "news-scroll",
+     "merch-card-today",
+     "briefing-card"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 7934
+   }
+  }
+ },
+ {
+  "file": "dons-rental",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 231.390625,
+   "w": 278,
+   "h": 438,
+   "bottom": 669.390625,
+   "top": 997.390625,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     96,
+     64
+    ],
+    [
+     500,
+     295
+    ]
+   ],
+   "scroll": 766
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      1160,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-02",
+      354,
+      997.390625,
+      866,
+      438,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11380
+   },
+   "travel": {
+    "list": [
+     "tier-area-travel",
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "incidents-card",
+     "routeahead-card",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      60,
+      485.734375,
+      572,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      648,
+      539.734375,
+      572,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 7061
+   },
+   "outdoors": {
+    "list": [
+     "tier-area-outdoors",
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      60,
+      421.390625,
+      572,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      648,
+      475.390625,
+      572,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 4519
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 2988
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "support-card",
+     "since-card",
+     "home-card",
+     "go-card",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell-nonprofit",
+     "merch-card-today",
+     "news-scroll",
+     "briefing-card"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 8004
+   }
+  }
+ },
+ {
+  "file": "dons-rental-county",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 104.65625,
+   "w": 366,
+   "h": 558,
+   "bottom": 662.65625,
+   "top": 5121.65625,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 5017
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10563.84375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16326
+   },
+   "travel": {
+    "list": [
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "roads-county-01",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "roads-county-02",
+     "incidents-card",
+     "routeahead-card",
+     "roads-community-01",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      12,
+      2178.578125,
+      366,
+      212,
+      0
+     ],
+     [
+      "roads-county-02",
+      12,
+      5698.390625,
+      366,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      12,
+      7676.140625,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card"
+     ],
+     [
+      "incidents-card",
+      "routeahead-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 15302
+   },
+   "outdoors": {
+    "list": [
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "outdoors-county-01",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "outdoors-community-01",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      12,
+      819.953125,
+      366,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      12,
+      3740.109375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 8965
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 5539
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "since-card",
+     "home-card",
+     "support-card",
+     "go-card",
+     "founding-cell",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell",
+     "founding-cell-nonprofit",
+     "news-scroll",
+     "merch-card-today",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 10250
+   }
+  }
+ },
+ {
+  "file": "dons-rental-county",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 256.734375,
+   "w": 390,
+   "h": 590,
+   "bottom": 846.734375,
+   "top": 344.734375,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 88
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-county-02",
+      418,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      796,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14209
+   },
+   "travel": {
+    "list": [
+     "tier-area-travel",
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "incidents-card",
+     "routeahead-card",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      12,
+      409.078125,
+      390,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      418,
+      462.234375,
+      390,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 10389
+   },
+   "outdoors": {
+    "list": [
+     "tier-area-outdoors",
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      12,
+      344.734375,
+      390,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      418,
+      397.890625,
+      390,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 6690
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 3040
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "since-card",
+     "home-card",
+     "support-card",
+     "go-card",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell-nonprofit",
+     "news-scroll",
+     "merch-card-today",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 8050
+   }
+  }
+ },
+ {
+  "file": "dons-rental-county",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 170.390625,
+   "w": 572,
+   "h": 560,
+   "bottom": 730.390625,
+   "top": 421.390625,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 251
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-county-02",
+      648,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      1160,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11216
+   },
+   "travel": {
+    "list": [
+     "tier-area-travel",
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "incidents-card",
+     "routeahead-card",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      60,
+      485.734375,
+      572,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      648,
+      539.734375,
+      572,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 7181
+   },
+   "outdoors": {
+    "list": [
+     "tier-area-outdoors",
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      60,
+      421.390625,
+      572,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      648,
+      475.390625,
+      572,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 4639
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 3104
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "support-card",
+     "since-card",
+     "home-card",
+     "go-card",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell-nonprofit",
+     "merch-card-today",
+     "news-scroll",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 8120
+   }
+  }
+ },
+ {
+  "file": "dons-rental-presenting",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 74.265625,
+   "w": 366,
+   "h": 620,
+   "bottom": 694.265625,
+   "top": 1779.265625,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 1705
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "presenting-events",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "presenting-events",
+      12,
+      1779.265625,
+      366,
+      620,
+      0
+     ],
+     [
+      "events-county-01",
+      12,
+      6481.828125,
+      366,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10853.84375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "events-card",
+      "partner-events",
+      "weekend-local"
+     ],
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16616
+   },
+   "travel": {
+    "list": [
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "roads-county-01",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "roads-county-02",
+     "incidents-card",
+     "routeahead-card",
+     "roads-community-01",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      12,
+      2178.578125,
+      366,
+      212,
+      0
+     ],
+     [
+      "roads-county-02",
+      12,
+      5698.390625,
+      366,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      12,
+      7676.140625,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card"
+     ],
+     [
+      "incidents-card",
+      "routeahead-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 15302
+   },
+   "outdoors": {
+    "list": [
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "outdoors-county-01",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "outdoors-community-01",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      12,
+      819.953125,
+      366,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      12,
+      3740.109375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 8965
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 5539
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "since-card",
+     "home-card",
+     "support-card",
+     "go-card",
+     "founding-cell",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell",
+     "founding-cell-nonprofit",
+     "news-scroll",
+     "merch-card-today",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 10250
+   }
+  }
+ },
+ {
+  "file": "dons-rental-presenting",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 346.8125,
+   "w": 796,
+   "h": 410,
+   "bottom": 756.8125,
+   "top": 2076.8125,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 1730
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "presenting-events",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      418,
+      397.890625,
+      390,
+      158.84375,
+      0
+     ],
+     [
+      "presenting-events",
+      12,
+      2076.8125,
+      796,
+      410,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14083
+   },
+   "travel": {
+    "list": [
+     "tier-area-travel",
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "incidents-card",
+     "routeahead-card",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      12,
+      409.078125,
+      390,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      418,
+      462.234375,
+      390,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 10389
+   },
+   "outdoors": {
+    "list": [
+     "tier-area-outdoors",
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      12,
+      344.734375,
+      390,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      418,
+      397.890625,
+      390,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 6690
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 3040
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "since-card",
+     "home-card",
+     "support-card",
+     "go-card",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell-nonprofit",
+     "news-scroll",
+     "merch-card-today",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 8050
+   }
+  }
+ },
+ {
+  "file": "dons-rental-presenting",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 236.5,
+   "w": 1160,
+   "h": 426,
+   "bottom": 662.5,
+   "top": 2284.5,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 2048
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "presenting-events",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      648,
+      475.390625,
+      572,
+      158,
+      0
+     ],
+     [
+      "presenting-events",
+      60,
+      2284.5,
+      1160,
+      426,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11136
+   },
+   "travel": {
+    "list": [
+     "tier-area-travel",
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "ferry-mini-card",
+     "ferry-card",
+     "roads-card",
+     "cameras-card",
+     "incidents-card",
+     "routeahead-card",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      60,
+      485.734375,
+      572,
+      212,
+      0
+     ],
+     [
+      "roads-community-01",
+      648,
+      539.734375,
+      572,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 7181
+   },
+   "outdoors": {
+    "list": [
+     "tier-area-outdoors",
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      60,
+      421.390625,
+      572,
+      212,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      648,
+      475.390625,
+      572,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 4639
+   },
+   "news": {
+    "list": [
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 3104
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "support-card",
+     "since-card",
+     "home-card",
+     "go-card",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell-nonprofit",
+     "merch-card-today",
+     "news-scroll",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 8120
+   }
+  }
+ },
+ {
+  "file": "inventory-full",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 21,
+   "active": "view-more",
+   "foot": 7,
+   "events": 2,
+   "jobs": 2,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 105,
+   "w": 366,
+   "h": 558,
+   "bottom": 663,
+   "top": 6149,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 6044
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "presenting-events",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "events-county-02",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "events-community-02",
+     "about-card",
+     "wall-teaser",
+     "events-community-03",
+     "card",
+     "card",
+     "events-community-04",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "presenting-events",
+      12,
+      1779.265625,
+      366,
+      620,
+      0
+     ],
+     [
+      "events-county-01",
+      12,
+      6873.171875,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-county-02",
+      12,
+      10869.125,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      12470.15625,
+      366,
+      392,
+      0
+     ],
+     [
+      "events-community-02",
+      12,
+      15632.640625,
+      366,
+      392,
+      0
+     ],
+     [
+      "events-community-03",
+      12,
+      17355.25,
+      366,
+      392,
+      0
+     ],
+     [
+      "events-community-04",
+      12,
+      17986.53125,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "events-card",
+      "partner-events",
+      "weekend-local"
+     ],
+     [
+      "heritage-card",
+      "partner-jobs"
+     ],
+     [
+      "freshness-card",
+      "watch-card"
+     ],
+     [
+      "share-card",
+      "saver-card"
+     ],
+     [
+      "about-card",
+      "wall-teaser"
+     ],
+     [
+      "card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 21058
+   },
+   "travel": {
+    "list": [
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "roads-county-01",
+     "ferry-mini-card",
+     "ferry-card",
+     "presenting-roads",
+     "roads-card",
+     "cameras-card",
+     "roads-county-02",
+     "incidents-card",
+     "routeahead-card",
+     "roads-community-01",
+     "ships-card",
+     "aircraft-card",
+     "roads-community-02",
+     "mthood-card",
+     "services-card",
+     "roads-community-03",
+     "sister-card",
+     "card",
+     "roads-community-04",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      12,
+      2178.578125,
+      366,
+      558,
+      0
+     ],
+     [
+      "presenting-roads",
+      12,
+      4550.796875,
+      366,
+      620,
+      0
+     ],
+     [
+      "roads-county-02",
+      12,
+      6680.390625,
+      366,
+      558,
+      0
+     ],
+     [
+      "roads-community-01",
+      12,
+      9004.140625,
+      366,
+      392,
+      0
+     ],
+     [
+      "roads-community-02",
+      12,
+      10261.8125,
+      366,
+      392,
+      0
+     ],
+     [
+      "roads-community-03",
+      12,
+      16882.734375,
+      366,
+      392,
+      0
+     ],
+     [
+      "roads-community-04",
+      12,
+      17906.015625,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "ferry-mini-card",
+      "ferry-card"
+     ],
+     [
+      "roads-card",
+      "cameras-card"
+     ],
+     [
+      "incidents-card",
+      "routeahead-card"
+     ],
+     [
+      "ships-card",
+      "aircraft-card"
+     ],
+     [
+      "mthood-card",
+      "services-card"
+     ],
+     [
+      "sister-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 19318
+   },
+   "outdoors": {
+    "list": [
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "outdoors-county-01",
+     "sky-card",
+     "rivers-card",
+     "outdoors-county-02",
+     "tidechart-card",
+     "fishwx-card",
+     "outdoors-community-01",
+     "fish-card",
+     "tracker-card",
+     "outdoors-community-02",
+     "almanac-card",
+     "quakes-card",
+     "outdoors-community-03",
+     "fires-card",
+     "air-card",
+     "outdoors-community-04",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      12,
+      819.953125,
+      366,
+      558,
+      0
+     ],
+     [
+      "outdoors-county-02",
+      12,
+      2129.046875,
+      366,
+      558,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      12,
+      4660.109375,
+      366,
+      392,
+      0
+     ],
+     [
+      "outdoors-community-02",
+      12,
+      7590.046875,
+      366,
+      392,
+      0
+     ],
+     [
+      "outdoors-community-03",
+      12,
+      9144.265625,
+      366,
+      392,
+      0
+     ],
+     [
+      "outdoors-community-04",
+      12,
+      10269.328125,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "sky-card",
+      "rivers-card"
+     ],
+     [
+      "tidechart-card",
+      "fishwx-card"
+     ],
+     [
+      "fish-card",
+      "tracker-card"
+     ],
+     [
+      "almanac-card",
+      "quakes-card"
+     ],
+     [
+      "fires-card",
+      "air-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11681
+   },
+   "news": {
+    "list": [
+     "card",
+     "presenting-news",
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "presenting-news",
+      12,
+      537.984375,
+      366,
+      620,
+      0
+     ]
+    ],
+    "gaps": [],
+    "overflow": 0,
+    "length": 6582
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "since-card",
+     "home-card",
+     "support-card",
+     "go-card",
+     "founding-cell",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell",
+     "founding-cell-nonprofit",
+     "news-scroll",
+     "merch-card-today",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 10589
+   }
+  }
+ },
+ {
+  "file": "inventory-full",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 21,
+   "active": "view-more",
+   "foot": 7,
+   "events": 2,
+   "jobs": 2,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 256.734375,
+   "w": 390,
+   "h": 590,
+   "bottom": 846.734375,
+   "top": 344.734375,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 88
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "presenting-events",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "card",
+     "card",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-county-02",
+      418,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "events-community-02",
+      282.65625,
+      950.734375,
+      254.671875,
+      465,
+      0
+     ],
+     [
+      "events-community-03",
+      553.328125,
+      950.734375,
+      254.671875,
+      465,
+      0
+     ],
+     [
+      "events-community-04",
+      12,
+      1431.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "presenting-events",
+      12,
+      3416.8125,
+      796,
+      410,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16422
+   },
+   "travel": {
+    "list": [
+     "tier-area-travel",
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "ferry-mini-card",
+     "ferry-card",
+     "presenting-roads",
+     "roads-card",
+     "cameras-card",
+     "incidents-card",
+     "routeahead-card",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      12,
+      409.078125,
+      390,
+      590,
+      0
+     ],
+     [
+      "roads-county-02",
+      418,
+      409.078125,
+      390,
+      590,
+      0
+     ],
+     [
+      "roads-community-01",
+      12,
+      1015.078125,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "roads-community-02",
+      282.65625,
+      1015.078125,
+      254.671875,
+      465,
+      0
+     ],
+     [
+      "roads-community-03",
+      553.328125,
+      1015.078125,
+      254.671875,
+      465,
+      0
+     ],
+     [
+      "roads-community-04",
+      12,
+      1496.078125,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "presenting-roads",
+      12,
+      4256.796875,
+      796,
+      410,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 12632
+   },
+   "outdoors": {
+    "list": [
+     "tier-area-outdoors",
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      12,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "outdoors-county-02",
+      418,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "outdoors-community-02",
+      282.65625,
+      950.734375,
+      254.671875,
+      465,
+      0
+     ],
+     [
+      "outdoors-community-03",
+      553.328125,
+      950.734375,
+      254.671875,
+      465,
+      0
+     ],
+     [
+      "outdoors-community-04",
+      12,
+      1431.734375,
+      254.65625,
+      465,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ],
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ],
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ],
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ],
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 8135
+   },
+   "news": {
+    "list": [
+     "card",
+     "presenting-news",
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "presenting-news",
+      12,
+      519.640625,
+      796,
+      410,
+      0
+     ]
+    ],
+    "gaps": [],
+    "overflow": 0,
+    "length": 3639
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "since-card",
+     "home-card",
+     "support-card",
+     "go-card",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell-nonprofit",
+     "news-scroll",
+     "merch-card-today",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 8155
+   }
+  }
+ },
+ {
+  "file": "inventory-full",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 21,
+   "active": "view-more",
+   "foot": 7,
+   "events": 2,
+   "jobs": 2,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 170.390625,
+   "w": 572,
+   "h": 560,
+   "bottom": 730.390625,
+   "top": 421.390625,
+   "sw": 0,
+   "name": "Don's Rental & The Party Peddler",
+   "images": [
+    [
+     500,
+     295
+    ],
+    [
+     96,
+     64
+    ]
+   ],
+   "scroll": 251
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "presenting-events",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "card",
+     "card",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-county-02",
+      648,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-02",
+      354,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-03",
+      648,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-04",
+      942,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "presenting-events",
+      60,
+      3086.5,
+      1160,
+      426,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "presenting-events",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "card",
+      "card",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 12562
+   },
+   "travel": {
+    "list": [
+     "tier-area-travel",
+     "map-card",
+     "map-report-card",
+     "drive-card",
+     "ferry-mini-card",
+     "ferry-card",
+     "presenting-roads",
+     "roads-card",
+     "cameras-card",
+     "incidents-card",
+     "routeahead-card",
+     "ships-card",
+     "aircraft-card",
+     "mthood-card",
+     "services-card",
+     "sister-card",
+     "card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "roads-county-01",
+      60,
+      485.734375,
+      572,
+      560,
+      0
+     ],
+     [
+      "roads-county-02",
+      648,
+      485.734375,
+      572,
+      560,
+      0
+     ],
+     [
+      "roads-community-01",
+      60,
+      1061.734375,
+      278,
+      438,
+      0
+     ],
+     [
+      "roads-community-02",
+      354,
+      1061.734375,
+      278,
+      438,
+      0
+     ],
+     [
+      "roads-community-03",
+      648,
+      1061.734375,
+      278,
+      438,
+      0
+     ],
+     [
+      "roads-community-04",
+      942,
+      1061.734375,
+      278,
+      438,
+      0
+     ],
+     [
+      "presenting-roads",
+      60,
+      3184.140625,
+      1160,
+      426,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card",
+      "presenting-roads",
+      "roads-card",
+      "cameras-card",
+      "incidents-card",
+      "routeahead-card",
+      "ships-card",
+      "aircraft-card",
+      "mthood-card",
+      "services-card",
+      "sister-card",
+      "card",
+      "card"
+     ],
+     [
+      "tier-area-travel",
+      "map-card",
+      "map-report-card",
+      "drive-card",
+      "ferry-mini-card",
+      "ferry-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 9105
+   },
+   "outdoors": {
+    "list": [
+     "tier-area-outdoors",
+     "alerts-card",
+     "forecast-week-card",
+     "forecast-card",
+     "sky-card",
+     "rivers-card",
+     "tidechart-card",
+     "fishwx-card",
+     "fish-card",
+     "tracker-card",
+     "almanac-card",
+     "quakes-card",
+     "fires-card",
+     "air-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "outdoors-county-01",
+      60,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "outdoors-county-02",
+      648,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "outdoors-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "outdoors-community-02",
+      354,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "outdoors-community-03",
+      648,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "outdoors-community-04",
+      942,
+      997.390625,
+      278,
+      438,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ],
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ],
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ],
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ],
+     [
+      "tier-area-outdoors",
+      "alerts-card",
+      "forecast-week-card",
+      "forecast-card",
+      "sky-card",
+      "rivers-card",
+      "tidechart-card",
+      "fishwx-card",
+      "fish-card",
+      "tracker-card",
+      "almanac-card",
+      "quakes-card",
+      "fires-card",
+      "air-card",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 5468
+   },
+   "news": {
+    "list": [
+     "card",
+     "presenting-news",
+     "news-card",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "presenting-news",
+      60,
+      596.296875,
+      1160,
+      426,
+      0
+     ]
+    ],
+    "gaps": [],
+    "overflow": 0,
+    "length": 3641
+   },
+   "today": {
+    "list": [
+     "glance-card",
+     "home-news-feature",
+     "founding-panel",
+     "card",
+     "ev-scroll",
+     "support-card",
+     "since-card",
+     "home-card",
+     "go-card",
+     "founding-cell-watch",
+     "today-wx-card",
+     "schools-card",
+     "founding-cell-nonprofit",
+     "merch-card-today",
+     "news-scroll",
+     "briefing-card",
+     "pp-directory"
+    ],
+    "bounds": [],
+    "gaps": [],
+    "overflow": 0,
+    "length": 8147
+   }
+  }
+ },
+ {
+  "file": "modern-artifacts",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 187.828125,
+   "w": 366,
+   "h": 392,
+   "bottom": 579.828125,
+   "top": 9339.828125,
+   "sw": 0,
+   "name": "Modern Artifacts",
+   "images": [
+    [
+     141,
+     99
+    ],
+    [
+     520,
+     520
+    ]
+   ],
+   "scroll": 9152
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10217.84375,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16097
+   }
+  }
+ },
+ {
+  "file": "modern-artifacts",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 319.734375,
+   "w": 254.65625,
+   "h": 465,
+   "bottom": 784.734375,
+   "top": 950.734375,
+   "sw": 0,
+   "name": "Modern Artifacts",
+   "images": [
+    [
+     141,
+     99
+    ],
+    [
+     520,
+     520
+    ]
+   ],
+   "scroll": 631
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      796,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "events-community-02",
+      282.65625,
+      950.734375,
+      525.34375,
+      465,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14400
+   }
+  }
+ },
+ {
+  "file": "modern-artifacts",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 231.390625,
+   "w": 278,
+   "h": 438,
+   "bottom": 669.390625,
+   "top": 997.390625,
+   "sw": 0,
+   "name": "Modern Artifacts",
+   "images": [
+    [
+     141,
+     99
+    ],
+    [
+     520,
+     520
+    ]
+   ],
+   "scroll": 766
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      1160,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-02",
+      354,
+      997.390625,
+      866,
+      438,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11380
+   }
+  }
+ },
+ {
+  "file": "modern-artifacts-county",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 104.65625,
+   "w": 366,
+   "h": 558,
+   "bottom": 662.65625,
+   "top": 5121.65625,
+   "sw": 0,
+   "name": "Modern Artifacts",
+   "images": [
+    [
+     520,
+     520
+    ],
+    [
+     141,
+     99
+    ]
+   ],
+   "scroll": 5017
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10563.84375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16326
+   }
+  }
+ },
+ {
+  "file": "modern-artifacts-county",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 256.734375,
+   "w": 390,
+   "h": 590,
+   "bottom": 846.734375,
+   "top": 344.734375,
+   "sw": 0,
+   "name": "Modern Artifacts",
+   "images": [
+    [
+     520,
+     520
+    ],
+    [
+     141,
+     99
+    ]
+   ],
+   "scroll": 88
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-county-02",
+      418,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      796,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14209
+   }
+  }
+ },
+ {
+  "file": "modern-artifacts-county",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 170.390625,
+   "w": 572,
+   "h": 560,
+   "bottom": 730.390625,
+   "top": 421.390625,
+   "sw": 0,
+   "name": "Modern Artifacts",
+   "images": [
+    [
+     520,
+     520
+    ],
+    [
+     141,
+     99
+    ]
+   ],
+   "scroll": 251
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-county-02",
+      648,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      1160,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11216
+   }
+  }
+ },
+ {
+  "file": "northwest-plumbing-sass",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 185.828125,
+   "w": 366,
+   "h": 395.96875,
+   "bottom": 581.796875,
+   "top": 9339.828125,
+   "sw": 0,
+   "name": "Northwest Plumbing Services / Sass at Home",
+   "images": [
+    [
+     922,
+     292
+    ],
+    [
+     1000,
+     665
+    ]
+   ],
+   "scroll": 9154
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10217.84375,
+      366,
+      395.96875,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16101
+   }
+  }
+ },
+ {
+  "file": "northwest-plumbing-sass",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 319.734375,
+   "w": 254.65625,
+   "h": 465,
+   "bottom": 784.734375,
+   "top": 950.734375,
+   "sw": 0,
+   "name": "Northwest Plumbing Services / Sass at Home",
+   "images": [
+    [
+     922,
+     292
+    ],
+    [
+     1000,
+     665
+    ]
+   ],
+   "scroll": 631
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      796,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "events-community-02",
+      282.65625,
+      950.734375,
+      525.34375,
+      465,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14400
+   }
+  }
+ },
+ {
+  "file": "northwest-plumbing-sass",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 231.390625,
+   "w": 278,
+   "h": 438,
+   "bottom": 669.390625,
+   "top": 997.390625,
+   "sw": 0,
+   "name": "Northwest Plumbing Services / Sass at Home",
+   "images": [
+    [
+     922,
+     292
+    ],
+    [
+     1000,
+     665
+    ]
+   ],
+   "scroll": 766
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      1160,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-02",
+      354,
+      997.390625,
+      866,
+      438,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11380
+   }
+  }
+ },
+ {
+  "file": "northwest-plumbing-sass-county",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 104.65625,
+   "w": 366,
+   "h": 558,
+   "bottom": 662.65625,
+   "top": 5121.65625,
+   "sw": 0,
+   "name": "Northwest Plumbing Services / Sass at Home",
+   "images": [
+    [
+     1000,
+     665
+    ],
+    [
+     922,
+     292
+    ]
+   ],
+   "scroll": 5017
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10563.84375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16326
+   }
+  }
+ },
+ {
+  "file": "northwest-plumbing-sass-county",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 251.734375,
+   "w": 390,
+   "h": 599.859375,
+   "bottom": 851.59375,
+   "top": 344.734375,
+   "sw": 0,
+   "name": "Northwest Plumbing Services / Sass at Home",
+   "images": [
+    [
+     1000,
+     665
+    ],
+    [
+     922,
+     292
+    ]
+   ],
+   "scroll": 93
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      599.859375,
+      0
+     ],
+     [
+      "events-county-02",
+      418,
+      344.734375,
+      390,
+      599.859375,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      960.59375,
+      796,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14218
+   }
+  }
+ },
+ {
+  "file": "northwest-plumbing-sass-county",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 160.390625,
+   "w": 572,
+   "h": 578.265625,
+   "bottom": 738.65625,
+   "top": 421.390625,
+   "sw": 0,
+   "name": "Northwest Plumbing Services / Sass at Home",
+   "images": [
+    [
+     1000,
+     665
+    ],
+    [
+     922,
+     292
+    ]
+   ],
+   "scroll": 261
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      578.265625,
+      0
+     ],
+     [
+      "events-county-02",
+      648,
+      421.390625,
+      572,
+      578.265625,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      1015.65625,
+      1160,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11234
+   }
+  }
+ },
+ {
+  "file": "paulson-printing",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 187.828125,
+   "w": 366,
+   "h": 392,
+   "bottom": 579.828125,
+   "top": 9339.828125,
+   "sw": 0,
+   "name": "Paulson Printing Co.",
+   "images": [
+    [
+     1006,
+     270
+    ],
+    [
+     760,
+     760
+    ]
+   ],
+   "scroll": 9152
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      212,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10217.84375,
+      366,
+      392,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16097
+   }
+  }
+ },
+ {
+  "file": "paulson-printing",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 319.734375,
+   "w": 254.65625,
+   "h": 465,
+   "bottom": 784.734375,
+   "top": 950.734375,
+   "sw": 0,
+   "name": "Paulson Printing Co.",
+   "images": [
+    [
+     1006,
+     270
+    ],
+    [
+     760,
+     760
+    ]
+   ],
+   "scroll": 631
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      796,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      254.65625,
+      465,
+      0
+     ],
+     [
+      "events-community-02",
+      282.65625,
+      950.734375,
+      525.34375,
+      465,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14400
+   }
+  }
+ },
+ {
+  "file": "paulson-printing",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 0,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 231.390625,
+   "w": 278,
+   "h": 438,
+   "bottom": 669.390625,
+   "top": 997.390625,
+   "sw": 0,
+   "name": "Paulson Printing Co.",
+   "images": [
+    [
+     1006,
+     270
+    ],
+    [
+     760,
+     760
+    ]
+   ],
+   "scroll": 766
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      1160,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      278,
+      438,
+      0
+     ],
+     [
+      "events-community-02",
+      354,
+      997.390625,
+      866,
+      438,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11380
+   }
+  }
+ },
+ {
+  "file": "paulson-printing-county",
+  "width": 390,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 104.65625,
+   "w": 366,
+   "h": 558,
+   "bottom": 662.65625,
+   "top": 5121.65625,
+   "sw": 0,
+   "name": "Paulson Printing Co.",
+   "images": [
+    [
+     760,
+     760
+    ],
+    [
+     1006,
+     270
+    ]
+   ],
+   "scroll": 5017
+  },
+  "views": {
+   "more": {
+    "list": [
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "events-county-01",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "events-community-01",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      5845.828125,
+      366,
+      558,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      10563.84375,
+      366,
+      158.84375,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 16326
+   }
+  }
+ },
+ {
+  "file": "paulson-printing-county",
+  "width": 820,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 12,
+   "y": 256.734375,
+   "w": 390,
+   "h": 590,
+   "bottom": 846.734375,
+   "top": 344.734375,
+   "sw": 0,
+   "name": "Paulson Printing Co.",
+   "images": [
+    [
+     760,
+     760
+    ],
+    [
+     1006,
+     270
+    ]
+   ],
+   "scroll": 88
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      12,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-county-02",
+      418,
+      344.734375,
+      390,
+      590,
+      0
+     ],
+     [
+      "events-community-01",
+      12,
+      950.734375,
+      796,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 14209
+   }
+  }
+ },
+ {
+  "file": "paulson-printing-county",
+  "width": 1280,
+  "stat": {
+   "count": 21,
+   "unique": 21,
+   "founders": 3,
+   "today": 0,
+   "offers": 1,
+   "active": "view-more",
+   "foot": 7,
+   "events": 0,
+   "jobs": 0,
+   "ids": 0
+  },
+  "card": {
+   "x": 60,
+   "y": 170.390625,
+   "w": 572,
+   "h": 560,
+   "bottom": 730.390625,
+   "top": 421.390625,
+   "sw": 0,
+   "name": "Paulson Printing Co.",
+   "images": [
+    [
+     760,
+     760
+    ],
+    [
+     1006,
+     270
+    ]
+   ],
+   "scroll": 251
+  },
+  "views": {
+   "more": {
+    "list": [
+     "tier-area-more",
+     "add-event-card",
+     "tab-news-card",
+     "events-card",
+     "partner-events",
+     "weekend-local",
+     "heritage-card",
+     "partner-jobs",
+     "freshness-card",
+     "watch-card",
+     "share-card",
+     "merch-card-events",
+     "saver-card",
+     "about-card",
+     "wall-teaser",
+     "site-footer",
+     "card",
+     "pp-directory"
+    ],
+    "bounds": [
+     [
+      "events-county-01",
+      60,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-county-02",
+      648,
+      421.390625,
+      572,
+      560,
+      0
+     ],
+     [
+      "events-community-01",
+      60,
+      997.390625,
+      1160,
+      158,
+      0
+     ]
+    ],
+    "gaps": [
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ],
+     [
+      "tier-area-more",
+      "add-event-card",
+      "tab-news-card",
+      "events-card",
+      "partner-events",
+      "weekend-local",
+      "heritage-card",
+      "partner-jobs",
+      "freshness-card",
+      "watch-card",
+      "share-card",
+      "saver-card",
+      "about-card",
+      "wall-teaser",
+      "site-footer",
+      "card"
+     ]
+    ],
+    "overflow": 0,
+    "length": 11216
+   }
+  }
+ }
 ]

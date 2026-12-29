@@ -1,5 +1,6 @@
-# December 29 sponsor previews — corrected QC pass
-Built from Columbia County Live v306. Each of the seven full-site previews fills the existing Events & News Community Partner opening with one proposed sponsor. The four County Partner openings, three founders and other views are unchanged from production. Preview pages use live feeds with snapshot fallback, no indexing, no service worker registration and no live analytics. The older walk-in links lead here.
+# County Live tier previews
+
+Columbia County Live v307. All 15 single-business demos and the 21-slot test passed Chromium checks at 390, 820 and 1280 pixels. Tests used current local feed snapshots, scrolled the pages, opened and closed the detail panels and checked layout bounds. The preview uses published feeds with snapshot fallback. Analytics and service worker registration are disabled. Sample openings and events appear only in the capacity demo.
 
 Assets and details:
 - Modern Artifacts: https://modern-artifacts.com/contact/; logo and Fuelman photo from business site.

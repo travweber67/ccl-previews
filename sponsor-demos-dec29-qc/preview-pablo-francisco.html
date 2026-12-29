@@ -3305,6 +3305,16 @@ window.countyPartners = {
 .pp-mark img{max-height:72px;width:auto;max-width:100%;object-fit:contain}
 .pp-logo img{max-height:84px!important;width:auto;max-width:100%;object-fit:contain}
 .pp-card img[alt^="Pablo Francisco"]{object-position:center 12%!important}
+/* Travis Dec 29 3:58 PM: Community photo same height as County/Presenting,
+   face not cut. Logo overlays photo lower-left on white contrast plate,
+   mirroring County card, so card does not balloon. */
+.pp-card[data-business="pablo-francisco"][data-tier="community"] .pp-photo{height:256px!important;object-position:center 18%!important}
+.pp-card[data-business="pablo-francisco"][data-tier="community"] .pp-logo{position:absolute;left:28px;top:196px;width:55%;height:84px!important;z-index:2;box-shadow:0 3px 10px #3a2e1c33}
+.pp-card[data-business="pablo-francisco"][data-tier="community"] .pp-copy{margin-top:38px}
+@media(max-width:760px){
+ .pp-card[data-business="pablo-francisco"][data-tier="community"] .pp-photo{height:210px!important}
+ .pp-card[data-business="pablo-francisco"][data-tier="community"] .pp-logo{top:150px}
+}
 .pf-news{margin:16px 0}
 .pf-news .pf-block{border:1px solid rgba(0,0,0,.2);border-radius:12px;padding:14px;background:#fff;color:#111}
 .pf-news img{max-height:64px;max-width:100%;object-fit:contain}

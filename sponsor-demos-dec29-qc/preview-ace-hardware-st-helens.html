@@ -3277,10 +3277,30 @@ window.countyPartners = {
     }
   },
   "contact": "sponsor.html#partners",
-  "events": [],
-  "jobs": []
+  "events": [{"title": "St. Helens Ace Hardware community event", "meta": "Example featured event listing \u00b7 Your event here with its date, place and details", "image": "sponsor-assets/ace-hardware-st-helens/photo.jpg", "alt": "St. Helens Ace Hardware", "example": true, "until": "2099-12-31"}],
+  "jobs": [{"title": "St. Helens Ace Hardware is hiring", "meta": "Example job listing \u00b7 Your opening here with pay, hours and how to apply", "example": true, "until": "2099-12-31"}]
 };
 </script>
 <script src="partners.js?v=1"></script>
+
+<script>
+/* Preview-only completeness panel: newsletter/guide/lockout cannot render on the site itself. */
+(function(){
+  var host=document.getElementById('view-more'); if(!host) return;
+  var s=document.createElement('section');
+  s.id='tier-included-example';
+  s.style.cssText='margin:16px auto;max-width:1160px;background:#fffef8;border:2px dashed #bb7a2b;border-radius:16px;padding:20px;color:#183e36;font:16px/1.55 system-ui';
+  s.innerHTML=`<p style="margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#864a17">Preview only · Example, not live</p>
+  <h2 style="font-family:Georgia,serif;margin:8px 0">Community Partner · $59/mo · What else is included</h2>
+  <ul style="margin:8px 0;padding-left:22px"><li>Your card on the site (shown above), with photo, hours, tap-to-call and directions</li><li>Directory listing included, and your logo on the Partners page</li><li>Featured event listings and a job listing (examples shown on this page, labeled Example)</li><li>Spot in the newsletter: your logo in the sponsor section of the free Monday County Live Weekly, every week (example below)</li></ul>
+  <div style="border:1px solid #d8cfb8;border-radius:12px;padding:14px;margin-top:12px;background:#fff">
+    <p style="margin:0 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#864a17">Example only · Monday newsletter sponsor section</p>
+    <img src="sponsor-assets/ace-hardware-st-helens/logo.png" alt="St. Helens Ace Hardware logo" style="max-height:54px;max-width:180px;object-fit:contain;background:#fff;border-radius:8px;padding:6px">
+    <p style="margin:8px 0 0">Your logo sits in the sponsor section of the free Monday County Live Weekly, every week.</p>
+  </div>
+  <p style="margin:12px 0 0;font-size:14px">This panel is only in the demo so you can see everything in one place. It is not part of the live site.</p>`;
+  host.appendChild(s);
+})();
+</script>
 </body>
 </html>

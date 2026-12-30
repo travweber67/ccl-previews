@@ -64,7 +64,7 @@ document.documentElement.setAttribute("data-theme",t);})();
      background per theme, not eight photos at once. -->
 <div class="page-bg" aria-hidden="true">
   <div class="bg-stack bg-day">
-    <div class="bg-layer on" data-bg-view="today" style="background-image:url('img/bg/bg-day-6.jpg')"></div>
+    <div class="bg-layer on" data-bg-view="today" style="background-image:url('https://columbiacountylive.com/img/bg/bg-day-6.jpg')"></div>
     <div class="bg-layer" data-bg-view="travel" data-bg-src="https://columbiacountylive.com/img/bg/bg-day-4.jpg"></div>
     <div class="bg-layer" data-bg-view="outdoors" data-bg-src="https://columbiacountylive.com/img/bg/bg-day-3.jpg"></div>
     <div class="bg-layer" data-bg-view="more" data-bg-src="https://columbiacountylive.com/img/bg/bg-day-5.jpg"></div>
@@ -72,7 +72,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <div class="bg-layer" data-bg-view="emergency" data-bg-src="https://columbiacountylive.com/img/bg/bg-day-9.jpg"></div>
   </div>
   <div class="bg-stack bg-dusk">
-    <div class="bg-layer on" data-bg-view="today" style="background-image:url('img/bg/bg-dusk-2.jpg')"></div>
+    <div class="bg-layer on" data-bg-view="today" style="background-image:url('https://columbiacountylive.com/img/bg/bg-dusk-2.jpg')"></div>
     <div class="bg-layer" data-bg-view="travel" data-bg-src="https://columbiacountylive.com/img/bg/bg-dusk-5.jpg"></div>
     <div class="bg-layer" data-bg-view="outdoors" data-bg-src="https://columbiacountylive.com/img/bg/bg-dusk-3.jpg"></div>
     <div class="bg-layer" data-bg-view="more" data-bg-src="https://columbiacountylive.com/img/bg/bg-dusk-6.jpg"></div>
@@ -2065,8 +2065,8 @@ document.documentElement.setAttribute("data-theme",t);})();
 <script src="https://columbiacountylive.com/tab-news.js?v=22"></script>
 
 <div id="featured-local">
-  <article class="founding-cell in-flow community-spot" id="section-sponsor-preview" aria-label="BeTheReason.Love, Community Partner example placement">
-    <div class="ghost-logo"><img src="https://columbiacountylive.com/img/dir-bethereason-logo.jpg" alt="Be The Reason presents Be The Reason Love, View My Master, originated in Milwaukie" loading="eager" decoding="async" style="width:auto;max-width:100%;height:104px;object-fit:contain;border-radius:8px"></div>
+  <article class="founding-cell in-flow taken community-spot" id="section-sponsor-preview" aria-label="BeTheReason.Love, Community Partner example placement">
+    <div class="otl-logo-box" style="height:auto;padding:10px"><img src="https://columbiacountylive.com/img/dir-bethereason-logo.jpg" alt="Be The Reason presents Be The Reason Love, View My Master, originated in Milwaukie" loading="eager" decoding="async" style="width:auto;max-width:min(320px,100%);height:220px;object-fit:contain;border-radius:8px"></div>
     <div class="partner-copy">
       <p class="cell-eyebrow">Community Partner &middot; Example placement</p>
       <h3>BeTheReason.Love</h3>
@@ -3238,5 +3238,10 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="stylesheet" href="https://columbiacountylive.com/partners.css?v=1">
 <script src="https://columbiacountylive.com/partner-data.js?v=1"></script>
 <script src="https://columbiacountylive.com/partners.js?v=2"></script>
+<script>
+(function(){function fix(){document.querySelectorAll('img').forEach(function(i){var v=i.getAttribute('src')||'';if(v&&!/^(https?:|\/\/|data:|blob:)/.test(v))i.src='https://columbiacountylive.com/'+v.replace(/^\//,'');});}
+function open(){fix();if(location.hash==='#section-sponsor-preview'){var b=document.querySelector('[data-view-btn="more"]');if(b)b.click();setTimeout(function(){fix();var c=document.getElementById('section-sponsor-preview');if(c)c.scrollIntoView({block:'start'});},600);}}
+window.addEventListener('load',function(){open();setTimeout(fix,1500);setTimeout(fix,4000);});})();
+</script>
 </body>
 </html>

@@ -3239,7 +3239,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <script src="https://columbiacountylive.com/partner-data.js?v=1"></script>
 <script src="https://columbiacountylive.com/partners.js?v=2"></script>
 <script>
-(function(){function fix(){document.querySelectorAll('img').forEach(function(i){var v=i.getAttribute('src')||'';if(v&&!/^(https?:|\/\/|data:|blob:)/.test(v))i.src='https://columbiacountylive.com/'+v.replace(/^\//,'');});}
+(function(){function fix(){document.querySelectorAll('img').forEach(function(i){var v=i.getAttribute('src')||'';if(v&&v.indexOf('http')!==0&&v.indexOf('//')!==0&&v.indexOf('data:')!==0)i.src='https://columbiacountylive.com/'+v.replace(/^\/+/, '');});}
 function open(){fix();if(location.hash==='#section-sponsor-preview'){var b=document.querySelector('[data-view-btn="more"]');if(b)b.click();setTimeout(function(){fix();var c=document.getElementById('section-sponsor-preview');if(c)c.scrollIntoView({block:'start'});},600);}}
 new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src']});setInterval(fix,1000);window.addEventListener('load',open);})();
 </script>

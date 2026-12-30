@@ -3241,7 +3241,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <script>
 (function(){function fix(){document.querySelectorAll('img').forEach(function(i){var v=i.getAttribute('src')||'';if(v&&!/^(https?:|\/\/|data:|blob:)/.test(v))i.src='https://columbiacountylive.com/'+v.replace(/^\//,'');});}
 function open(){fix();if(location.hash==='#section-sponsor-preview'){var b=document.querySelector('[data-view-btn="more"]');if(b)b.click();setTimeout(function(){fix();var c=document.getElementById('section-sponsor-preview');if(c)c.scrollIntoView({block:'start'});},600);}}
-window.addEventListener('load',function(){open();setTimeout(fix,1500);setTimeout(fix,4000);});})();
+new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src']});setInterval(fix,1000);window.addEventListener('load',open);})();
 </script>
 </body>
 </html>
